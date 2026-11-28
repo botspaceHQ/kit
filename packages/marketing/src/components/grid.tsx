@@ -2,13 +2,13 @@ import type { ComponentProps } from "react"
 import { cx } from "../lib/cx.ts"
 
 /**
- * The perspective grid floor behind the hero: sky lines on ink, receding to a horizon glow.
- * Place it inside a relative, overflow-hidden ink ground. The lines drift toward the viewer;
- * under reduced motion they stand still.
+ * The perspective grid floor: sky lines on ink, receding to a horizon glow. It fills its relative,
+ * overflow-hidden parent, which must hold imagery only, never copy. The lines drift toward the
+ * viewer; under reduced motion they stand still.
  */
 export function GridFloor({ className, glow = true, drift = true }: { className?: string; glow?: boolean; drift?: boolean }) {
   return (
-    <div aria-hidden className={cx("pointer-events-none absolute inset-x-0 bottom-0 h-[62%]", className)}>
+    <div aria-hidden className={cx("pointer-events-none absolute inset-0", className)}>
       {/* The horizon glow straddles the top edge, so it fades both ways instead of ending in a line. */}
       {glow && (
         <div className="absolute inset-x-0 top-0 h-48 -translate-y-1/2 bg-[radial-gradient(45%_50%_at_50%_50%,rgb(197_231_255/0.2),transparent)]" />

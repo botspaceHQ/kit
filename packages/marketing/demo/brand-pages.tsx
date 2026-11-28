@@ -158,7 +158,7 @@ export function GuidelinesPage() {
         </div>
       </Block>
 
-      <Block title="Grid" note="The grid is identity. 50px cells, 2px lines. It lives in the hero and behind product imagery, never behind text in cards or text sections: those sit on flat colour.">
+      <Block title="Grid" note="The grid is identity. 50px cells, 2px lines. It lives behind product imagery and in the hero floor below the copy. Text never sits on it, the hero included: copy always sits on flat colour.">
         <div className="grid gap-4 md:grid-cols-3">
           <Tile ground="dark" seed="g1" />
           <Tile ground="grid-purple" seed="g2" />
