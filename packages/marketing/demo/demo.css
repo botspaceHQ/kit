@@ -15,3 +15,22 @@ html body {
   background: var(--color-white);
   color: var(--color-ink);
 }
+
+/* Markdown chapters on the Writing page. */
+.bs-prose { color: var(--color-slate-800); font-size: 1rem; line-height: 1.65; }
+.bs-prose h1 { font-family: var(--font-display); font-size: 2.25rem; line-height: 1.1; letter-spacing: -0.02em; color: var(--color-ink); margin: 0 0 1.25rem; }
+.bs-prose h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.2; color: var(--color-ink); margin: 2.5rem 0 0.75rem; }
+.bs-prose h3 { font-weight: 600; font-size: 1.0625rem; color: var(--color-ink); margin: 1.75rem 0 0.5rem; }
+.bs-prose p, .bs-prose ul, .bs-prose ol, .bs-prose table, .bs-prose blockquote { margin: 0 0 1rem; }
+.bs-prose ul { list-style: disc; padding-left: 1.25rem; }
+.bs-prose ol { list-style: decimal; padding-left: 1.25rem; }
+.bs-prose li { margin: 0.25rem 0; }
+.bs-prose strong { color: var(--color-ink); font-weight: 600; }
+.bs-prose a { text-decoration: underline; text-underline-offset: 3px; }
+.bs-prose code { font-size: 0.875em; background: var(--color-slate-100); border-radius: 6px; padding: 0.1em 0.35em; }
+.bs-prose blockquote { border-radius: 16px; background: var(--color-slate-100); padding: 0.875rem 1.125rem; color: var(--color-slate-700); font-size: 0.9375rem; }
+.bs-prose blockquote p { margin: 0; }
+.bs-prose hr { border: 0; border-top: 1px solid var(--color-slate-300); margin: 2rem 0; }
+.bs-prose table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 0.9375rem; }
+.bs-prose th, .bs-prose td { border-bottom: 1px solid var(--color-slate-300); padding: 0.5rem 0.75rem 0.5rem 0; text-align: left; vertical-align: top; }
+.bs-prose th { font-weight: 600; color: var(--color-ink); }

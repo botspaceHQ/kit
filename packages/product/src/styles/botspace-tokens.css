@@ -1,5 +1,6 @@
 /* ============================================================================
    BotSpace Kit: colour tokens.
+   GENERATED from packages/tokens/src/product.ts (npm run build -w @botspace/tokens). Edit that file, not this one.
    Values are the Material 3 scheme from libs/ui-utils/colors.ts, set on the stock shadcn role names.
    Neutrals keep the cool blue-grey tint. Primary stays near-black.
    One token on each line. The comment after a token is its usage note: the reference site and

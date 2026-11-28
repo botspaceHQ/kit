@@ -24,7 +24,7 @@ The UI kit for the new BotSpace dashboard. It is stock shadcn/ui (base-nova styl
 | `src/index.ts` | The package entry. `build-lib.ts` writes it. Do not edit. |
 | `scripts/` | `build-lib.ts` (npm package), `consumer-test.ts` (install test), `sync-theme.ts` (CSS to registry theme item), `build-ds.ts` (design-system export), `tokens.ts`. |
 | `test/consumer/` | A clean Vite app. `consumer-test.ts` installs the packed package into a copy of it and builds it. |
-| `.github/workflows/` | `ci.yml` builds on every push. `release.yml` publishes and deploys on a `v*` tag. |
+| `.github/workflows/` | `ci.yml` builds on every push. `release.yml` deploys kit.bot.space and publishes through Changesets on every push to main. |
 
 ## Commands
 
@@ -76,11 +76,11 @@ For a local test of registry changes, serve `public/` on a local port and point 
 
 ## Release
 
-1. Merge the change to `main`. CI must pass.
-2. Tag the commit with the version in `package.json`: `git tag v0.1.1`. Plain `v*` tags release this package; `tokens-v*` and `marketing-v*` release the other two.
-3. Push the tag: `git push origin v0.1.1`.
+1. Add a changeset (`npx changeset` at the repo root) to your PR and merge it to `main`. CI must pass.
+2. kit.bot.space redeploys from `main` straight away. The Release workflow also keeps a "Version packages" PR open.
+3. Merge that PR. It publishes `@botspace/kit` (and any other bumped package) to npm, tags it and writes the changelog.
 
-The release workflow builds, runs the install test, publishes `@botspace/kit` to npm and deploys `site/` to kit.bot.space. It skips the npm step when that version is already on npm.
+Colour values live in `packages/tokens/src/product.ts`; `src/styles/botspace-tokens.css` is generated from it. Edit the TS file, not the CSS.
 
 - npm: the package uses npm trusted publishing. GitHub Actions signs in with OIDC, so there is no npm token. The trusted publisher on npmjs.com is `botspaceHQ/kit`, workflow `release.yml`. The npm account is `botspace`.
 - Vercel: three repo secrets, `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`.

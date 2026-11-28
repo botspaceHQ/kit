@@ -25,3 +25,39 @@ jobs:
         working-directory: packages/product
       - run: node scripts/consumer-test.ts
         working-directory: packages/marketing
+      # Generated files (product colour tokens, DESIGN.md inputs) are committed and current.
+      - run: git diff --exit-code
+
+  # Screenshots every brand page and scene on the base branch and on this PR, and reports what changed.
+  visual:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: head
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.base_ref }}
+          path: base
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Build head
+        working-directory: head
+        run: npm ci && npm run build -w @botspace/tokens && npm run build -w @botspace/marketing
+      - name: Build base
+        working-directory: base
+        run: npm ci && npm run build -w @botspace/tokens && npm run build -w @botspace/marketing
+      - name: Install the screenshot tools
+        run: |
+          mkdir tools && cd tools && npm init -y >/dev/null
+          npm i playwright@1.63.0 pixelmatch@7 pngjs@7
+          npx playwright install --with-deps chromium
+      - name: Compare
+        run: NODE_PATH=$PWD/tools/node_modules node head/scripts/visual-diff.ts base/packages/marketing/preview head/packages/marketing/preview visual-diff
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-diff
+          path: visual-diff

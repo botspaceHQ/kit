@@ -4,9 +4,9 @@ One repo, three npm packages. They share one set of brand tokens, so the dashboa
 
 | Package | Folder | What | Used by |
 | --- | --- | --- | --- |
-| `@botspace/tokens` | `packages/tokens` | Brand tokens: ink, sky, slate, six accents, status, fonts, type scale, radius, grid, motion. A Tailwind v4 theme (`theme.css`) and the same values as a JS object. | The site, the marketing kit, creatives. The product kit later. |
+| `@botspace/tokens` | `packages/tokens` | Brand tokens: ink, sky, slate, six accents, status, fonts, type scale, radius, grid, motion. A Tailwind v4 theme (`theme.css`) and the same values as a JS object. | The site, the marketing kit, creatives, and the product kit (its colour file is generated from here). Also `tokens.json` in W3C DTCG format for Figma. |
 | `@botspace/kit` | `packages/product` | The dashboard kit: shadcn/ui (Base UI) primitives, the BotSpace theme, kit blocks, the reference site at kit.bot.space and the shadcn registry. | The BotSpace dashboard. |
-| `@botspace/marketing` | `packages/marketing` | The marketing kit: hero with grid floor, accent tiles, media frames, marquees, reviews, pricing, and animated product demos (chat, steps, counters). | bot.space (Next.js) and creatives (Remotion, OG images). |
+| `@botspace/marketing` | `packages/marketing` | The marketing kit: hero with grid floor, accent tiles, media frames, marquees, reviews, pricing, and animated product demos, the brand imagery system (tiles, channel skins, scenes, logo, paintings), the writing guidelines and `DESIGN.md` for AI tools. The preview is kit.bot.space/brand. | bot.space (Next.js) and creatives (Remotion, OG images). |
 
 ## Commands
 
@@ -29,6 +29,13 @@ Each package's README covers its own use, change and release steps.
 - There is one AI agent, and it has no name.
 - Every animation shows the product or an outcome, and prefers-reduced-motion shows the final frame.
 
+## Change something
+
+1. Edit the source: a value in `packages/tokens/src/tokens.ts` (or `product.ts` for the dashboard), a part in `packages/marketing/src`, a rule in `packages/marketing/docs`.
+2. `npm run build`. Generated files (the product colour CSS, `DESIGN.md`, `tokens.json`) update. Commit them; CI fails if they are stale.
+3. `npx changeset` to describe the change. Open a PR. CI builds, tests contrast and brand rules, and posts a visual diff of every brand page and scene.
+4. Merge. kit.bot.space updates at once. Merging the "Version packages" PR publishes to npm, and the website picks it up through Renovate. See [docs/consumers.md](docs/consumers.md).
+
 ## Release
 
-Push a tag. Its prefix picks the package: `v0.1.2` for `@botspace/kit`, `tokens-v0.1.0`, `marketing-v0.1.0`. The tag's version must match that package's `package.json`. See `.github/workflows/release.yml`.
+Automatic, with Changesets. See `.github/workflows/release.yml` and `.changeset/README.md`. No hand-made tags.

@@ -25,7 +25,9 @@ Fonts are the app's job. Load Styrene and Inter (in Next.js, `next/font/local` a
 | `font-display`, `font-sans` | `--font-display`, `--font-sans` | Styrene for headlines, Inter for the rest. |
 | `text-display-2xl` … `text-display-sm`, `text-lead`, `text-eyebrow` | `--text-*` | Fluid marketing type scale, with line height and tracking. |
 | `rounded-chip`, `rounded-card`, `rounded-tile`, `rounded-frame`, `rounded-pill` | `--radius-*` | Shapes. |
-| `size-grid`, `p-grid` | `--spacing-grid` 56px | One grid cell. |
+| `bg-blue-field` … `bg-rose-field` | `--color-*-field` | Plain-field creative grounds (stronger than containers). Imagery only. |
+| `bg-surface`, `bg-surface-container`, `bg-surface-high`, `bg-surface-dim`, `bg-ground-dark` | `--color-surface*`, `--color-ground-dark` | Surface ramp for product imagery and the dark creative ground. |
+| `size-grid`, `p-grid` | `--spacing-grid` 50px | One grid cell. |
 | `ease-brand`, `ease-emphasized`, `ease-exit` | `--ease-*` | Easing. |
 
 Plain variables on `:root`: `--grid-cell`, `--grid-line`, `--grid-line-on-ink`, `--grid-line-on-accent`, `--motion-fast`, `--motion-base`, `--motion-slow`, `--motion-chat-step`, `--motion-marquee`, `--motion-cycle`.
@@ -33,6 +35,9 @@ Plain variables on `:root`: `--grid-cell`, `--grid-line`, `--grid-line-on-ink`, 
 The theme is `@theme static`, so every colour variable is in the CSS even when no class uses it. Inline styles such as `style={{ background: "var(--color-green-container)" }}` always work.
 
 ## Use in JS (Remotion, OG images, satori)
+
+Besides the theme values, the JS module exports `skins` (WhatsApp, Instagram, Instagram dark, web chat and email colours), `surface`, `frame`, `corner` and `paintings` for creatives.
+
 
 ```ts
 import { accents, ink, sky, motion, tokens } from "@botspace/tokens"
@@ -43,6 +48,6 @@ motion.ease.brand // [0.22, 1, 0.36, 1]
 
 ## Change a token
 
-1. Edit `src/tokens.ts`. Take only role and container values from colors.bot.space: its mid-ramp steps go neon.
-2. `npm run build -w @botspace/tokens`.
-3. Raise `version` in `package.json` (and the `@botspace/tokens` dependency in `packages/marketing`), add a `CHANGELOG.md` entry, and tag `tokens-vX.Y.Z`.
+1. Edit `src/tokens.ts` (brand) or `src/product.ts` (dashboard). Take only role and container values from colors.bot.space: its mid-ramp steps go neon.
+2. `npm run build -w @botspace/tokens`. It writes `dist/theme.css`, `dist/tokens.json` and `packages/product/src/styles/botspace-tokens.css`, and fails if the brand and product values for primary, status or sidebar disagree.
+3. `npx changeset` from the repo root, then open a PR. Versions, the marketing dependency and the changelog are bumped by the Version packages PR.
