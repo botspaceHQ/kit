@@ -18,7 +18,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".js"))) {
 }
 
 // Every approved text/ground pair must pass WCAG AA (4.5:1).
-const { accents, ink, white, sky, surface } = await import("@botspace/tokens")
+const { accents, ink, white, sky, surface, skins } = await import("@botspace/tokens")
 const lum = (hex: string) => {
   const n = parseInt(hex.slice(1), 16)
   const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => (v / 255 <= 0.03928 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4))
@@ -38,6 +38,11 @@ const pairs: [string, string, string][] = [
     [`white on ${n} role`, white, a.base],
   ]),
 ]
+// Channel skins: links sit on quick replies, subtitles on the header.
+for (const [n, s] of Object.entries(skins) as [string, Record<string, string>][]) {
+  pairs.push([`${n} link on quick reply`, s.link, n === "whatsapp" ? white : (s.chip ?? s.business)])
+  pairs.push([`${n} subtitle on header`, s.subtitle, s.header])
+}
 for (const [label, fg, bg] of pairs) if (ratio(fg, bg) < 4.5) errors.push(`contrast: ${label} is ${ratio(fg, bg).toFixed(2)}:1, below AA`)
 
 // Retired names and faces never come back. The old agent name is spelled from char codes so it

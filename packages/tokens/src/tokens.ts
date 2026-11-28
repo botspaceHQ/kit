@@ -69,27 +69,28 @@ export const surface = {
 /**
  * Channel skins for customer-side phones, measured from bot.space tiles and the Lunch & Learn deck
  * (brand repo v2/reference/channels/skins.md, decisions of 5 Oct 2026). Native channel colours that are
- * not tokens live here and nowhere else. Never use Intercom's themes.
+ * not tokens live here and nowhere else. Never use Intercom's themes. Links and subtitles are the native
+ * hue darkened (or lightened on dark) just enough to pass WCAG AA on the surface they sit on.
  */
 export const skins = {
   whatsapp: {
     wallpaper: "#EAE6E0", header: "#EAE6E0", divider: "#CCD2D0",
     customer: "#DCF6C5", customerText: "#102210", // outgoing (the customer's phone)
     business: "#FFFFFF", businessText: "#1A1C1B",
-    link: "#1EABE9", name: "#1A1A18", subtitle: "#484844",
+    link: "#117DAC", name: "#1A1A18", subtitle: "#484844",
   },
   instagram: {
     wallpaper: "#FFFFFF", header: "#FFFFFF", divider: "#E1E1E1",
     customer: "#804D7A", customerText: "#FFFFFF",
     business: "#E5E8ED", businessText: "#181C1F", chip: "#D7DADF",
-    link: "#0294F6", name: "#1A1B1C", subtitle: "#71787E",
+    link: "#0160A0", name: "#1A1B1C", subtitle: "#61676D",
   },
   /** Proposed: maps each light role to its dark-scheme token. Not in any shipped BotSpace image yet. */
   "instagram-dark": {
     wallpaper: "#0F1417", header: "#0F1417", divider: "#262B2E",
     customer: "#804D7A", customerText: "#FFFFFF",
     business: "#262B2E", businessText: "#DFE3E7", chip: "#353A3D",
-    link: "#0294F6", name: "#DFE3E7", subtitle: "#8B9297",
+    link: "#33ACFD", name: "#DFE3E7", subtitle: "#8B9297",
   },
   webchat: {
     wallpaper: "#FFFFFF", header: "#FFFFFF", divider: "#C4C7CB",
