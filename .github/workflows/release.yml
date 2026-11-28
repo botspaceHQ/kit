@@ -2,7 +2,7 @@ name: Release
 
 # One workflow for the three packages. Push a tag; its prefix picks the package and its version
 # must match that package's package.json:
-#   v0.1.2            @botspace/kit (packages/product). Also deploys the reference site to kit.bot.space.
+#   v0.1.2            @botspace/kit (packages/product). Also deploys kit.bot.space (with /brand/).
 #   tokens-v0.1.0     @botspace/tokens (packages/tokens)
 #   marketing-v0.1.0  @botspace/marketing (packages/marketing)
 # npm: trusted publishing (OIDC, no token). Each package needs its own trusted publisher on
@@ -60,18 +60,24 @@ jobs:
           fi
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      # kit.bot.space = the product kit at / and the brand section (marketing preview) at /brand/.
+      # Either package's release redeploys both, so the live site always has the latest of each.
       - name: Deploy site/ to kit.bot.space
-        if: steps.pkg.outputs.dir == 'packages/product'
+        if: steps.pkg.outputs.dir == 'packages/product' || steps.pkg.outputs.dir == 'packages/marketing'
         working-directory: packages/product
-        run: npx --yes vercel@latest deploy site --prod --yes --token "$VERCEL_TOKEN"
+        run: |
+          mkdir -p site/brand
+          cp ../marketing/preview/index.html site/brand/index.html
+          npx --yes vercel@latest deploy site --prod --yes --token "$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
       - name: Check kit.bot.space
-        if: steps.pkg.outputs.dir == 'packages/product'
+        if: steps.pkg.outputs.dir == 'packages/product' || steps.pkg.outputs.dir == 'packages/marketing'
         run: |
           sleep 10
           curl -fsS https://kit.bot.space/ -o /dev/null
+          curl -fsS https://kit.bot.space/brand/ -o /dev/null
           curl -fsS https://kit.bot.space/r/registry.json -o /dev/null
           curl -fsS https://kit.bot.space/r/data-table.json -o /dev/null

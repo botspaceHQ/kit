@@ -53,6 +53,31 @@ Animated (`"use client"`):
 
 Under prefers-reduced-motion every part shows its final frame.
 
+## Brand imagery (from the old brand.bot.space)
+
+The tile system, channel skins and scenes that used to live in botspaceHQ/brand. Same rules, now as React parts. See [docs/fidelity.md](docs/fidelity.md) for how product is simplified in imagery, and kit.bot.space/brand for every part on a page.
+
+| Part | What |
+| --- | --- |
+| `Tile` | A 540 px creative canvas that scales to its box with CSS only (server-safe). `ground`: `dark`, `grid-<accent>`, `<accent>` (plain field), `surface` or `ghibli` (with `painting`). Draws the 50 px grid and at most two seeded sparkles, one per side, never touching product. |
+| `Frame` | The soft white frame (7.2 px) with Figma-smoothed corners around product inside a tile. `variant="soft"` for dark UI. |
+| `Phone`, `SkinHeader`, `SkinBody`, `SkinBubble`, `QuickReplies`, `SkinCard`, `EmailMessage`, `SkinComposer` | Customer-side phones in our own channel skins: `whatsapp`, `instagram`, `instagram-dark` (proposed, needs sign-off), `webchat`, `email`. The customer is on the right. |
+| `InboxWindow`, `InboxListRow`, `InboxConversation`, `InboxBubble`, `InboxEvent`, `InboxComposer`, `Avatar` | The simplified dashboard inbox. AI replies carry the sparkle avatar. |
+| `Timeline`, `Beat`, `Count`, `Typed`, `useT`, `useBeat` | One timeline per creative (`"use client"`). Pieces enter at a time on it. Starts at the last frame for SSR and stills; `t` (0 to 1) drives it from Remotion, the Studio or the exporter. |
+| `SupportScene`, `CtwaScene`, `InstagramScene`, `WebchatScene`, `InboxScene`, `scenes` | Ready creatives built from the above, square or LinkedIn portrait. |
+
+The Ghibli paintings (`flower-shop`, `cherry-street`, `mountain-meadow`, `bee-meadow`) ship as `@botspace/marketing/paintings/<name>.webp`. Import or copy one and pass it as `paintingSrc`.
+
+### Export a creative
+
+```bash
+npm run build -w @botspace/marketing
+node scripts/export.ts --scene support                         # PNG still, 1080 x 1080
+node scripts/export.ts --scene webchat --format portrait --video  # MP4, 1080 x 1350 for LinkedIn
+```
+
+Files land in `exports/`. Needs Playwright's Chromium and ffmpeg on the machine. The Studio page at kit.bot.space/brand#studio saves PNGs in the browser and shows the matching command.
+
 ## Rules built in
 
 - No text on the grid inside cards. `MediaFrame` takes images and product UI only; `AccentTile` puts copy on flat colour under it. Only `Hero` puts text over the grid.
@@ -80,4 +105,4 @@ npm test -w @botspace/marketing             # "use client" only on animated part
 node scripts/consumer-test.ts               # from this folder: installs the packed packages in a clean Vite app
 ```
 
-To add a part: write it in `src/components/`, export it from `src/index.ts`, show it in `demo/app.tsx`, and, if it animates, add `"use client"` and its file name to `CLIENT` in `scripts/check.ts`. Raise `version`, add a `CHANGELOG.md` entry and tag `marketing-vX.Y.Z`.
+To add a part: write it in `src/components/`, export it from `src/index.ts`, show it in `demo/components-page.tsx` (or `demo/brand-pages.tsx` for brand imagery), and, if it animates, add `"use client"` and its file name to `CLIENT` in `scripts/check.ts`. Raise `version`, add a `CHANGELOG.md` entry and tag `marketing-vX.Y.Z`.

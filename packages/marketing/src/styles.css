@@ -29,7 +29,7 @@
   }
   @keyframes bs-grid-drift {
     from { background-position: 0 0; }
-    to { background-position: 0 var(--grid-cell, 56px); }
+    to { background-position: 0 var(--grid-cell, 50px); }
   }
   @keyframes bs-twinkle {
     0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
@@ -51,7 +51,7 @@
   background-image:
     linear-gradient(to right, var(--grid-color, var(--grid-line-on-accent)) var(--grid-line, 1px), transparent var(--grid-line, 1px)),
     linear-gradient(to bottom, var(--grid-color, var(--grid-line-on-accent)) var(--grid-line, 1px), transparent var(--grid-line, 1px));
-  background-size: var(--grid-cell, 56px) var(--grid-cell, 56px);
+  background-size: var(--grid-cell, 50px) var(--grid-cell, 50px);
 }
 @utility grid-on-ink {
   --grid-color: var(--grid-line-on-ink);
@@ -62,4 +62,14 @@
 @utility font-tabular {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum", "cv11";
+}
+
+/* Figma corner smoothing 100%. Set --r to the Figma radius. Browsers with corner-shape get the exact
+   squircle (superellipse 2.29 at 2.21x the radius); others get a plain radius of the same size. */
+@utility smooth {
+  border-radius: var(--r, 20px);
+  @supports (corner-shape: superellipse(2)) {
+    border-radius: calc(var(--r, 20px) * 2.21);
+    corner-shape: superellipse(2.29);
+  }
 }

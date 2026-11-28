@@ -35,3 +35,5 @@ plan
 
 # marketing preview build
 packages/marketing/preview
+packages/marketing/exports
+packages/product/site/brand

@@ -5,7 +5,7 @@ import { readdirSync, readFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 
 const root = fileURLToPath(new URL("../", import.meta.url))
-const CLIENT = new Set(["chat-demo.js", "step-list.js", "counter.js", "reveal.js"])
+const CLIENT = new Set(["chat-demo.js", "step-list.js", "counter.js", "reveal.js", "timeline.js"])
 const dir = root + "dist/components/"
 const errors: string[] = []
 for (const f of readdirSync(dir).filter((f) => f.endsWith(".js"))) {

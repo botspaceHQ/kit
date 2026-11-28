@@ -29,14 +29,19 @@ export const slate = {
   900: "#181C1F",
 } as const
 
-/** The six accents. `base` is the Material role colour (tone 40), `container` the ground (tone 90). */
+/**
+ * The six accents, from colors.bot.space.
+ * `base` is the light-scheme role colour (tone 40): grid tiles and marks.
+ * `field` is the dark-scheme role colour (tone 80): plain tile grounds (Mayur, 5 Oct 2026).
+ * `container` is the Container colour (tone 90): page sections and website tiles.
+ */
 export const accents = {
-  blue: { base: "#465D91", container: "#D9E2FF" },
-  yellow: { base: "#616118", container: "#E8E78F" },
-  magenta: { base: "#804D7A", container: "#FFD7F5" },
-  green: { base: "#1E6B4F", container: "#A7F2CF" },
-  purple: { base: "#6A548D", container: "#ECDCFF" },
-  rose: { base: "#8C4A5D", container: "#FFD9E1" },
+  blue: { base: "#465D91", field: "#AFC6FF", container: "#D9E2FF" },
+  yellow: { base: "#616118", field: "#CBCB76", container: "#E8E78F" },
+  magenta: { base: "#804D7A", field: "#F1B3E6", container: "#FFD7F5" },
+  green: { base: "#1E6B4F", field: "#8CD5B4", container: "#A7F2CF" },
+  purple: { base: "#6A548D", field: "#D5BBFC", container: "#ECDCFF" },
+  rose: { base: "#8C4A5D", field: "#FFB1C5", container: "#FFD9E1" },
 } as const
 export type Accent = keyof typeof accents
 export const accentNames = Object.keys(accents) as Accent[]
@@ -49,6 +54,78 @@ export const status = {
   danger: { fill: "#FFDAD6", text: "#93000A" },
 } as const
 export type Status = keyof typeof status
+
+/** Material surfaces used by product imagery and tile grounds. */
+export const surface = {
+  base: "#F6FAFE", // chat area, panels
+  container: "#EBEEF3", // app page canvas, the `surface` tile ground
+  high: "#E5E8ED",
+  highest: "#DFE3E7",
+  dim: "#D7DADF",
+  outlineVariant: "#C1C7CE",
+  dark: "#181C1F", // the `dark` tile ground
+} as const
+
+/**
+ * Channel skins for customer-side phones, measured from bot.space tiles and the Lunch & Learn deck
+ * (brand repo v2/reference/channels/skins.md, decisions of 5 Oct 2026). Native channel colours that are
+ * not tokens live here and nowhere else. Never use Intercom's themes.
+ */
+export const skins = {
+  whatsapp: {
+    wallpaper: "#EAE6E0", header: "#EAE6E0", divider: "#CCD2D0",
+    customer: "#DCF6C5", customerText: "#102210", // outgoing (the customer's phone)
+    business: "#FFFFFF", businessText: "#1A1C1B",
+    link: "#1EABE9", name: "#1A1A18", subtitle: "#484844",
+  },
+  instagram: {
+    wallpaper: "#FFFFFF", header: "#FFFFFF", divider: "#E1E1E1",
+    customer: "#804D7A", customerText: "#FFFFFF",
+    business: "#E5E8ED", businessText: "#181C1F", chip: "#D7DADF",
+    link: "#0294F6", name: "#1A1B1C", subtitle: "#71787E",
+  },
+  /** Proposed: maps each light role to its dark-scheme token. Not in any shipped BotSpace image yet. */
+  "instagram-dark": {
+    wallpaper: "#0F1417", header: "#0F1417", divider: "#262B2E",
+    customer: "#804D7A", customerText: "#FFFFFF",
+    business: "#262B2E", businessText: "#DFE3E7", chip: "#353A3D",
+    link: "#0294F6", name: "#DFE3E7", subtitle: "#8B9297",
+  },
+  webchat: {
+    wallpaper: "#FFFFFF", header: "#FFFFFF", divider: "#C4C7CB",
+    customer: "#181C1F", customerText: "#FFFFFF",
+    business: "#E5E8ED", businessText: "#181C1F", chip: "#FFFFFF", chipBorder: "#E0E0E0",
+    link: "#1E6586", name: "#1A1B1C", subtitle: "#41484D",
+  },
+  email: {
+    wallpaper: "#FFFFFF", header: "#FFFFFF", divider: "#C2C6C9",
+    customer: "#FFFFFF", customerText: "#1A1B1C",
+    business: "#FFFFFF", businessText: "#1A1B1C",
+    link: "#1E6586", name: "#1A1B1C", subtitle: "#41484D",
+  },
+} as const
+export type Skin = keyof typeof skins
+
+/** The soft white frame around product on a tile, and the phone bezel. */
+export const frame = {
+  width: 7.2, // px at the 540 tile
+  light: "rgba(255,255,255,0.715)",
+  painting: "rgba(255,255,255,0.80)", // on paintings and the surface ground
+  soft: "rgba(255,255,255,0.12)", // dark product UI on dark grounds
+  bezel: "rgba(255,255,255,0.70)",
+} as const
+
+/** Figma corner smoothing 100%: corner-shape superellipse(2.29) at 2.21x the Figma radius. */
+export const corner = { shape: "superellipse(2.29)", scale: 2.21 } as const
+
+/** The Ghibli painting library and each painting's default focus. Files: @botspace/marketing/paintings/<name>.webp */
+export const paintings = {
+  "flower-shop": "40% 50%",
+  "cherry-street": "55% 50%",
+  "mountain-meadow": "50% 30%",
+  "bee-meadow": "50% 50%",
+} as const
+export type Painting = keyof typeof paintings
 
 /** Chat bubbles in product imagery. Same values as the product kit. */
 export const chat = {
@@ -85,10 +162,15 @@ export const radius = {
   pill: "9999px",
 } as const
 
-/** The brand grid. One cell size everywhere, so grids line up across sections and images. */
+/**
+ * The brand grid. One cell size everywhere, so grids line up across sections and images.
+ * 50px cell, 2px lines (Mayur, 5 Oct 2026). On tiles, lines and stars are one colour: the ground +20 per
+ * RGB channel on grid-* grounds, +12 on dark. The anchor crossing is (44.9, 51.7) on a 540 tile.
+ */
 export const grid = {
-  cell: "56px",
-  line: "1px",
+  cell: "50px",
+  line: "2px",
+  anchor: [44.9, 51.7],
   lineOnInk: "rgb(197 231 255 / 0.22)",
   lineOnAccent: "rgb(26 27 28 / 0.09)",
 } as const
@@ -103,5 +185,5 @@ export const motion = {
   },
 } as const
 
-export const tokens = { ink, white, sky, slate, accents, status, chat, fonts, type, radius, grid, motion }
+export const tokens = { ink, white, sky, slate, accents, surface, skins, frame, corner, paintings, status, chat, fonts, type, radius, grid, motion }
 export default tokens

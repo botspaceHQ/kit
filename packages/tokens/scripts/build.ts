@@ -2,7 +2,7 @@
 // Run: node scripts/build.ts
 import { mkdirSync, writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
-import { accents, chat, grid, ink, motion, radius, sky, slate, status, type, white, fonts } from "../src/tokens.ts"
+import { surface, accents, chat, grid, ink, motion, radius, sky, slate, status, type, white, fonts } from "../src/tokens.ts"
 
 const root = fileURLToPath(new URL("../", import.meta.url))
 const version = (await import("../package.json", { with: { type: "json" } })).default.version
@@ -17,12 +17,18 @@ add("color-sky", sky, "Grid lines on ink and the hero highlight only.")
 for (const [step, v] of Object.entries(slate)) add(`color-slate-${step}`, v)
 for (const [name, a] of Object.entries(accents)) {
   add(`color-${name}`, a.base, `Accent role colour. Marks and illustration, not body text.`)
+  add(`color-${name}-field`, a.field, `Plain tile ground (dark-scheme role colour).`)
   add(`color-${name}-container`, a.container, `Accent ground for sections, tiles, images.`)
 }
 for (const [name, s] of Object.entries(status)) {
   add(`color-status-${name}`, s.fill, "Status only.")
   add(`color-status-${name}-foreground`, s.text)
 }
+add("color-surface", surface.base, "Chat area and panels in product imagery.")
+add("color-surface-container", surface.container, "App canvas; the surface tile ground.")
+add("color-surface-high", surface.high)
+add("color-surface-dim", surface.dim)
+add("color-ground-dark", surface.dark, "The dark tile ground.")
 add("color-chat-out", chat.out, "Agent message in product imagery.")
 add("color-chat-in", chat.in, "Customer message in product imagery.")
 for (const [name, [size, lh, ls]] of Object.entries(type)) {
@@ -31,7 +37,7 @@ for (const [name, [size, lh, ls]] of Object.entries(type)) {
   add(`text-${name}--letter-spacing`, ls)
 }
 for (const [name, v] of Object.entries(radius)) add(`radius-${name}`, v)
-add("spacing-grid", grid.cell, "One grid cell. size-grid, w-grid, p-grid.")
+add("spacing-grid", grid.cell, "One grid cell (50px). size-grid, w-grid, p-grid.")
 for (const [name, e] of Object.entries(motion.ease)) add(`ease-${name}`, bezier(e))
 
 const vars: string[] = []

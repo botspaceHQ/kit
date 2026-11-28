@@ -143,6 +143,9 @@ export function DocsSite() {
           actions={
             <>
               <span className="hidden text-[13px] text-muted-foreground sm:inline">{sectionOf(route)}</span>
+              <a href="/brand/" className="rounded-md px-2 py-1 text-[13px] font-medium text-muted-foreground hover:bg-muted hover:text-foreground">
+                Brand
+              </a>
               <Badge variant="outline" className="hidden sm:inline-flex">
                 v{KIT_VERSION}
               </Badge>
