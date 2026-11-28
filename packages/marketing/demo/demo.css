@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "@botspace/tokens/theme.css";
 @import "../src/styles.css";
+/* The kit.bot.space shell (demo/shell.tsx) uses the product colour tokens, so it matches the Product tab. */
+@import "../../product/src/styles/botspace-tokens.css";
 @source "../src";
 @source "./";
 

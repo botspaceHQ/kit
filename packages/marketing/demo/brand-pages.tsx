@@ -32,7 +32,7 @@ import { ContrastBlock } from "./guideline-pages.tsx"
 
 function Page({ eyebrow, title, lead, children }: { eyebrow: string; title: string; lead?: ReactNode; children: ReactNode }) {
   return (
-    <Container className="flex flex-col gap-12 py-14 md:py-20">
+    <Container className="flex flex-col gap-12 py-10 md:py-12">
       <div className="flex max-w-3xl flex-col gap-4">
         <Eyebrow>{eyebrow}</Eyebrow>
         <Display as="h1" size="xl">
