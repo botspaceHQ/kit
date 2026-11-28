@@ -21,4 +21,4 @@ The first release.
 - `Wordmark` and `Mark`, and the logo as SVG files (`@botspace/marketing/logo/*`).
 - Writing guidelines as markdown in `docs/guidelines/` (foundation and voice, naming, writing about the AI agent, the AI agent, conversation design, grammar and word list, partner marks), updated to the 28 Nov decisions.
 - `DESIGN.md` (`@botspace/marketing/DESIGN.md`): tokens, rules, components and every guideline in one file for AI tools, generated on build.
-- Tests: every approved text and ground pair must pass WCAG AA, and retired names ("Rex", Roboto) fail the build.
+- Tests: every approved text and ground pair must pass WCAG AA, and retired names and fonts fail the build.

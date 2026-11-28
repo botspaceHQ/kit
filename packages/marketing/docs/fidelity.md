@@ -36,11 +36,11 @@ Product mockups use the app's near-black primary #1A1B1C (marketing blue stays o
 
 ## Gaps in the real app that marketing never copies
 
-- Live typos ("Unassgined", "performace", "Closed Rex", "Closed  by").
-- Other names for the AI: "Rex", "Automated", "AI chatbot", "Pax", "Briana". The brand rule is "AI agent".
+- Live typos ("Unassgined", "performace", "Closed  by").
+- Other names for the AI: the old agent name, "Automated", "AI chatbot", "Pax", "Briana". The brand rule is "AI agent".
 - Off-palette colours (MUI default blue tokens, #ECECEC Copilot bubble, #6D82D9 funnels).
 - The four different chat looks: mirror the inbox look only.
-- The Rex face logo, the em dash in the Test panel copy, half-themed dark mode.
+- The old agent face logo, the em dash in the Test panel copy, half-themed dark mode.
 
 ## Two traps
 

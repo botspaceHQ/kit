@@ -93,7 +93,7 @@ export function GuidelinesPage() {
       <Block title="How we talk about the product">
         <Rules
           items={[
-            "One AI agent, singular, with no name. Write “the AI agent”. Never “Rex”.",
+            "One AI agent, singular, with no name. Write “the AI agent”.",
             "Live today: sales and support. Coming soon: socials and operations. Never show what is coming as live.",
             "Pricing is per outcome. An outcome is a resolution or a moderation. Revenue influenced can be shown, not charged.",
             "A product, self-serve first. Not an agency and not a “builder”. Our team can run it for a brand, but that is not the lead.",

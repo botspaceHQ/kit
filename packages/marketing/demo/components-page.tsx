@@ -9,6 +9,7 @@ import {
   Counter,
   CycleButton,
   Display,
+  FlatGrid,
   Float,
   Hero,
   Highlight,
@@ -183,6 +184,24 @@ export function ComponentsPage() {
               { title: "Switch the AI agent on" },
             ]}
           />
+        </Container>
+      </Section>
+
+      <Section tone="ink" space="lg" inset>
+        <Container className="grid items-center gap-12 md:grid-cols-2">
+          <SectionHeader
+            eyebrow="FlatGrid"
+            title="The grid sits behind product only"
+            lead="Sky lines faded with a mask, so they melt into the section. The copy stays on flat ink beside it."
+          />
+          <div className="relative grid min-h-[460px] place-items-center overflow-hidden">
+            <FlatGrid radial />
+            <div className="relative">
+              <PhoneFrame title="Linen & Co." subtitle="AI agent · online">
+                <ChatDemo lines={chat} />
+              </PhoneFrame>
+            </div>
+          </div>
         </Container>
       </Section>
 
