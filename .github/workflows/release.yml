@@ -1,7 +1,8 @@
 name: Release
 
 # Runs on every push to main. Nobody tags by hand.
-# 1. kit.bot.space is redeployed from main (product kit at /, brand section at /brand/), so the
+# 1. kit.bot.space is redeployed from main (Product tab at /, Brand tab at /brand/,
+#    Marketing tab at /marketing/; the last two are the same marketing preview build), so the
 #    reference site always shows what is on main.
 # 2. Changesets keeps a "Version packages" PR open with the version bumps and changelogs from the
 #    .changeset/*.md files merged since the last release. Merging that PR publishes every package
@@ -63,8 +64,9 @@ jobs:
           NPM_CONFIG_PROVENANCE: true
       - name: Deploy kit.bot.space
         run: |
-          rm -rf packages/product/site/brand
+          rm -rf packages/product/site/brand packages/product/site/marketing
           cp -r packages/marketing/preview packages/product/site/brand
+          cp -r packages/marketing/preview packages/product/site/marketing
           npx --yes vercel@latest deploy packages/product/site --prod --yes --token "$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
@@ -73,4 +75,4 @@ jobs:
       - name: Check kit.bot.space
         run: |
           sleep 10
-          for p in / /brand/ /brand/design.md; do curl -fsS "https://kit.bot.space$p" -o /dev/null; done
+          for p in / /brand/ /marketing/ /brand/design.md; do curl -fsS "https://kit.bot.space$p" -o /dev/null; done

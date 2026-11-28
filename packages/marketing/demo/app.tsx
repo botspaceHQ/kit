@@ -1,31 +1,45 @@
-import { useEffect, useState } from "react"
-import { cx } from "../src/index.ts"
+import { useEffect, useState, type ComponentType } from "react"
+import pkg from "../package.json"
 import { ComponentsPage } from "./components-page.tsx"
 import { GuidelinesPage, ImageryPage, MotionPage, ProductPage, SkinsPage, StudioPage, TilesPage } from "./brand-pages.tsx"
 import { RenderView } from "./render.tsx"
 import { LogoPage, WritingPage } from "./guideline-pages.tsx"
+import { KitShell, type KitTab, type NavGroup } from "./shell.tsx"
 
-const PAGES = {
-  guidelines: { label: "Guidelines", Page: GuidelinesPage },
-  logo: { label: "Logo", Page: LogoPage },
-  writing: { label: "Writing", Page: WritingPage },
-  tiles: { label: "Tiles", Page: TilesPage },
-  skins: { label: "Channel skins", Page: SkinsPage },
-  product: { label: "Product", Page: ProductPage },
-  motion: { label: "Motion", Page: MotionPage },
-  imagery: { label: "Imagery", Page: ImageryPage },
-  components: { label: "Components", Page: ComponentsPage },
-  studio: { label: "Studio", Page: StudioPage },
-} as const
-type PageId = keyof typeof PAGES
+// This app serves two tabs of kit.bot.space: Brand (/brand/) and Marketing (/marketing/). Page ids
+// are unique across both, so old links such as /brand/#components still open the right page.
+const PAGES: Record<string, { label: string; Page: ComponentType; tab: Exclude<KitTab, "product">; group: string }> = {
+  guidelines: { label: "Guidelines", Page: GuidelinesPage, tab: "brand", group: "Foundations" },
+  logo: { label: "Logo", Page: LogoPage, tab: "brand", group: "Foundations" },
+  writing: { label: "Writing", Page: WritingPage, tab: "brand", group: "Foundations" },
+  imagery: { label: "Imagery", Page: ImageryPage, tab: "brand", group: "Visual" },
+  motion: { label: "Motion", Page: MotionPage, tab: "brand", group: "Visual" },
+  components: { label: "Components", Page: ComponentsPage, tab: "marketing", group: "Build" },
+  tiles: { label: "Tiles", Page: TilesPage, tab: "marketing", group: "Build" },
+  product: { label: "Product shots", Page: ProductPage, tab: "marketing", group: "Build" },
+  skins: { label: "Channel skins", Page: SkinsPage, tab: "marketing", group: "Build" },
+  studio: { label: "Studio", Page: StudioPage, tab: "marketing", group: "Make" },
+}
 
-const current = (): PageId => {
-  const h = location.hash.slice(1).split("?")[0] as PageId
-  return h in PAGES ? h : "guidelines"
+const groupsFor = (tab: KitTab): NavGroup[] => {
+  const groups: NavGroup[] = []
+  for (const [id, p] of Object.entries(PAGES)) {
+    if (p.tab !== tab) continue
+    let g = groups.find((x) => x.label === p.group)
+    if (!g) groups.push((g = { label: p.group, items: [] }))
+    g.items.push({ id, label: p.label })
+  }
+  return groups
+}
+
+const current = (): string => {
+  const h = location.hash.slice(1).split("?")[0]
+  if (h in PAGES) return h
+  return location.pathname.startsWith("/marketing") ? "components" : "guidelines"
 }
 
 export function App() {
-  const [page, setPage] = useState<PageId>(current)
+  const [page, setPage] = useState(current)
   useEffect(() => {
     const on = () => {
       setPage(current())
@@ -34,34 +48,14 @@ export function App() {
     window.addEventListener("hashchange", on)
     return () => window.removeEventListener("hashchange", on)
   }, [])
+  const { Page, label, tab } = PAGES[page]
+  useEffect(() => {
+    document.title = `${label} · ${tab === "brand" ? "Brand" : "Marketing"} · BotSpace Kit`
+  }, [label, tab])
   if (new URLSearchParams(location.search).has("render")) return <RenderView />
-  const { Page } = PAGES[page]
   return (
-    <>
-      <header className="sticky top-0 z-50 bg-ink text-white">
-        <div className="mx-auto flex max-w-7xl items-center gap-6 px-4 md:px-6">
-          <a href="#guidelines" className="flex shrink-0 items-center gap-2 py-4 text-[15px] font-semibold">
-            BotSpace <span className="font-normal text-white/60">Brand</span>
-          </a>
-          <nav className="-mx-1 flex min-w-0 flex-1 gap-1 overflow-x-auto py-2">
-            {(Object.keys(PAGES) as PageId[]).map((p) => (
-              <a
-                key={p}
-                href={`#${p}`}
-                className={cx("shrink-0 rounded-pill px-3 py-1.5 text-sm whitespace-nowrap", p === page ? "bg-white text-ink" : "text-white/75 hover:text-white")}
-              >
-                {PAGES[p].label}
-              </a>
-            ))}
-          </nav>
-          <a href="/" className="hidden shrink-0 text-sm text-white/75 hover:text-white md:block">
-            Product kit
-          </a>
-        </div>
-      </header>
-      <main>
-        <Page />
-      </main>
-    </>
+    <KitShell tab={tab} version={pkg.version} groups={groupsFor(tab)} page={page} title={label}>
+      <Page />
+    </KitShell>
   )
 }

@@ -66,7 +66,7 @@ function Asset({ label, svg, file, bg, children }: { label: string; svg: string;
 
 export function LogoPage() {
   return (
-    <Container className="flex flex-col gap-14 py-14 md:py-20">
+    <Container className="flex flex-col gap-14 py-10 md:py-12">
       <Head eyebrow="Logo" title="Drawn, never typed" lead="A wordmark and a mark, in ink on light grounds and white on dark ones. Use these files; never retype BotSpace in a font." />
       <section className="grid gap-6 md:grid-cols-2">
         <Asset label="Wordmark · ink" svg={wordInk} file="botspace-wordmark-ink.svg" bg={surface.base}>
@@ -168,7 +168,7 @@ export function WritingPage() {
   const doc = docs.find((d) => d.id === id) ?? docs[0]
   useEffect(() => window.scrollTo(0, 0), [id])
   return (
-    <Container className="flex flex-col gap-10 py-14 md:py-20">
+    <Container className="flex flex-col gap-10 py-10 md:py-12">
       <Head
         eyebrow="Writing"
         title="Words are part of the brand"
@@ -183,7 +183,7 @@ export function WritingPage() {
         }
       />
       <div className="grid gap-10 md:grid-cols-[220px_1fr]">
-        <nav className="flex gap-1 overflow-x-auto md:sticky md:top-20 md:flex-col md:self-start">
+        <nav className="flex gap-1 overflow-x-auto md:sticky md:top-32 md:flex-col md:self-start">
           {docs.map((d) => (
             <button
               key={d.id}
@@ -191,7 +191,7 @@ export function WritingPage() {
                 setId(d.id)
                 history.replaceState(null, "", `#writing?c=${d.id}`)
               }}
-              className={cx("shrink-0 rounded-pill px-3 py-1.5 text-left text-sm", d.id === doc.id ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-100")}
+              className={cx("shrink-0 rounded-md px-2 py-1.5 text-left text-sm", d.id === doc.id ? "bg-(--accent) font-medium text-(--foreground)" : "text-(--foreground)/85 hover:bg-(--muted)")}
             >
               {titleOf(d.md)}
             </button>

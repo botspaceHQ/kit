@@ -1,6 +1,7 @@
 import * as React from "react"
 import { ExpandIcon, XIcon } from "lucide-react"
 
+import pkg from "../../package.json"
 import registry from "../../registry.json"
 import { AppFrame, AppRail } from "@/components/kit/app-rail"
 import { Badge } from "@/components/ui/badge"
@@ -14,7 +15,7 @@ import { InboxPage } from "@/examples/inbox"
 import { ReportsPage } from "@/examples/reports"
 import { SettingsPage } from "@/examples/settings"
 
-export const KIT_VERSION = "0.1.0"
+export const KIT_VERSION = pkg.version
 export const REGISTRY_URL = "https://kit.bot.space/r/{name}.json"
 
 const importOf = (d: ComponentDoc) => `import { ${d.name.split(" ")[0]} } from "@botspace/kit"`
