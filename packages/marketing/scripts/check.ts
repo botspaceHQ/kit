@@ -16,6 +16,38 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".js"))) {
   if (!CLIENT.has(f) && /from "motion/.test(js)) errors.push(`${f} imports motion but is static`)
   if (/`[^`]*(bg|text|border)-\$\{/.test(js)) errors.push(`${f} builds a class name at runtime`)
 }
+
+// Every approved text/ground pair must pass WCAG AA (4.5:1).
+const { accents, ink, white, sky, surface } = await import("@botspace/tokens")
+const lum = (hex: string) => {
+  const n = parseInt(hex.slice(1), 16)
+  const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => (v / 255 <= 0.03928 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4))
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+}
+const ratio = (a: string, b: string) => {
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p)
+  return (x + 0.05) / (y + 0.05)
+}
+const pairs: [string, string, string][] = [
+  ["ink on white", ink, white],
+  ["ink on sky", ink, sky],
+  ["ink on surface", ink, surface.container],
+  ...Object.entries(accents).flatMap(([n, a]): [string, string, string][] => [
+    [`ink on ${n} container`, ink, a.container],
+    [`ink on ${n} field`, ink, a.field],
+    [`white on ${n} role`, white, a.base],
+  ]),
+]
+for (const [label, fg, bg] of pairs) if (ratio(fg, bg) < 4.5) errors.push(`contrast: ${label} is ${ratio(fg, bg).toFixed(2)}:1, below AA`)
+
+// Retired names and faces never come back.
+const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]))
+for (const f of walk(root + "src")) {
+  const t = readFileSync(f, "utf8")
+  if (/\bRex\b/.test(t)) errors.push(`${f}: the AI agent has no name (found "Rex")`)
+  if (/Roboto/.test(t)) errors.push(`${f}: fonts are Styrene and Inter only (found "Roboto")`)
+}
+
 if (errors.length) {
   console.error(errors.join("\n"))
   process.exit(1)

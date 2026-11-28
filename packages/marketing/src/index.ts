@@ -29,5 +29,6 @@ export { Phone, SkinHeader, SkinBody, SkinBubble, QuickReplies, SkinCard, EmailM
 export { InboxWindow, InboxConversation, InboxListRow, InboxBubble, InboxEvent, InboxComposer, Avatar, type InboxRow } from "./components/inbox.tsx"
 export { Timeline, Beat, Count, Typed, useT, useBeat, type TimelineProps } from "./components/timeline.tsx"
 export { Glyph, brandGlyphs, productIcons, channelGlyph, type Channel } from "./lib/glyphs.tsx"
+export { Mark, Wordmark, MARK_PATHS, WORD_PATH } from "./components/logo.tsx"
 export { SupportScene, CtwaScene, InstagramScene, WebchatScene, InboxScene, scenes, type SceneId, type SceneProps } from "./scenes/index.tsx"
 export type { Skin, Painting } from "@botspace/tokens"

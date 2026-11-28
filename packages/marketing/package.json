@@ -27,7 +27,9 @@
     },
     "./styles.css": "./dist/styles.css",
     "./package.json": "./package.json",
-    "./paintings/*": "./assets/paintings/*"
+    "./paintings/*": "./assets/paintings/*",
+    "./logo/*": "./assets/logo/*",
+    "./DESIGN.md": "./dist/DESIGN.md"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
@@ -36,8 +38,8 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build.ts && vite build",
-    "build:lib": "node scripts/build.ts",
+    "build": "node scripts/build.ts && vite build && node scripts/design-md.ts",
+    "build:lib": "node scripts/build.ts && node scripts/design-md.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.demo.json --noEmit",
     "test": "node scripts/check.ts",
     "export": "node scripts/export.ts"
@@ -59,6 +61,7 @@
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6",
     "html-to-image": "^1.11.13",
+    "marked": "^15.0.12",
     "motion": "^14.14.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",

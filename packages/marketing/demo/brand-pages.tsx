@@ -26,6 +26,7 @@ import {
   type SceneId,
 } from "../src/index.ts"
 import { paintingSrc } from "./paintings.ts"
+import { ContrastBlock } from "./guideline-pages.tsx"
 
 /* The brand section of kit.bot.space: guidelines, tiles, skins, product fidelity, motion, imagery, Studio. */
 
@@ -138,6 +139,10 @@ export function GuidelinesPage() {
             </StatusChip>
           ))}
         </div>
+      </Block>
+
+      <Block title="Contrast" note="Every approved text and ground pair, measured (WCAG 2). The kit's tests fail if a pair drops below AA. Ink on every container and field passes; white only goes on ink and the deep role colours.">
+        <ContrastBlock />
       </Block>
 
       <Block title="Type" note="Two typefaces. Styrene A for headlines and big numbers, Regular weight, tight tracking. Inter for everything else, including all product UI. The dashboard is Inter only. Numbers use Inter tabular figures. This page falls back to Inter where Styrene is not loaded.">

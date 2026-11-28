@@ -105,4 +105,4 @@ npm test -w @botspace/marketing             # "use client" only on animated part
 node scripts/consumer-test.ts               # from this folder: installs the packed packages in a clean Vite app
 ```
 
-To add a part: write it in `src/components/`, export it from `src/index.ts`, show it in `demo/components-page.tsx` (or `demo/brand-pages.tsx` for brand imagery), and, if it animates, add `"use client"` and its file name to `CLIENT` in `scripts/check.ts`. Raise `version`, add a `CHANGELOG.md` entry and tag `marketing-vX.Y.Z`.
+To add a part: write it in `src/components/`, export it from `src/index.ts`, show it in `demo/components-page.tsx` (or `demo/brand-pages.tsx` for brand imagery), and, if it animates, add `"use client"` and its file name to `CLIENT` in `scripts/check.ts`. Run `npx changeset` from the repo root and open a PR; release is automatic.

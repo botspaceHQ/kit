@@ -1,8 +1,12 @@
-// Writes dist/theme.css (a Tailwind v4 @theme file) from src/tokens.ts. tsc writes dist/index.js.
-// Run: node scripts/build.ts
-import { mkdirSync, writeFileSync } from "node:fs"
+// Writes everything that carries a BotSpace value, from src/tokens.ts and src/product.ts:
+//   dist/theme.css                                   Tailwind v4 theme for bot.space and the marketing kit
+//   dist/tokens.json                                 the same values as W3C design tokens (DTCG 2025.10), for Figma and other tools
+//   ../product/src/styles/botspace-tokens.css        the dashboard kit's colour tokens
+// tsc writes dist/tokens.js. Run: node scripts/build.ts  (add --check to fail instead of writing the product CSS)
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 import { surface, accents, chat, grid, ink, motion, radius, sky, slate, status, type, white, fonts } from "../src/tokens.ts"
+import { productDark, productHeader, productLight, type ProductToken } from "../src/product.ts"
 
 const root = fileURLToPath(new URL("../", import.meta.url))
 const version = (await import("../package.json", { with: { type: "json" } })).default.version
@@ -70,3 +74,72 @@ ${vars.join("\n")}
 mkdirSync(root + "dist", { recursive: true })
 writeFileSync(root + "dist/theme.css", css)
 console.log("tokens: wrote dist/theme.css")
+
+// ---- Product kit colour tokens ------------------------------------------------------------------
+const block = (sel: string, groups: readonly (readonly ProductToken[])[]) =>
+  `${sel} {\n` +
+  groups.map((g) => g.map(([n, v, note]) => `    --${n}: ${v};${note ? ` /* ${note} */` : ""}`).join("\n")).join("\n\n") +
+  "\n}\n"
+const productCss = `${productHeader}\n\n${block(":root", productLight)}\n${block(".dark", productDark)}`
+const productPath = root + "../product/src/styles/botspace-tokens.css"
+if (process.argv.includes("--check")) {
+  if (readFileSync(productPath, "utf8") !== productCss) {
+    console.error("tokens: packages/product/src/styles/botspace-tokens.css is out of date. Edit packages/tokens/src/product.ts and run npm run build -w @botspace/tokens.")
+    process.exit(1)
+  }
+} else {
+  writeFileSync(productPath, productCss)
+  console.log("tokens: wrote ../product/src/styles/botspace-tokens.css")
+}
+
+// Brand and product must agree where they share a meaning.
+const lightMap = Object.fromEntries(productLight.flat().map(([n, v]) => [n, v.toLowerCase()]))
+const same: [string, string, string][] = [
+  ["primary", lightMap.primary, ink],
+  ["success", lightMap.success, status.success.fill],
+  ["success-foreground", lightMap["success-foreground"], status.success.text],
+  ["warning", lightMap.warning, status.warning.fill],
+  ["info", lightMap.info, status.info.fill],
+  ["danger", lightMap.danger, status.danger.fill],
+  ["sidebar", lightMap.sidebar, surface.base],
+]
+for (const [n, a, b] of same)
+  if (a !== b.toLowerCase()) {
+    console.error(`tokens: product --${n} ${a} differs from the brand value ${b}`)
+    process.exit(1)
+  }
+
+// ---- W3C design tokens (DTCG 2025.10) -----------------------------------------------------------
+type Node = { [k: string]: Node | string | number | readonly unknown[] }
+const color = (hex: string, description?: string): Node => ({ $type: "color", $value: hex, ...(description ? { $description: description } : {}) })
+const group = <T,>(o: Record<string, T>, f: (v: T, k: string) => Node): Node => Object.fromEntries(Object.entries(o).map(([k, x]) => [k, f(x, k)]))
+const dtcg: Node = {
+  $schema: "https://www.designtokens.org/schemas/2025.10/format.json",
+  $description: `@botspace/tokens ${version}. Generated from src/tokens.ts. Do not edit.`,
+  color: {
+    ink: color(ink, "Primary. Text, main buttons, the hero ground."),
+    white: color(white),
+    sky: color(sky, "Grid lines on ink and the hero highlight only."),
+    slate: group(slate, (x) => color(x)),
+    accent: group(accents, (a) => ({
+      base: color(a.base, "Marks and illustration. Not body text."),
+      field: color(a.field, "Plain tile ground."),
+      container: color(a.container, "Ground for sections, tiles, images. Never mapped to a role."),
+    })),
+    status: group(status, (x) => ({ fill: color(x.fill, "Status only."), text: color(x.text) })),
+    surface: group(surface, (x) => color(x)),
+    chat: group(chat, (x) => color(x)),
+  },
+  product: {
+    light: Object.fromEntries(productLight.flat().map(([n, v, note]) => [n, color(v, note)])),
+    dark: Object.fromEntries(productDark.flat().map(([n, v, note]) => [n, color(v, note)])),
+  },
+  font: group(fonts, (x) => ({ $type: "fontFamily", $value: x })),
+  dimension: {
+    grid: { $type: "dimension", $value: { value: parseFloat(grid.cell), unit: "px" }, $description: "One grid cell." },
+  },
+  duration: group(motion.duration, (ms) => ({ $type: "duration", $value: { value: ms, unit: "ms" } })),
+  easing: group(motion.ease, (e) => ({ $type: "cubicBezier", $value: [...e] })),
+}
+writeFileSync(root + "dist/tokens.json", JSON.stringify(dtcg, null, 2) + "\n")
+console.log("tokens: wrote dist/tokens.json")

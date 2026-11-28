@@ -3,9 +3,12 @@ import { cx } from "../src/index.ts"
 import { ComponentsPage } from "./components-page.tsx"
 import { GuidelinesPage, ImageryPage, MotionPage, ProductPage, SkinsPage, StudioPage, TilesPage } from "./brand-pages.tsx"
 import { RenderView } from "./render.tsx"
+import { LogoPage, WritingPage } from "./guideline-pages.tsx"
 
 const PAGES = {
   guidelines: { label: "Guidelines", Page: GuidelinesPage },
+  logo: { label: "Logo", Page: LogoPage },
+  writing: { label: "Writing", Page: WritingPage },
   tiles: { label: "Tiles", Page: TilesPage },
   skins: { label: "Channel skins", Page: SkinsPage },
   product: { label: "Product", Page: ProductPage },
@@ -17,7 +20,7 @@ const PAGES = {
 type PageId = keyof typeof PAGES
 
 const current = (): PageId => {
-  const h = location.hash.slice(1) as PageId
+  const h = location.hash.slice(1).split("?")[0] as PageId
   return h in PAGES ? h : "guidelines"
 }
 

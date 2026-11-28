@@ -24,7 +24,8 @@
       "import": "./dist/tokens.js"
     },
     "./theme.css": "./dist/theme.css",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./tokens.json": "./dist/tokens.json"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
@@ -33,7 +34,8 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json && node scripts/build.ts",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "node scripts/build.ts --check"
   },
   "devDependencies": {
     "@types/node": "^24",

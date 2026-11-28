@@ -11,8 +11,15 @@
   "scripts": {
     "build": "npm run build -w @botspace/tokens && npm run build -w @botspace/kit && npm run build -w @botspace/marketing",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "test": "npm run test --workspaces --if-present",
+    "test": "npm run check -w @botspace/tokens && npm run test --workspaces --if-present",
     "dev:product": "npm run dev -w @botspace/kit",
-    "dev:marketing": "npm run dev -w @botspace/marketing"
+    "dev:marketing": "npm run dev -w @botspace/marketing",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only",
+    "release": "changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/changelog-github": "^2.0.0",
+    "@changesets/cli": "^3.1.0"
   }
 }

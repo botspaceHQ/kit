@@ -48,6 +48,6 @@ motion.ease.brand // [0.22, 1, 0.36, 1]
 
 ## Change a token
 
-1. Edit `src/tokens.ts`. Take only role and container values from colors.bot.space: its mid-ramp steps go neon.
-2. `npm run build -w @botspace/tokens`.
-3. Raise `version` in `package.json` (and the `@botspace/tokens` dependency in `packages/marketing`), add a `CHANGELOG.md` entry, and tag `tokens-vX.Y.Z`.
+1. Edit `src/tokens.ts` (brand) or `src/product.ts` (dashboard). Take only role and container values from colors.bot.space: its mid-ramp steps go neon.
+2. `npm run build -w @botspace/tokens`. It writes `dist/theme.css`, `dist/tokens.json` and `packages/product/src/styles/botspace-tokens.css`, and fails if the brand and product values for primary, status or sidebar disagree.
+3. `npx changeset` from the repo root, then open a PR. Versions, the marketing dependency and the changelog are bumped by the Version packages PR.

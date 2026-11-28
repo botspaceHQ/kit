@@ -1,21 +1,27 @@
 name: Release
 
-# One workflow for the three packages. Push a tag; its prefix picks the package and its version
-# must match that package's package.json:
-#   v0.1.2            @botspace/kit (packages/product). Also deploys kit.bot.space (with /brand/).
-#   tokens-v0.1.0     @botspace/tokens (packages/tokens)
-#   marketing-v0.1.0  @botspace/marketing (packages/marketing)
-# npm: trusted publishing (OIDC, no token). Each package needs its own trusted publisher on
-# npmjs.com (botspaceHQ/kit + release.yml). A package's very first publish uses NPM_TOKEN, because
-# npm can only set up trusted publishing for a package that exists.
-# Secrets: VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID (and NPM_TOKEN for first publishes).
+# Runs on every push to main. Nobody tags by hand.
+# 1. kit.bot.space is redeployed from main (product kit at /, brand section at /brand/), so the
+#    reference site always shows what is on main.
+# 2. Changesets keeps a "Version packages" PR open with the version bumps and changelogs from the
+#    .changeset/*.md files merged since the last release. Merging that PR publishes every package
+#    whose version is not on npm yet, tags it (@botspace/marketing@0.2.0) and makes a GitHub release.
+# 3. botspaceHQ/website gets the new versions from Renovate, which opens and automerges the bump
+#    once the website's checks pass. See docs/consumers.md.
+#
+# npm: trusted publishing (OIDC). Each package needs a trusted publisher on npmjs.com
+# (botspaceHQ/kit + release.yml). A package's very first publish uses NPM_TOKEN, because npm can
+# only set up trusted publishing for a package that exists.
+# Secrets: VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID, NPM_TOKEN (first publishes only).
+# Repo setting: Actions > General > "Allow GitHub Actions to create and approve pull requests".
 
 on:
   push:
-    tags: ["v*", "tokens-v*", "marketing-v*"]
+    branches: [main]
 
 permissions:
-  contents: read
+  contents: write # tags and GitHub releases
+  pull-requests: write # the Version packages PR
   id-token: write # npm trusted publishing and provenance
 
 concurrency: release
@@ -25,59 +31,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
           registry-url: https://registry.npmjs.org
-      - name: Pick the package from the tag
-        id: pkg
-        run: |
-          case "$GITHUB_REF_NAME" in
-            tokens-v*)    echo "dir=packages/tokens" >> "$GITHUB_OUTPUT";    echo "version=${GITHUB_REF_NAME#tokens-v}" >> "$GITHUB_OUTPUT" ;;
-            marketing-v*) echo "dir=packages/marketing" >> "$GITHUB_OUTPUT"; echo "version=${GITHUB_REF_NAME#marketing-v}" >> "$GITHUB_OUTPUT" ;;
-            v*)           echo "dir=packages/product" >> "$GITHUB_OUTPUT";   echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT" ;;
-          esac
-      - name: Tag matches package.json
-        run: test "$(node -p "require('./${{ steps.pkg.outputs.dir }}/package.json').version")" = "${{ steps.pkg.outputs.version }}"
       - run: npm ci
       - run: npm run build
+      - run: git diff --exit-code # generated files are committed and current
+      - run: npm test
       - run: node scripts/consumer-test.ts
         working-directory: packages/product
       - run: node scripts/consumer-test.ts
         working-directory: packages/marketing
       # Trusted publishing needs npm 11.5.1 or later.
       - run: npm install -g npm@latest
-      - name: Publish to npm
-        working-directory: ${{ steps.pkg.outputs.dir }}
-        run: |
-          N=$(node -p 'require("./package.json").name')
-          V=$(node -p 'require("./package.json").version')
-          if npm view "$N@$V" version >/dev/null 2>&1; then
-            echo "$N@$V is already on npm: skip"
-          else
-            npm publish --provenance --access public
-          fi
+      - name: Version PR or publish
+        id: changesets
+        uses: changesets/action@v1
+        with:
+          version: npm run version-packages
+          publish: npm run release
+          title: Version packages
+          commit: Version packages
+          createGithubReleases: true
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-      # kit.bot.space = the product kit at / and the brand section (marketing preview) at /brand/.
-      # Either package's release redeploys both, so the live site always has the latest of each.
-      - name: Deploy site/ to kit.bot.space
-        if: steps.pkg.outputs.dir == 'packages/product' || steps.pkg.outputs.dir == 'packages/marketing'
-        working-directory: packages/product
+          NPM_CONFIG_PROVENANCE: true
+      - name: Deploy kit.bot.space
         run: |
-          mkdir -p site/brand
-          cp ../marketing/preview/index.html site/brand/index.html
-          npx --yes vercel@latest deploy site --prod --yes --token "$VERCEL_TOKEN"
+          rm -rf packages/product/site/brand
+          cp -r packages/marketing/preview packages/product/site/brand
+          npx --yes vercel@latest deploy packages/product/site --prod --yes --token "$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
       - name: Check kit.bot.space
-        if: steps.pkg.outputs.dir == 'packages/product' || steps.pkg.outputs.dir == 'packages/marketing'
         run: |
           sleep 10
-          curl -fsS https://kit.bot.space/ -o /dev/null
-          curl -fsS https://kit.bot.space/brand/ -o /dev/null
-          curl -fsS https://kit.bot.space/r/registry.json -o /dev/null
-          curl -fsS https://kit.bot.space/r/data-table.json -o /dev/null
+          for p in / /brand/ /brand/design.md; do curl -fsS "https://kit.bot.space$p" -o /dev/null; done
