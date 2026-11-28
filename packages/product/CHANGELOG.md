@@ -8,6 +8,12 @@ All changes to `@botspace/kit` are in this file. The kit follows [semantic versi
 
 While the kit is at 0.x, apps pin an exact version.
 
+## 0.1.2
+
+### Patch Changes
+
+- [#2](https://github.com/botspaceHQ/kit/pull/2) [`cbfda82`](https://github.com/botspaceHQ/kit/commit/cbfda829c91788675b6e0fe792029336bb91278f) Thanks [@onemoremayur](https://github.com/onemoremayur)! - The colour tokens file is now generated from @botspace/tokens, and the reference site links to the brand section at kit.bot.space/brand.
+
 ## 0.1.1 (21 Oct 2026)
 
 No change to components or styles.
