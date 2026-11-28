@@ -5,6 +5,7 @@
 // Run: node scripts/build-lib.ts
 import { execSync } from "node:child_process"
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
+import { createRequire } from "node:module"
 import { dirname, join, relative } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -47,8 +48,11 @@ for (const file of walk(root + "dist").filter((f) => f.endsWith(".d.ts"))) {
 
 /* 4. styles.css: the shadcn base (variants and animations), the tokens, the kit theme map. The app's
       Tailwind compiles it, so it stays source CSS. tw-animate-css is a dependency of the package. */
-const version = JSON.parse(read("node_modules/shadcn/package.json")).version as string
-const shadcnCss = read("node_modules/shadcn/dist/tailwind.css")
+// Resolve shadcn wherever npm put it (hoisted to the workspace root, or local).
+// shadcn exports tailwind.css but not package.json, so walk up from the CSS file.
+const shadcnDir = dirname(dirname(createRequire(root + "package.json").resolve("shadcn/tailwind.css")))
+const version = JSON.parse(readFileSync(join(shadcnDir, "package.json"), "utf8")).version as string
+const shadcnCss = readFileSync(join(shadcnDir, "dist/tailwind.css"), "utf8")
 writeFileSync(
   root + "dist/styles.css",
   [

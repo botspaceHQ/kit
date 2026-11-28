@@ -14,7 +14,14 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      # Type check, registry, reference site, design-system export, npm package.
+      # tokens, then the product kit (type check, registry, reference site, design-system export,
+      # npm package), then the marketing kit (package and preview page).
       - run: npm run build
-      # A clean Vite app installs the packed package, imports the styles and builds.
+      - run: npm run typecheck -w @botspace/marketing
+      # Static parts stay server-safe, animated parts keep "use client".
+      - run: npm test -w @botspace/marketing
+      # Clean Vite apps install the packed packages, import the styles and build.
       - run: node scripts/consumer-test.ts
+        working-directory: packages/product
+      - run: node scripts/consumer-test.ts
+        working-directory: packages/marketing

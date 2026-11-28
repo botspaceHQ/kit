@@ -28,7 +28,10 @@ site
 # generated
 ds-dist
 ds-out
-ds/generated
+**/ds/generated
 
 # internal plan, not for the public repo
 plan
+
+# marketing preview build
+packages/marketing/preview
