@@ -1,0 +1,83 @@
+# @botspace/marketing
+
+The BotSpace marketing kit: the parts bot.space and our creatives are built from. React 19 and Tailwind v4, built on `@botspace/tokens`. Static parts are server-component safe; the four animated parts are client components built on Motion for React.
+
+## Use in a Next.js app
+
+```bash
+npm install @botspace/marketing @botspace/tokens motion
+```
+
+```css
+/* app/globals.css */
+@import "tailwindcss";
+@import "@botspace/tokens/theme.css";
+@import "@botspace/marketing/styles.css";
+@source "../node_modules/@botspace/marketing/dist"; /* relative to this CSS file */
+```
+
+Load Styrene and Inter with `next/font` as `--font-styrene` and `--font-inter` on `<html>` (see the tokens README). Then import parts from the package in any server or client component:
+
+```tsx
+import { Hero, Highlight, CycleButton, PhoneFrame, ChatDemo } from "@botspace/marketing"
+```
+
+## Parts
+
+Static (server-safe):
+
+| Part | What |
+| --- | --- |
+| `Section`, `Container` | A page band on a flat ground (`white`, `slate`, `ink` or an accent), and the page width. Sections never carry the grid. |
+| `Eyebrow`, `Display`, `Lead`, `SectionHeader` | Type: label, Styrene headline, paragraph, and the three stacked. |
+| `Hero`, `Highlight` | The black hero with the perspective grid floor. The one place text sits over the grid. `Highlight` sets a word in sky. |
+| `GridFloor`, `GridField` | The perspective floor, and a flat grid ground for image frames. |
+| `MediaFrame`, `Float` | An accent ground with grid and sparkles that holds an image or product UI. `Float` pins a chip to a corner. |
+| `AccentTile`, `NumberTile` | Feature tile (image on grid above, copy on flat accent below; `soon` marks what is not live) and a big-number tile. |
+| `Marquee`, `LogoMarquee` | CSS-loop bands for logos and reviews. Pause on hover. |
+| `ReviewCard` | A quote on white or flat accent. |
+| `PricingCard`, `PricingGrid`, `Check` | Plans. Prices are props. |
+| `Button`, `CycleButton` | Pill buttons. `CycleButton` walks through the six accents: hero only, once. |
+| `StatusChip`, `StatChip` | Status mark (status colours only) and the white chip that floats over imagery. |
+| `PhoneFrame`, `ChatBubble`, `TypingDots` | Product imagery: a phone with a chat. |
+| `Sparkle` | The four-point sparkle. |
+
+Animated (`"use client"`):
+
+| Part | What | Drive it from Remotion |
+| --- | --- | --- |
+| `ChatDemo` | A chat that plays out: the customer writes, the AI agent types and answers. Starts in view, loops. | `step` = lines shown |
+| `StepList` | Steps that tick off one by one. | `done` = steps ticked |
+| `Counter` | Counts up in view; `tick` keeps it rising like a live counter. | `value` |
+| `Reveal` | Fades content in once on scroll. | — |
+
+Under prefers-reduced-motion every part shows its final frame.
+
+## Rules built in
+
+- No text on the grid inside cards. `MediaFrame` takes images and product UI only; `AccentTile` puts copy on flat colour under it. Only `Hero` puts text over the grid.
+- Accents are for rhythm, never mapped to agent roles or features.
+- One AI agent, unnamed. Default chat header subtitle is "AI agent".
+- Class names are static maps, so Tailwind finds every class through `@source`.
+
+## Creatives as code
+
+Any static creative built from these parts can be animated, because the animated parts take a controlled prop. In a Remotion composition:
+
+```tsx
+const frame = useCurrentFrame()
+<ChatDemo lines={lines} step={Math.floor(frame / 30)} />
+```
+
+For OG images and other non-CSS renderers, read values from `@botspace/tokens` in JS.
+
+## Work on the kit
+
+```bash
+npm run dev -w @botspace/marketing          # the preview page (demo/)
+npm run build -w @botspace/marketing        # dist/ (package) and preview/index.html (one file)
+npm test -w @botspace/marketing             # "use client" only on animated parts, no runtime class names
+node scripts/consumer-test.ts               # from this folder: installs the packed packages in a clean Vite app
+```
+
+To add a part: write it in `src/components/`, export it from `src/index.ts`, show it in `demo/app.tsx`, and, if it animates, add `"use client"` and its file name to `CLIENT` in `scripts/check.ts`. Raise `version`, add a `CHANGELOG.md` entry and tag `marketing-vX.Y.Z`.

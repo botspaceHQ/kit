@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "@botspace/tokens/theme.css";
+@import "../src/styles.css";
+@source "../src";
+@source "./";
+
+/* The preview loads Inter only. The site loads Styrene with next/font; here display falls back to Inter. */
+html {
+  font-family: var(--font-sans);
+  background: var(--color-white);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+html body {
+  background: var(--color-white);
+  color: var(--color-ink);
+}

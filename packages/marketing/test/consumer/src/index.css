@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "@botspace/tokens/theme.css";
+@import "@botspace/marketing/styles.css";
+@source "../node_modules/@botspace/marketing/dist";

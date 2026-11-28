@@ -1,0 +1,65 @@
+/* Animations and grid utilities for the marketing kit.
+   Use:  @import "tailwindcss";
+         @import "@botspace/tokens/theme.css";
+         @import "@botspace/marketing/styles.css";
+         @source "../node_modules/@botspace/marketing/dist";
+   Every animation runs under motion-safe:, so prefers-reduced-motion shows the final frame. */
+
+@theme {
+  --animate-marquee: bs-marquee var(--marquee-duration, var(--motion-marquee, 40s)) linear infinite;
+  --animate-marquee-reverse: bs-marquee var(--marquee-duration, var(--motion-marquee, 40s)) linear infinite reverse;
+  --animate-cycle: bs-cycle var(--motion-cycle, 9s) linear infinite;
+  --animate-grid-drift: bs-grid-drift 3.2s linear infinite;
+  --animate-twinkle: bs-twinkle 3.6s ease-in-out infinite;
+  --animate-float: bs-float 6s ease-in-out infinite;
+  --animate-typing: bs-typing 1.2s ease-in-out infinite;
+
+  @keyframes bs-marquee {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(-50%, 0, 0); }
+  }
+  /* The hero CTA walks through the six accent containers. Text stays ink. */
+  @keyframes bs-cycle {
+    0%, 100% { background-color: var(--color-blue-container); }
+    16.66% { background-color: var(--color-yellow-container); }
+    33.33% { background-color: var(--color-magenta-container); }
+    50% { background-color: var(--color-green-container); }
+    66.66% { background-color: var(--color-purple-container); }
+    83.33% { background-color: var(--color-rose-container); }
+  }
+  @keyframes bs-grid-drift {
+    from { background-position: 0 0; }
+    to { background-position: 0 var(--grid-cell, 56px); }
+  }
+  @keyframes bs-twinkle {
+    0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    50% { transform: scale(0.72) rotate(20deg); opacity: 0.7; }
+  }
+  @keyframes bs-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes bs-typing {
+    0%, 70%, 100% { opacity: 0.3; transform: translateY(0); }
+    35% { opacity: 1; transform: translateY(-2px); }
+  }
+}
+
+/* The brand grid: one cell size, thin lines. On ink the lines are sky; on accents they are ink at 9%.
+   Use only in the hero and behind images. Never behind text in cards or text sections. */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-color, var(--grid-line-on-accent)) var(--grid-line, 1px), transparent var(--grid-line, 1px)),
+    linear-gradient(to bottom, var(--grid-color, var(--grid-line-on-accent)) var(--grid-line, 1px), transparent var(--grid-line, 1px));
+  background-size: var(--grid-cell, 56px) var(--grid-cell, 56px);
+}
+@utility grid-on-ink {
+  --grid-color: var(--grid-line-on-ink);
+}
+@utility grid-on-accent {
+  --grid-color: var(--grid-line-on-accent);
+}
+@utility font-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum", "cv11";
+}
