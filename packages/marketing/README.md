@@ -31,7 +31,10 @@ Static (server-safe):
 | `Section`, `Container` | A page band on a flat ground (`white`, `slate`, `ink` or an accent), and the page width. Sections never carry the grid. |
 | `Eyebrow`, `Display`, `Lead`, `SectionHeader` | Type: label, Styrene headline, paragraph, and the three stacked. |
 | `Hero`, `Highlight` | The black hero. Copy on flat ink; the perspective grid floor sits below it, behind imagery only. `Highlight` sets a word in sky. |
-| `GridFloor`, `GridField` | The perspective floor, and a flat grid ground for image frames. |
+| `PerspectiveGrid` (alias `GridFloor`) | The hero floor from the Framer draft: a canvas grid projected in screen space (no shimmer, no lost far lines), rows sweeping toward the viewer, a slow hue drift, paused off-screen, one still frame under reduced motion. Fills its parent. Client component. |
+| `FlatGrid` | The section grid from the Framer draft: sky lines at 0.28 in 60/48/28 px cells, faded with a mask so it melts into any surface. Behind imagery only. |
+| `GridField` | The tile grid ground (50 px cells, 2 px lines) for image frames and tiles. |
+| `HUE_DURATION` | One tempo (40 s per turn) for every hue effect, so they never drift apart. |
 | `MediaFrame`, `Float` | An accent ground with grid and sparkles that holds an image or product UI. `Float` pins a chip to a corner. |
 | `AccentTile`, `NumberTile` | Feature tile (image on grid above, copy on flat accent below; `soon` marks what is not live) and a big-number tile. |
 | `Marquee`, `LogoMarquee` | CSS-loop bands for logos and reviews. Pause on hover. |

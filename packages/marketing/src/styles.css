@@ -10,6 +10,7 @@
   --animate-marquee-reverse: bs-marquee var(--marquee-duration, var(--motion-marquee, 40s)) linear infinite reverse;
   --animate-cycle: bs-cycle var(--motion-cycle, 9s) linear infinite;
   --animate-grid-drift: bs-grid-drift 3.2s linear infinite;
+  --animate-hue: bs-hue var(--hue-timing, 40s linear infinite);
   --animate-twinkle: bs-twinkle 3.6s ease-in-out infinite;
   --animate-float: bs-float 6s ease-in-out infinite;
   --animate-typing: bs-typing 1.2s ease-in-out infinite;
@@ -30,6 +31,10 @@
   @keyframes bs-grid-drift {
     from { background-position: 0 0; }
     to { background-position: 0 var(--grid-cell, 50px); }
+  }
+  @keyframes bs-hue {
+    from { filter: hue-rotate(0deg); }
+    to { filter: hue-rotate(360deg); }
   }
   @keyframes bs-twinkle {
     0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
@@ -71,5 +76,24 @@
   @supports (corner-shape: superellipse(2)) {
     border-radius: calc(var(--r, 20px) * 2.21);
     corner-shape: superellipse(2.29);
+  }
+}
+
+/* FlatGrid: sky lines on a section, faded with a mask (not a colour overlay) so it melts into any
+   surface. Cells are 60 px, 48 px below 1200 px wide and 28 px below 810 px. From the Framer draft. */
+@layer components {
+  .bs-flat-grid {
+    --fg-cell: 60px;
+    background-image:
+      repeating-linear-gradient(to right, var(--fg-color) 0px, var(--fg-color) var(--fg-w), transparent var(--fg-w), transparent var(--fg-cell)),
+      repeating-linear-gradient(to bottom, var(--fg-color) 0px, var(--fg-color) var(--fg-w), transparent var(--fg-w), transparent var(--fg-cell));
+    -webkit-mask-image: var(--fg-mask);
+    mask-image: var(--fg-mask);
+  }
+  @media (max-width: 1199.98px) {
+    .bs-flat-grid { --fg-cell: 48px; }
+  }
+  @media (max-width: 809.98px) {
+    .bs-flat-grid { --fg-cell: 28px; }
   }
 }

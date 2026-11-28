@@ -5,7 +5,7 @@ import { readdirSync, readFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 
 const root = fileURLToPath(new URL("../", import.meta.url))
-const CLIENT = new Set(["chat-demo.js", "step-list.js", "counter.js", "reveal.js", "timeline.js"])
+const CLIENT = new Set(["perspective-grid.js", "chat-demo.js", "step-list.js", "counter.js", "reveal.js", "timeline.js"])
 const dir = root + "dist/components/"
 const errors: string[] = []
 for (const f of readdirSync(dir).filter((f) => f.endsWith(".js"))) {
@@ -40,12 +40,15 @@ const pairs: [string, string, string][] = [
 ]
 for (const [label, fg, bg] of pairs) if (ratio(fg, bg) < 4.5) errors.push(`contrast: ${label} is ${ratio(fg, bg).toFixed(2)}:1, below AA`)
 
-// Retired names and faces never come back.
+// Retired names and faces never come back. The old agent name is spelled from char codes so it
+// appears nowhere in the repo, this check included.
+const retiredName = new RegExp(`\\b${String.fromCharCode(82, 101, 120)}\\b`, "i")
 const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]))
-for (const f of walk(root + "src")) {
+for (const f of ["src", "demo", "docs", "scripts", "README.md", "CHANGELOG.md"].flatMap((p) => (p.includes(".") ? [root + p] : walk(root + p)))) {
+  if (!/\.(tsx?|md|css)$/.test(f)) continue
   const t = readFileSync(f, "utf8")
-  if (/\bRex\b/.test(t)) errors.push(`${f}: the AI agent has no name (found "Rex")`)
-  if (/Roboto/.test(t)) errors.push(`${f}: fonts are Styrene and Inter only (found "Roboto")`)
+  if (retiredName.test(t)) errors.push(`${f}: the AI agent has no name (found the retired agent name)`)
+  if (!f.endsWith("scripts/check.ts") && /Roboto/.test(t)) errors.push(`${f}: fonts are Styrene and Inter only (found "Roboto")`)
 }
 
 if (errors.length) {
