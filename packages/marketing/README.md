@@ -30,7 +30,7 @@ Static (server-safe):
 | --- | --- |
 | `Section`, `Container` | A page band on a flat ground (`white`, `slate`, `ink` or an accent), and the page width. Sections never carry the grid. |
 | `Eyebrow`, `Display`, `Lead`, `SectionHeader` | Type: label, Styrene headline, paragraph, and the three stacked. |
-| `Hero`, `Highlight` | The black hero with the perspective grid floor. The one place text sits over the grid. `Highlight` sets a word in sky. |
+| `Hero`, `Highlight` | The black hero. Copy on flat ink; the perspective grid floor sits below it, behind imagery only. `Highlight` sets a word in sky. |
 | `GridFloor`, `GridField` | The perspective floor, and a flat grid ground for image frames. |
 | `MediaFrame`, `Float` | An accent ground with grid and sparkles that holds an image or product UI. `Float` pins a chip to a corner. |
 | `AccentTile`, `NumberTile` | Feature tile (image on grid above, copy on flat accent below; `soon` marks what is not live) and a big-number tile. |
@@ -80,7 +80,7 @@ Files land in `exports/`. Needs Playwright's Chromium and ffmpeg on the machine.
 
 ## Rules built in
 
-- No text on the grid inside cards. `MediaFrame` takes images and product UI only; `AccentTile` puts copy on flat colour under it. Only `Hero` puts text over the grid.
+- Text never sits on the grid, anywhere. `MediaFrame` takes images and product UI only; `AccentTile` puts copy on flat colour under it; `Hero` keeps its copy on flat ink above the grid floor.
 - Accents are for rhythm, never mapped to agent roles or features.
 - One AI agent, unnamed. Default chat header subtitle is "AI agent".
 - Class names are static maps, so Tailwind finds every class through `@source`.

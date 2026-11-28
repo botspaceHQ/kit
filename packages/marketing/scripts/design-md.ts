@@ -34,7 +34,7 @@ BotSpace builds AI agents for e-commerce. Live today: sales and support. Coming 
 - The six accents (blue, yellow, magenta, green, purple, rose) are grounds for sections, tiles and images. They are never assigned to the AI agent, a role or a feature.
 - Status colours are for status only, inside product UI.
 - Two typefaces: Styrene A for display, Inter for everything else. The dashboard is Inter only. No mono.
-- The grid is part of the brand: 50px cells. Text sits over the grid only in the hero. Inside cards the grid holds images, never text.
+- The grid is part of the brand: 50px cells. Text never sits on the grid, the hero included: the grid holds images and product UI only, and copy sits on flat colour.
 - One AI agent, with no name. Write "the AI agent". Never "Rex", never "chatbot".
 - Under prefers-reduced-motion, everything shows its final frame.
 - Use the components and tokens below; do not hand-pick colours or redraw the logo.
