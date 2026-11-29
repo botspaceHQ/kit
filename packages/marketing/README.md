@@ -56,6 +56,20 @@ Animated (`"use client"`):
 
 Under prefers-reduced-motion every part shows its final frame.
 
+## Icons
+
+`DuoIcon` draws BotSpace's own solid duotone icons for products and channels. The light layer takes the accent's Material container role and the dark layer its on-container role. Each icon has a default accent (WhatsApp green, Instagram magenta, Sales green, Support purple, and so on); pass `accent` only to override it.
+
+```tsx
+import { DuoIcon } from "@botspace/marketing"
+
+<DuoIcon name="whatsapp" size={32} />
+<DuoIcon name="sales" accent="blue" mode="dark" title="Sales" />
+<DuoIcon name="support" light="var(--icon-light)" dark="var(--icon-dark)" />
+```
+
+Names: `whatsapp`, `instagram`, `messenger`, `website`, `email`, `voice`, `ai-agent`, `copilot`, `insights`, `sales`, `support`, `social`, `operations`, `helpdesk`, `campaigns`, `integrations`, `partners`, `refer`. The full set (and how to draw a new icon) is in `icons/README.md` in the repo; add `site: true` to a definition to ship it here.
+
 ## Brand imagery (from the old brand.bot.space)
 
 The tile system, channel skins and scenes that used to live in botspaceHQ/brand. Same rules, now as React parts. See [docs/fidelity.md](docs/fidelity.md) for how product is simplified in imagery, and kit.bot.space/brand for every part on a page.

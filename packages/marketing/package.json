@@ -37,8 +37,8 @@
     "provenance": true
   },
   "scripts": {
-    "dev": "vite",
-    "build": "node scripts/build.ts && vite build && node scripts/design-md.ts",
+    "dev": "node scripts/icons.ts && vite",
+    "build": "node scripts/icons.ts && node scripts/build.ts && vite build && node scripts/design-md.ts",
     "build:lib": "node scripts/build.ts && node scripts/design-md.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.demo.json --noEmit",
     "test": "node scripts/check.ts",

@@ -4,6 +4,7 @@ import { ComponentsPage } from "./components-page.tsx"
 import { GuidelinesPage, ImageryPage, MotionPage, ProductPage, SkinsPage, StudioPage, TilesPage } from "./brand-pages.tsx"
 import { RenderView } from "./render.tsx"
 import { LogoPage, WritingPage } from "./guideline-pages.tsx"
+import { IconsPage } from "./icons-page.tsx"
 import { KitShell, type KitTab, type NavGroup } from "./shell.tsx"
 
 // This app serves two tabs of kit.bot.space: Brand (/brand/) and Marketing (/marketing/). Page ids
@@ -18,6 +19,7 @@ const PAGES: Record<string, { label: string; Page: ComponentType; tab: Exclude<K
   tiles: { label: "Tiles", Page: TilesPage, tab: "marketing", group: "Build" },
   product: { label: "Product shots", Page: ProductPage, tab: "marketing", group: "Build" },
   skins: { label: "Channel skins", Page: SkinsPage, tab: "marketing", group: "Build" },
+  icons: { label: "Icons", Page: IconsPage, tab: "marketing", group: "Build" },
   studio: { label: "Studio", Page: StudioPage, tab: "marketing", group: "Make" },
 }
 

@@ -1,0 +1,2958 @@
+{
+  "shopping-cart": {
+    "name": "Shopping cart",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "order",
+      "abandoned cart"
+    ]
+  },
+  "shopping-cart-plus": {
+    "name": "Add to cart",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "order",
+      "abandoned cart",
+      "add"
+    ]
+  },
+  "shopping-cart-minus": {
+    "name": "Remove from cart",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "order",
+      "abandoned cart",
+      "remove"
+    ]
+  },
+  "shopping-cart-check": {
+    "name": "Cart ready",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "order",
+      "abandoned cart",
+      "checkout",
+      "done"
+    ]
+  },
+  "shopping-cart-clock": {
+    "name": "Abandoned cart",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "cart",
+      "basket",
+      "checkout",
+      "buy",
+      "order",
+      "abandoned cart",
+      "abandoned",
+      "recovery",
+      "reminder"
+    ]
+  },
+  "shopping-basket": {
+    "name": "Shopping basket",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "basket",
+      "grocery",
+      "cart",
+      "buy"
+    ]
+  },
+  "shopping-bag": {
+    "name": "Shopping bag",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "bag",
+      "tote",
+      "shop",
+      "purchase",
+      "retail"
+    ]
+  },
+  "shopping-bag-plus": {
+    "name": "Add to bag",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "bag",
+      "tote",
+      "shop",
+      "purchase",
+      "retail",
+      "add"
+    ]
+  },
+  "shopping-bag-check": {
+    "name": "Purchased",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "bag",
+      "tote",
+      "shop",
+      "purchase",
+      "retail",
+      "bought",
+      "order placed"
+    ]
+  },
+  "shopping-bag-heart": {
+    "name": "Wishlist bag",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "bag",
+      "tote",
+      "shop",
+      "purchase",
+      "retail",
+      "favourite",
+      "wishlist"
+    ]
+  },
+  "store": {
+    "name": "Store",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c"
+    ]
+  },
+  "online-store": {
+    "name": "Online store",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "website",
+      "ecommerce",
+      "web shop",
+      "storefront",
+      "browser"
+    ]
+  },
+  "price-tag": {
+    "name": "Price tag",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "price",
+      "tag",
+      "label",
+      "cost",
+      "sku"
+    ]
+  },
+  "price-tag-up": {
+    "name": "Price rise",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "price",
+      "tag",
+      "label",
+      "cost",
+      "sku",
+      "increase",
+      "markup"
+    ]
+  },
+  "price-tag-down": {
+    "name": "Price drop",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "price",
+      "tag",
+      "label",
+      "cost",
+      "sku",
+      "sale",
+      "markdown",
+      "decrease"
+    ]
+  },
+  "price-tag-check": {
+    "name": "Price set",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "price",
+      "tag",
+      "label",
+      "cost",
+      "sku",
+      "approved"
+    ]
+  },
+  "price-tag-star": {
+    "name": "Featured product",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "price",
+      "tag",
+      "label",
+      "cost",
+      "sku",
+      "highlight",
+      "best seller"
+    ]
+  },
+  "discount": {
+    "name": "Discount",
+    "category": "Commerce",
+    "sub": "Discounts & offers",
+    "tags": [
+      "sale",
+      "offer",
+      "percent",
+      "promo",
+      "deal",
+      "coupon"
+    ]
+  },
+  "coupon": {
+    "name": "Coupon",
+    "category": "Commerce",
+    "sub": "Discounts & offers",
+    "tags": [
+      "voucher",
+      "ticket",
+      "promo code",
+      "offer",
+      "discount"
+    ]
+  },
+  "gift": {
+    "name": "Gift",
+    "category": "Commerce",
+    "sub": "Discounts & offers",
+    "tags": [
+      "present",
+      "reward",
+      "surprise",
+      "offer",
+      "loyalty"
+    ]
+  },
+  "barcode": {
+    "name": "Barcode",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "scan",
+      "sku",
+      "inventory",
+      "product code"
+    ]
+  },
+  "qr-code": {
+    "name": "QR code",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "scan",
+      "qr",
+      "pay",
+      "link"
+    ]
+  },
+  "package": {
+    "name": "Package",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order"
+    ]
+  },
+  "package-search": {
+    "name": "Find package",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "track",
+      "lookup",
+      "where is my order"
+    ]
+  },
+  "package-check": {
+    "name": "Shipped",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "delivered",
+      "fulfilled",
+      "order shipped"
+    ]
+  },
+  "package-clock": {
+    "name": "Pending shipment",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "processing",
+      "awaiting"
+    ]
+  },
+  "package-back": {
+    "name": "Return",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "rto",
+      "refund",
+      "returned"
+    ]
+  },
+  "package-close": {
+    "name": "Cancelled order",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "cancel",
+      "failed"
+    ]
+  },
+  "storage-box": {
+    "name": "Storage box",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "archive",
+      "inventory",
+      "stock",
+      "box"
+    ]
+  },
+  "delivery-truck": {
+    "name": "Delivery truck",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "shipping",
+      "delivery",
+      "courier",
+      "logistics",
+      "van"
+    ]
+  },
+  "delivery-truck-clock": {
+    "name": "Out for delivery",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "shipping",
+      "delivery",
+      "courier",
+      "logistics",
+      "van",
+      "eta",
+      "in transit"
+    ]
+  },
+  "delivery-truck-check": {
+    "name": "Delivered",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "shipping",
+      "delivery",
+      "courier",
+      "logistics",
+      "van",
+      "done"
+    ]
+  },
+  "location-pin": {
+    "name": "Location pin",
+    "category": "Time & places",
+    "sub": "Location & maps",
+    "tags": [
+      "address",
+      "map",
+      "marker",
+      "place",
+      "delivery address"
+    ]
+  },
+  "location-pin-check": {
+    "name": "Address verified",
+    "category": "Time & places",
+    "sub": "Location & maps",
+    "tags": [
+      "address",
+      "map",
+      "marker",
+      "place",
+      "delivery address",
+      "verified"
+    ]
+  },
+  "location-pin-plus": {
+    "name": "Add address",
+    "category": "Time & places",
+    "sub": "Location & maps",
+    "tags": [
+      "address",
+      "map",
+      "marker",
+      "place",
+      "delivery address",
+      "new"
+    ]
+  },
+  "order-tracking": {
+    "name": "Order tracking",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "track",
+      "shipment",
+      "where is my order",
+      "wismo",
+      "delivery status"
+    ]
+  },
+  "warehouse": {
+    "name": "Warehouse",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "inventory",
+      "fulfilment",
+      "storage",
+      "stock",
+      "logistics"
+    ]
+  },
+  "catalog": {
+    "name": "Catalogue",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "products",
+      "book",
+      "collection",
+      "menu",
+      "brochure"
+    ]
+  },
+  "template": {
+    "name": "Template",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "layout",
+      "message template",
+      "draft",
+      "format"
+    ]
+  },
+  "note": {
+    "name": "Note",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "sticky note",
+      "memo",
+      "internal note",
+      "comment"
+    ]
+  },
+  "quick-reply": {
+    "name": "Quick reply",
+    "category": "Communication",
+    "sub": "Chat",
+    "tags": [
+      "canned response",
+      "saved reply",
+      "shortcut",
+      "macro"
+    ]
+  },
+  "flow": {
+    "name": "Flow",
+    "category": "Support & AI",
+    "sub": "Automation",
+    "tags": [
+      "workflow",
+      "automation",
+      "journey",
+      "builder",
+      "steps"
+    ]
+  },
+  "attachment": {
+    "name": "Attachment",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "paperclip",
+      "attach",
+      "file",
+      "upload"
+    ]
+  },
+  "pin": {
+    "name": "Pin",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "pushpin",
+      "pinned",
+      "stick",
+      "keep"
+    ]
+  },
+  "cursor": {
+    "name": "Click",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "cursor",
+      "pointer",
+      "click",
+      "ads",
+      "tap",
+      "select"
+    ]
+  },
+  "target": {
+    "name": "Target",
+    "category": "Money",
+    "sub": "Analytics",
+    "tags": [
+      "goal",
+      "aim",
+      "audience",
+      "focus",
+      "objective"
+    ]
+  },
+  "trophy": {
+    "name": "Trophy",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "award",
+      "win",
+      "achievement",
+      "best",
+      "prize"
+    ]
+  },
+  "crown": {
+    "name": "VIP",
+    "category": "People",
+    "sub": "Customers",
+    "tags": [
+      "crown",
+      "premium",
+      "loyalty",
+      "top customer",
+      "king"
+    ]
+  },
+  "rocket": {
+    "name": "Launch",
+    "category": "Money",
+    "sub": "Analytics",
+    "tags": [
+      "rocket",
+      "start",
+      "boost",
+      "go live",
+      "fast"
+    ]
+  },
+  "lightbulb": {
+    "name": "Idea",
+    "category": "Support & AI",
+    "sub": "AI",
+    "tags": [
+      "lightbulb",
+      "tip",
+      "insight",
+      "suggestion"
+    ]
+  },
+  "globe": {
+    "name": "Globe",
+    "category": "World",
+    "sub": "Places",
+    "tags": [
+      "world",
+      "international",
+      "language",
+      "web",
+      "countries"
+    ]
+  },
+  "arrow-right": {
+    "name": "Arrow right",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "right",
+      "next",
+      "forward"
+    ]
+  },
+  "arrow-down": {
+    "name": "Arrow down",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "down"
+    ]
+  },
+  "arrow-left": {
+    "name": "Arrow left",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "left",
+      "back",
+      "previous"
+    ]
+  },
+  "arrow-up": {
+    "name": "Arrow up",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "up"
+    ]
+  },
+  "arrow-circle-right": {
+    "name": "Right circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "right"
+    ]
+  },
+  "arrow-circle-down": {
+    "name": "Down circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "down"
+    ]
+  },
+  "arrow-circle-left": {
+    "name": "Left circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "left"
+    ]
+  },
+  "arrow-circle-up": {
+    "name": "Up circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "up"
+    ]
+  },
+  "chevron-circle-right": {
+    "name": "Chevron right",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "right"
+    ]
+  },
+  "chevron-circle-down": {
+    "name": "Chevron down",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "down",
+      "expand",
+      "dropdown"
+    ]
+  },
+  "chevron-circle-left": {
+    "name": "Chevron left",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "left"
+    ]
+  },
+  "chevron-circle-up": {
+    "name": "Chevron up",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "up",
+      "collapse"
+    ]
+  },
+  "refresh": {
+    "name": "Refresh",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "sync",
+      "reload",
+      "update",
+      "loop",
+      "retry"
+    ]
+  },
+  "undo": {
+    "name": "Undo",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "back",
+      "revert",
+      "return",
+      "reply"
+    ]
+  },
+  "redo": {
+    "name": "Redo",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "forward",
+      "repeat",
+      "again"
+    ]
+  },
+  "sort": {
+    "name": "Sort",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "order",
+      "arrange",
+      "ascending",
+      "descending"
+    ]
+  },
+  "expand": {
+    "name": "Full screen",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "expand",
+      "maximise",
+      "enlarge",
+      "fullscreen"
+    ]
+  },
+  "plus-circle": {
+    "name": "Add",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "plus",
+      "new",
+      "create",
+      "add"
+    ]
+  },
+  "minus-circle": {
+    "name": "Remove",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "minus",
+      "subtract",
+      "remove"
+    ]
+  },
+  "close": {
+    "name": "Close",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "x",
+      "cancel",
+      "dismiss",
+      "exit"
+    ]
+  },
+  "edit": {
+    "name": "Edit",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "pencil",
+      "write",
+      "change",
+      "compose"
+    ]
+  },
+  "trash": {
+    "name": "Delete",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "trash",
+      "bin",
+      "remove",
+      "discard"
+    ]
+  },
+  "copy": {
+    "name": "Copy",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "duplicate",
+      "clone",
+      "paste"
+    ]
+  },
+  "link": {
+    "name": "Link",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "url",
+      "chain",
+      "hyperlink",
+      "connect"
+    ]
+  },
+  "share": {
+    "name": "Share",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "social",
+      "send",
+      "network",
+      "forward"
+    ]
+  },
+  "upload": {
+    "name": "Upload",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "import",
+      "send",
+      "attach",
+      "up"
+    ]
+  },
+  "download": {
+    "name": "Download",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "export",
+      "save",
+      "get",
+      "down"
+    ]
+  },
+  "external-link": {
+    "name": "Open link",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "external",
+      "new tab",
+      "open",
+      "launch"
+    ]
+  },
+  "login": {
+    "name": "Log in",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "sign in",
+      "enter",
+      "account"
+    ]
+  },
+  "logout": {
+    "name": "Log out",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "sign out",
+      "exit",
+      "leave"
+    ]
+  },
+  "eye": {
+    "name": "View",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "eye",
+      "show",
+      "preview",
+      "visible",
+      "watch"
+    ]
+  },
+  "power": {
+    "name": "Power",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "on",
+      "off",
+      "shut down",
+      "turn off"
+    ]
+  },
+  "menu": {
+    "name": "Menu",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "hamburger",
+      "navigation",
+      "list",
+      "sidebar"
+    ]
+  },
+  "more": {
+    "name": "More",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "dots",
+      "options",
+      "overflow",
+      "ellipsis"
+    ]
+  },
+  "more-vertical": {
+    "name": "More vertical",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "dots",
+      "options",
+      "kebab",
+      "overflow"
+    ]
+  },
+  "apps": {
+    "name": "Apps",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "grid",
+      "tiles",
+      "integrations",
+      "launcher"
+    ]
+  },
+  "list": {
+    "name": "List",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "rows",
+      "items",
+      "bullets",
+      "menu"
+    ]
+  },
+  "sliders": {
+    "name": "Adjust",
+    "category": "Interface",
+    "sub": "Settings & tools",
+    "tags": [
+      "sliders",
+      "controls",
+      "settings",
+      "tune",
+      "options"
+    ]
+  },
+  "toggle": {
+    "name": "Toggle",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "switch",
+      "on",
+      "enable",
+      "setting"
+    ]
+  },
+  "checkbox": {
+    "name": "Checkbox",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "tick",
+      "select",
+      "task",
+      "done"
+    ]
+  },
+  "radio": {
+    "name": "Radio button",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "option",
+      "select",
+      "choice"
+    ]
+  },
+  "layers": {
+    "name": "Layers",
+    "category": "Files & content",
+    "sub": "Text & editing",
+    "tags": [
+      "stack",
+      "levels",
+      "depth",
+      "design"
+    ]
+  },
+  "code": {
+    "name": "Code",
+    "category": "Devices & tech",
+    "sub": "Code",
+    "tags": [
+      "developer",
+      "html",
+      "embed",
+      "api",
+      "script"
+    ]
+  },
+  "terminal": {
+    "name": "Terminal",
+    "category": "Devices & tech",
+    "sub": "Code",
+    "tags": [
+      "console",
+      "command line",
+      "shell",
+      "developer"
+    ]
+  },
+  "automation": {
+    "name": "Automation",
+    "category": "Support & AI",
+    "sub": "Automation",
+    "tags": [
+      "lightning",
+      "bolt",
+      "flash",
+      "workflow",
+      "instant",
+      "trigger"
+    ]
+  },
+  "folder": {
+    "name": "Folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category"
+    ]
+  },
+  "folder-plus": {
+    "name": "New folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "create"
+    ]
+  },
+  "folder-lock": {
+    "name": "Private folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "locked",
+      "secure"
+    ]
+  },
+  "folder-check": {
+    "name": "Folder synced",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "saved"
+    ]
+  },
+  "image": {
+    "name": "Image",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media"
+    ]
+  },
+  "image-plus": {
+    "name": "Add image",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media",
+      "upload"
+    ]
+  },
+  "image-check": {
+    "name": "Image approved",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media",
+      "approved"
+    ]
+  },
+  "camera": {
+    "name": "Camera",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "capture",
+      "snap"
+    ]
+  },
+  "video": {
+    "name": "Video",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "camera",
+      "film",
+      "record",
+      "call",
+      "meeting"
+    ]
+  },
+  "play": {
+    "name": "Play",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "start",
+      "video",
+      "media",
+      "watch"
+    ]
+  },
+  "pause": {
+    "name": "Pause",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "stop",
+      "hold",
+      "media"
+    ]
+  },
+  "microphone": {
+    "name": "Microphone",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "mic",
+      "voice",
+      "record",
+      "audio",
+      "speak"
+    ]
+  },
+  "volume": {
+    "name": "Volume",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "sound",
+      "speaker",
+      "audio",
+      "loud"
+    ]
+  },
+  "bookmark": {
+    "name": "Bookmark",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later"
+    ]
+  },
+  "bookmark-plus": {
+    "name": "Add bookmark",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later",
+      "save"
+    ]
+  },
+  "bookmark-check": {
+    "name": "Saved",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later",
+      "bookmarked"
+    ]
+  },
+  "star": {
+    "name": "Star",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "favourite",
+      "rating",
+      "featured",
+      "review"
+    ]
+  },
+  "flag": {
+    "name": "Flag",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "report",
+      "mark",
+      "milestone",
+      "goal"
+    ]
+  },
+  "credit-card": {
+    "name": "Credit card",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "card",
+      "payment",
+      "debit",
+      "checkout",
+      "pay"
+    ]
+  },
+  "credit-card-check": {
+    "name": "Payment success",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "card",
+      "payment",
+      "debit",
+      "checkout",
+      "pay",
+      "paid",
+      "approved"
+    ]
+  },
+  "credit-card-close": {
+    "name": "Payment failed",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "card",
+      "payment",
+      "debit",
+      "checkout",
+      "pay",
+      "declined",
+      "error"
+    ]
+  },
+  "credit-card-lock": {
+    "name": "Secure payment",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "card",
+      "payment",
+      "debit",
+      "checkout",
+      "pay",
+      "secure checkout",
+      "safe"
+    ]
+  },
+  "wallet": {
+    "name": "Wallet",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "money",
+      "balance",
+      "credits",
+      "payment",
+      "top up"
+    ]
+  },
+  "wallet-plus": {
+    "name": "Top up wallet",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "money",
+      "balance",
+      "credits",
+      "payment",
+      "top up",
+      "recharge",
+      "add money"
+    ]
+  },
+  "cash": {
+    "name": "Cash",
+    "category": "Money",
+    "sub": "Currency & banking",
+    "tags": [
+      "money",
+      "banknote",
+      "cod",
+      "cash on delivery",
+      "payment"
+    ]
+  },
+  "coins": {
+    "name": "Coins",
+    "category": "Money",
+    "sub": "Currency & banking",
+    "tags": [
+      "money",
+      "revenue",
+      "earnings",
+      "credits",
+      "savings"
+    ]
+  },
+  "receipt": {
+    "name": "Receipt",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "bill",
+      "invoice",
+      "order summary",
+      "purchase"
+    ]
+  },
+  "invoice": {
+    "name": "Invoice",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "bill",
+      "document",
+      "billing",
+      "payment due"
+    ]
+  },
+  "invoice-check": {
+    "name": "Invoice paid",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "bill",
+      "document",
+      "billing",
+      "payment due",
+      "paid"
+    ]
+  },
+  "invoice-clock": {
+    "name": "Invoice due",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "bill",
+      "document",
+      "billing",
+      "payment due",
+      "overdue",
+      "pending"
+    ]
+  },
+  "refund": {
+    "name": "Refund",
+    "category": "Money",
+    "sub": "Payments",
+    "tags": [
+      "money back",
+      "return",
+      "reversal",
+      "chargeback"
+    ]
+  },
+  "bank": {
+    "name": "Bank",
+    "category": "Money",
+    "sub": "Currency & banking",
+    "tags": [
+      "finance",
+      "payout",
+      "settlement",
+      "account"
+    ]
+  },
+  "bar-chart": {
+    "name": "Bar chart",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "analytics",
+      "report",
+      "stats",
+      "metrics",
+      "dashboard"
+    ]
+  },
+  "bar-chart-up": {
+    "name": "Sales up",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "analytics",
+      "report",
+      "stats",
+      "metrics",
+      "dashboard",
+      "increase",
+      "growth"
+    ]
+  },
+  "bar-chart-down": {
+    "name": "Sales down",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "analytics",
+      "report",
+      "stats",
+      "metrics",
+      "dashboard",
+      "decrease",
+      "decline"
+    ]
+  },
+  "bar-chart-search": {
+    "name": "Analyse report",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "analytics",
+      "report",
+      "stats",
+      "metrics",
+      "dashboard",
+      "insights",
+      "explore"
+    ]
+  },
+  "growth": {
+    "name": "Growth",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "trend",
+      "revenue up",
+      "increase",
+      "chart",
+      "performance"
+    ]
+  },
+  "pie-chart": {
+    "name": "Pie chart",
+    "category": "Money",
+    "sub": "Charts & analytics",
+    "tags": [
+      "share",
+      "breakdown",
+      "report",
+      "analytics"
+    ]
+  },
+  "dashboard": {
+    "name": "Dashboard",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "overview",
+      "home",
+      "widgets",
+      "analytics",
+      "layout"
+    ]
+  },
+  "user": {
+    "name": "User",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact"
+    ]
+  },
+  "user-forward": {
+    "name": "Hand off to human",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "handoff",
+      "escalate",
+      "transfer",
+      "agent"
+    ]
+  },
+  "user-search": {
+    "name": "Find customer",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "lookup",
+      "contact"
+    ]
+  },
+  "user-edit": {
+    "name": "Edit profile",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "update",
+      "account"
+    ]
+  },
+  "user-settings": {
+    "name": "Account settings",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "preferences",
+      "profile"
+    ]
+  },
+  "user-plus": {
+    "name": "Add user",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "invite",
+      "new contact"
+    ]
+  },
+  "user-check": {
+    "name": "Verified user",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "verified",
+      "approved"
+    ]
+  },
+  "user-minus": {
+    "name": "Remove user",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "delete"
+    ]
+  },
+  "user-heart": {
+    "name": "Loyal customer",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "vip",
+      "favourite",
+      "repeat"
+    ]
+  },
+  "users": {
+    "name": "Team",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "group",
+      "people",
+      "audience",
+      "segment",
+      "members"
+    ]
+  },
+  "contact-card": {
+    "name": "Contact card",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "id",
+      "profile",
+      "customer details",
+      "crm"
+    ]
+  },
+  "heart": {
+    "name": "Wishlist",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "heart",
+      "love",
+      "favourite",
+      "like",
+      "save"
+    ]
+  },
+  "calendar": {
+    "name": "Calendar",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "date",
+      "schedule",
+      "booking",
+      "event",
+      "appointment"
+    ]
+  },
+  "calendar-check": {
+    "name": "Booked",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "date",
+      "schedule",
+      "booking",
+      "event",
+      "appointment",
+      "confirmed",
+      "appointment"
+    ]
+  },
+  "calendar-plus": {
+    "name": "Add event",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "date",
+      "schedule",
+      "booking",
+      "event",
+      "appointment",
+      "new booking"
+    ]
+  },
+  "calendar-clock": {
+    "name": "Reminder",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "date",
+      "schedule",
+      "booking",
+      "event",
+      "appointment",
+      "upcoming"
+    ]
+  },
+  "clock": {
+    "name": "Clock",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "time",
+      "hours",
+      "sla",
+      "wait",
+      "schedule"
+    ]
+  },
+  "stopwatch": {
+    "name": "Response time",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "stopwatch",
+      "timer",
+      "sla",
+      "speed",
+      "first response"
+    ]
+  },
+  "settings": {
+    "name": "Settings",
+    "category": "Interface",
+    "sub": "Settings & tools",
+    "tags": [
+      "gear",
+      "cog",
+      "preferences",
+      "configure"
+    ]
+  },
+  "lock": {
+    "name": "Lock",
+    "category": "Security",
+    "sub": "Security & privacy",
+    "tags": [
+      "secure",
+      "private",
+      "password",
+      "protected"
+    ]
+  },
+  "shield": {
+    "name": "Shield",
+    "category": "Security",
+    "sub": "Security & privacy",
+    "tags": [
+      "secure",
+      "protection",
+      "trust",
+      "safe checkout",
+      "verified"
+    ]
+  },
+  "key": {
+    "name": "Key",
+    "category": "Security",
+    "sub": "Security & privacy",
+    "tags": [
+      "password",
+      "access",
+      "api key",
+      "login",
+      "credentials"
+    ]
+  },
+  "check-circle": {
+    "name": "Done",
+    "category": "Interface",
+    "sub": "Status & feedback",
+    "tags": [
+      "check",
+      "success",
+      "resolved",
+      "complete",
+      "tick"
+    ]
+  },
+  "close-circle": {
+    "name": "Failed",
+    "category": "Interface",
+    "sub": "Status & feedback",
+    "tags": [
+      "close",
+      "error",
+      "cancel",
+      "x",
+      "remove"
+    ]
+  },
+  "warning": {
+    "name": "Warning",
+    "category": "Interface",
+    "sub": "Status & feedback",
+    "tags": [
+      "alert",
+      "caution",
+      "attention",
+      "risk"
+    ]
+  },
+  "search": {
+    "name": "Search",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "find",
+      "magnifier",
+      "lookup",
+      "zoom"
+    ]
+  },
+  "filter": {
+    "name": "Filter",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "funnel",
+      "segment",
+      "refine",
+      "sort"
+    ]
+  },
+  "document": {
+    "name": "Document",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "file",
+      "page",
+      "doc",
+      "report",
+      "policy"
+    ]
+  },
+  "document-search": {
+    "name": "Find document",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "file",
+      "page",
+      "doc",
+      "report",
+      "policy",
+      "lookup",
+      "file"
+    ]
+  },
+  "document-edit": {
+    "name": "Edit document",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "file",
+      "page",
+      "doc",
+      "report",
+      "policy",
+      "write",
+      "update"
+    ]
+  },
+  "document-settings": {
+    "name": "Document settings",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "file",
+      "page",
+      "doc",
+      "report",
+      "policy",
+      "preferences"
+    ]
+  },
+  "order-list": {
+    "name": "Orders",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list"
+    ]
+  },
+  "order-list-search": {
+    "name": "Find order",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list",
+      "lookup",
+      "track"
+    ]
+  },
+  "order-list-edit": {
+    "name": "Edit order",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list",
+      "update",
+      "change"
+    ]
+  },
+  "order-list-check": {
+    "name": "Order confirmed",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list",
+      "confirmed",
+      "placed"
+    ]
+  },
+  "order-list-close": {
+    "name": "Order cancelled",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list",
+      "cancelled"
+    ]
+  },
+  "order-list-clock": {
+    "name": "Order pending",
+    "category": "Commerce",
+    "sub": "Cart & checkout",
+    "tags": [
+      "order",
+      "clipboard",
+      "checklist",
+      "tasks",
+      "list",
+      "processing"
+    ]
+  },
+  "home": {
+    "name": "Home",
+    "category": "Time & places",
+    "sub": "Places",
+    "tags": [
+      "house",
+      "homepage",
+      "start",
+      "address"
+    ]
+  },
+  "home-check": {
+    "name": "Delivered home",
+    "category": "Time & places",
+    "sub": "Places",
+    "tags": [
+      "house",
+      "homepage",
+      "start",
+      "address",
+      "delivered",
+      "address confirmed"
+    ]
+  },
+  "home-heart": {
+    "name": "Home favourite",
+    "category": "Time & places",
+    "sub": "Places",
+    "tags": [
+      "house",
+      "homepage",
+      "start",
+      "address",
+      "saved address"
+    ]
+  },
+  "cloud": {
+    "name": "Cloud",
+    "category": "Devices & tech",
+    "sub": "Cloud",
+    "tags": [
+      "sync",
+      "storage",
+      "online",
+      "backup"
+    ]
+  },
+  "cloud-up": {
+    "name": "Upload",
+    "category": "Devices & tech",
+    "sub": "Cloud",
+    "tags": [
+      "sync",
+      "storage",
+      "online",
+      "backup",
+      "upload",
+      "import"
+    ]
+  },
+  "cloud-down": {
+    "name": "Download",
+    "category": "Devices & tech",
+    "sub": "Cloud",
+    "tags": [
+      "sync",
+      "storage",
+      "online",
+      "backup",
+      "download",
+      "export"
+    ]
+  },
+  "cloud-check": {
+    "name": "Synced",
+    "category": "Devices & tech",
+    "sub": "Cloud",
+    "tags": [
+      "sync",
+      "storage",
+      "online",
+      "backup",
+      "saved",
+      "backed up"
+    ]
+  },
+  "partly-cloudy": {
+    "name": "Partly cloudy",
+    "category": "World",
+    "sub": "Weather",
+    "tags": [
+      "weather",
+      "sun",
+      "cloud",
+      "forecast"
+    ]
+  },
+  "car": {
+    "name": "Car",
+    "category": "Commerce",
+    "sub": "Delivery",
+    "tags": [
+      "vehicle",
+      "drive",
+      "transport",
+      "pickup"
+    ]
+  },
+  "coffee-cup": {
+    "name": "Coffee to go",
+    "category": "Commerce",
+    "sub": "Products",
+    "tags": [
+      "drink",
+      "takeaway",
+      "cafe",
+      "beverage",
+      "food"
+    ]
+  },
+  "t-shirt": {
+    "name": "T-shirt",
+    "category": "Commerce",
+    "sub": "Products",
+    "tags": [
+      "clothing",
+      "apparel",
+      "fashion",
+      "tee",
+      "product"
+    ]
+  },
+  "whatsapp": {
+    "name": "WhatsApp",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "chat",
+      "messaging",
+      "phone",
+      "wa"
+    ]
+  },
+  "instagram": {
+    "name": "Instagram",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "social",
+      "dm",
+      "ig",
+      "camera"
+    ]
+  },
+  "messenger": {
+    "name": "Messenger",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "facebook",
+      "chat",
+      "dm"
+    ]
+  },
+  "website": {
+    "name": "Website",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "website",
+      "widget",
+      "chat",
+      "web"
+    ]
+  },
+  "voice": {
+    "name": "Voice",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "call",
+      "phone",
+      "ivr"
+    ]
+  },
+  "ai-agent": {
+    "name": "AI agent",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "agent",
+      "assistant",
+      "bot",
+      "automation",
+      "face"
+    ]
+  },
+  "copilot": {
+    "name": "Copilot",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "assist",
+      "suggest",
+      "ai",
+      "team",
+      "efficiency"
+    ]
+  },
+  "insights": {
+    "name": "AI insights",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "analytics",
+      "reports",
+      "ai",
+      "dashboard",
+      "metrics"
+    ]
+  },
+  "integrations": {
+    "name": "Integrations",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "apps",
+      "connect",
+      "plugin",
+      "puzzle",
+      "shopify"
+    ]
+  },
+  "helpdesk": {
+    "name": "Helpdesk",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "inbox",
+      "tickets",
+      "team",
+      "support",
+      "shared inbox"
+    ]
+  },
+  "campaigns": {
+    "name": "Campaigns",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "marketing",
+      "broadcast",
+      "megaphone",
+      "announce",
+      "ads"
+    ]
+  },
+  "sales": {
+    "name": "Sales",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "growth",
+      "revenue",
+      "conversion",
+      "chart",
+      "buyers"
+    ]
+  },
+  "support": {
+    "name": "Support",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "help",
+      "care",
+      "hand",
+      "heart",
+      "customer service"
+    ]
+  },
+  "social": {
+    "name": "Social",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "comments",
+      "replies",
+      "moderation",
+      "posts",
+      "ads",
+      "community"
+    ]
+  },
+  "operations": {
+    "name": "Operations",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "orders",
+      "fulfilment",
+      "workflow",
+      "process",
+      "ops"
+    ]
+  },
+  "partners": {
+    "name": "Partners",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "agencies",
+      "partnership",
+      "handshake",
+      "resellers"
+    ]
+  },
+  "refer": {
+    "name": "Refer and earn",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "affiliate",
+      "referral",
+      "commission",
+      "gift",
+      "reward"
+    ]
+  },
+  "chat": {
+    "name": "Chat",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment"
+    ]
+  },
+  "chat-search": {
+    "name": "Search chats",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "find",
+      "history"
+    ]
+  },
+  "chat-edit": {
+    "name": "Edit message",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "write",
+      "compose"
+    ]
+  },
+  "chat-settings": {
+    "name": "Chat settings",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "widget",
+      "preferences"
+    ]
+  },
+  "chat-plus": {
+    "name": "New chat",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "start",
+      "compose"
+    ]
+  },
+  "chat-check": {
+    "name": "Chat resolved",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "resolved",
+      "closed",
+      "done"
+    ]
+  },
+  "chat-clock": {
+    "name": "Waiting reply",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "message",
+      "conversation",
+      "dm",
+      "support",
+      "inbox",
+      "comment",
+      "pending",
+      "sla"
+    ]
+  },
+  "conversation": {
+    "name": "Conversation",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "chat",
+      "reply",
+      "messages",
+      "thread",
+      "dialogue"
+    ]
+  },
+  "typing": {
+    "name": "Typing",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "chat",
+      "writing",
+      "reply",
+      "live",
+      "agent typing"
+    ]
+  },
+  "ai-chat": {
+    "name": "AI chat",
+    "category": "Support & AI",
+    "sub": "AI & automation",
+    "tags": [
+      "ai agent",
+      "assistant",
+      "bot reply",
+      "automation",
+      "smart reply"
+    ]
+  },
+  "inbox": {
+    "name": "Inbox",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "tray",
+      "messages",
+      "queue",
+      "tickets",
+      "email"
+    ]
+  },
+  "inbox-search": {
+    "name": "Search inbox",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "tray",
+      "messages",
+      "queue",
+      "tickets",
+      "email",
+      "find",
+      "filter"
+    ]
+  },
+  "inbox-settings": {
+    "name": "Inbox rules",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "tray",
+      "messages",
+      "queue",
+      "tickets",
+      "email",
+      "routing",
+      "automation"
+    ]
+  },
+  "email": {
+    "name": "Email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message"
+    ]
+  },
+  "email-search": {
+    "name": "Search email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "find"
+    ]
+  },
+  "email-edit": {
+    "name": "Write email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "compose",
+      "draft"
+    ]
+  },
+  "email-up": {
+    "name": "Outgoing email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "outbox",
+      "sent"
+    ]
+  },
+  "email-down": {
+    "name": "Incoming email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "received"
+    ]
+  },
+  "email-check": {
+    "name": "Email sent",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "delivered"
+    ]
+  },
+  "email-clock": {
+    "name": "Scheduled email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "later",
+      "campaign"
+    ]
+  },
+  "email-plus": {
+    "name": "New email",
+    "category": "Communication",
+    "sub": "Email",
+    "tags": [
+      "mail",
+      "envelope",
+      "newsletter",
+      "message",
+      "compose"
+    ]
+  },
+  "send": {
+    "name": "Send",
+    "category": "Communication",
+    "sub": "Chat & messaging",
+    "tags": [
+      "paper plane",
+      "submit",
+      "message",
+      "broadcast"
+    ]
+  },
+  "phone": {
+    "name": "Phone call",
+    "category": "Communication",
+    "sub": "Calls & voice",
+    "tags": [
+      "call",
+      "voice",
+      "telephone",
+      "support line"
+    ]
+  },
+  "headset": {
+    "name": "Headset",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "support",
+      "helpdesk",
+      "call centre",
+      "audio",
+      "agent"
+    ]
+  },
+  "support-agent": {
+    "name": "Support agent",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "agent",
+      "human handoff",
+      "helpdesk",
+      "customer service",
+      "person"
+    ]
+  },
+  "help": {
+    "name": "Help",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "question",
+      "faq",
+      "support",
+      "unknown"
+    ]
+  },
+  "info": {
+    "name": "Info",
+    "category": "Interface",
+    "sub": "Status & feedback",
+    "tags": [
+      "information",
+      "about",
+      "details",
+      "help"
+    ]
+  },
+  "ticket": {
+    "name": "Support ticket",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request"
+    ]
+  },
+  "ticket-check": {
+    "name": "Ticket resolved",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "resolved",
+      "closed"
+    ]
+  },
+  "ticket-clock": {
+    "name": "Ticket pending",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "sla",
+      "waiting"
+    ]
+  },
+  "ticket-close": {
+    "name": "Ticket closed",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "cancelled"
+    ]
+  },
+  "robot": {
+    "name": "Robot",
+    "category": "Support & AI",
+    "sub": "AI & automation",
+    "tags": [
+      "robot",
+      "bot",
+      "ai agent",
+      "automation",
+      "assistant",
+      "chatbot"
+    ]
+  },
+  "ai-sparkle": {
+    "name": "AI sparkle",
+    "category": "Support & AI",
+    "sub": "AI & automation",
+    "tags": [
+      "ai",
+      "magic",
+      "smart",
+      "new",
+      "generate"
+    ]
+  },
+  "magic-wand": {
+    "name": "Magic wand",
+    "category": "Support & AI",
+    "sub": "AI & automation",
+    "tags": [
+      "ai",
+      "automation",
+      "auto fix",
+      "magic",
+      "generate"
+    ]
+  },
+  "megaphone": {
+    "name": "Broadcast",
+    "category": "Communication",
+    "sub": "Notifications & alerts",
+    "tags": [
+      "megaphone",
+      "announcement",
+      "campaign",
+      "marketing",
+      "bulk message"
+    ]
+  },
+  "notification-bell": {
+    "name": "Notification",
+    "category": "Communication",
+    "sub": "Notifications & alerts",
+    "tags": [
+      "bell",
+      "alert",
+      "reminder",
+      "notify"
+    ]
+  },
+  "thumbs-up": {
+    "name": "Thumbs up",
+    "category": "People",
+    "sub": "Emotions & feedback",
+    "tags": [
+      "like",
+      "good",
+      "positive",
+      "feedback",
+      "csat",
+      "approve"
+    ]
+  },
+  "thumbs-down": {
+    "name": "Thumbs down",
+    "category": "People",
+    "sub": "Emotions & feedback",
+    "tags": [
+      "dislike",
+      "bad",
+      "negative",
+      "feedback",
+      "reject"
+    ]
+  },
+  "happy": {
+    "name": "Happy customer",
+    "category": "People",
+    "sub": "Emotions & feedback",
+    "tags": [
+      "smile",
+      "satisfied",
+      "csat",
+      "feedback",
+      "emoji",
+      "positive"
+    ]
+  },
+  "unhappy": {
+    "name": "Unhappy customer",
+    "category": "People",
+    "sub": "Emotions & feedback",
+    "tags": [
+      "sad",
+      "frown",
+      "complaint",
+      "feedback",
+      "negative",
+      "churn"
+    ]
+  },
+  "review": {
+    "name": "Review",
+    "category": "People",
+    "sub": "Emotions & feedback",
+    "tags": [
+      "rating",
+      "star",
+      "feedback",
+      "testimonial"
+    ]
+  },
+  "knowledge-base": {
+    "name": "Knowledge base",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "book",
+      "docs",
+      "help centre",
+      "articles",
+      "faq",
+      "training"
+    ]
+  }
+}
