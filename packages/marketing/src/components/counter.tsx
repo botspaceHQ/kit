@@ -6,7 +6,9 @@ import { animate, useInView, useReducedMotion } from "motion/react"
 /**
  * A number that counts up when it scrolls into view, such as resolutions this month.
  * With `tick`, it keeps rising slowly afterwards, like a live counter.
- * Under reduced motion it shows the final value. For Remotion or a still, pass `value`.
+ * The server render and any counter already on screen at load show `to`, so crawlers and audits
+ * read the real number. Only a counter that starts below the fold counts up from `from` when it
+ * scrolls in. Under reduced motion it shows the final value. For Remotion or a still, pass `value`.
  */
 export function Counter({
   to,
@@ -36,19 +38,32 @@ export function Counter({
   const ref = useRef<HTMLSpanElement>(null)
   const inView = useInView(ref, { once: true, amount: 0.6 })
   const reduced = useReducedMotion()
-  const [n, setN] = useState(from)
-  const [settled, setSettled] = useState(false)
+  const [n, setN] = useState(to)
+  // "pending": waiting below the fold at `from`. "settled": showing `to`, ready to tick.
+  const [phase, setPhase] = useState<"init" | "pending" | "settled">("init")
+
+  // On mount: a counter below the fold drops to `from` and waits; one already visible stays at `to`.
+  useEffect(() => {
+    if (value !== undefined || phase !== "init") return
+    const r = ref.current?.getBoundingClientRect()
+    const below = !!r && (r.top > window.innerHeight || r.bottom < 0)
+    if (below && !reduced) {
+      setN(from)
+      setPhase("pending")
+    } else setPhase("settled")
+  }, [value, phase, reduced, from])
 
   useEffect(() => {
-    if (value !== undefined || !inView) return
+    if (phase !== "pending" || !inView) return
     if (reduced) {
       setN(to)
-      setSettled(true)
+      setPhase("settled")
       return
     }
-    const c = animate(from, to, { duration: seconds, ease: [0.22, 1, 0.36, 1], onUpdate: setN, onComplete: () => setSettled(true) })
+    const c = animate(from, to, { duration: seconds, ease: [0.22, 1, 0.36, 1], onUpdate: setN, onComplete: () => setPhase("settled") })
     return () => c.stop()
-  }, [value, inView, reduced, from, to, seconds])
+  }, [phase, inView, reduced, from, to, seconds])
+  const settled = phase === "settled"
 
   useEffect(() => {
     if (!tick || !settled || value !== undefined) return
