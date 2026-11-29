@@ -154,6 +154,7 @@ export const icons: Icon[] = [
     tags: ["heart", "love", "favourite", "like", "save"],
     category: "Files & content",
     sub: "Bookmarks & saved",
+    badges: { plus: { name: "Add to wishlist", tags: ["save", "favourite"] }, check: { name: "Saved", tags: ["wishlisted"] } },
     parts: [
       L("M24 42.5C21.6 41 4 30.2 4 17.4 4 11.7 8.5 7 14 7c4.2 0 7.6 2.4 10 6 2.4-3.6 5.8-6 10-6 5.5 0 10 4.7 10 10.4 0 12.8-17.6 23.6-20 25.1z"),
       D("M24 13c2.4-3.6 5.8-6 10-6 5.5 0 10 4.7 10 10.4 0 12.8-17.6 23.6-20 25.1z"),

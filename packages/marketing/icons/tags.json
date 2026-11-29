@@ -3261,5 +3261,199 @@
       "request",
       "find"
     ]
+  },
+  "store-search": {
+    "name": "Find a store",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "store locator",
+      "near me"
+    ]
+  },
+  "store-clock": {
+    "name": "Store hours",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "opening hours",
+      "timings"
+    ]
+  },
+  "store-check": {
+    "name": "Store open",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "open now"
+    ]
+  },
+  "delivery-truck-back": {
+    "name": "Return to origin",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "shipping",
+      "delivery",
+      "courier",
+      "logistics",
+      "van",
+      "rto",
+      "returned",
+      "undelivered"
+    ]
+  },
+  "heart-plus": {
+    "name": "Add to wishlist",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "heart",
+      "love",
+      "favourite",
+      "like",
+      "save",
+      "save",
+      "favourite"
+    ]
+  },
+  "heart-check": {
+    "name": "Saved",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "heart",
+      "love",
+      "favourite",
+      "like",
+      "save",
+      "wishlisted"
+    ]
+  },
+  "cod": {
+    "name": "Cash on delivery",
+    "category": "Commerce",
+    "sub": "Orders & shipping",
+    "tags": [
+      "cod",
+      "pay on delivery",
+      "cash",
+      "order",
+      "payment"
+    ]
+  },
+  "exchange": {
+    "name": "Exchange",
+    "category": "Commerce",
+    "sub": "Orders & shipping",
+    "tags": [
+      "swap",
+      "replace",
+      "size exchange",
+      "returns",
+      "switch"
+    ]
+  },
+  "size-guide": {
+    "name": "Size guide",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "ruler",
+      "measure",
+      "fit",
+      "size chart",
+      "dimensions"
+    ]
+  },
+  "gift-card": {
+    "name": "Gift card",
+    "category": "Commerce",
+    "sub": "Offers & pricing",
+    "tags": [
+      "voucher",
+      "store credit",
+      "gift",
+      "card"
+    ]
+  },
+  "flash-sale": {
+    "name": "Flash sale",
+    "category": "Commerce",
+    "sub": "Offers & pricing",
+    "tags": [
+      "lightning",
+      "deal",
+      "limited time",
+      "fast",
+      "sale"
+    ]
+  },
+  "sneaker": {
+    "name": "Sneaker",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "shoe",
+      "footwear",
+      "product",
+      "fashion"
+    ]
+  },
+  "watch": {
+    "name": "Watch",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "wristwatch",
+      "accessory",
+      "product",
+      "time"
+    ]
+  },
+  "serum": {
+    "name": "Skincare",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "serum",
+      "beauty",
+      "dropper bottle",
+      "cosmetics",
+      "product"
+    ]
+  },
+  "package-coin": {
+    "name": "Cash on delivery",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "cod",
+      "pay on delivery",
+      "cash"
+    ]
   }
 }
