@@ -24,7 +24,7 @@ export const icons: Icon[] = [
     tags: ["sticky note", "memo", "internal note", "comment"],
     category: "Files & content",
     sub: "Files & documents",
-    parts: [L("M4 10a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v20L30 44H10a6 6 0 0 1-6-6z"), D("M44 30H34a4 4 0 0 0-4 4v10z"), D(pill(11, 13, 22)), D(pill(11, 21, 14))],
+    parts: [L("M4 10a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v20L30 44H10a6 6 0 0 1-6-6z"), D("M44 30H34a4 4 0 0 0-4 4v10z"), D(pill(11, 17, 22)), D(pill(11, 25, 14))],
   },
   {
     id: "quick-reply",

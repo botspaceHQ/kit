@@ -31,7 +31,9 @@ One chunky silhouette in the light colour, with the part that does the work in t
 7. **Fill the frame.** Squares are 40 × 40, circles 42 across, wide shapes 40 × 32 (or up to 42 wide), tall shapes 32 × 40.
 8. **Soft, not round.** Large shapes (32 px and up) use a 6 px radius, medium shapes (16 to 31 px) 4 px, small shapes are pills.
 9. **A little life.** Two dots make a face. Things that ring or move tilt by 15 degrees. Nothing else is decorative.
-10. **Exactly two colours.** Source files use `#C1C7CE` (light) and `#1A1B1C` (dark). The recolourer treats the lighter colour as the light layer.
+10. **Centre what sits inside.** A detail inside a container (a heart in a bubble or a palm, a bubble in a window, bars in a card, text pills on a page) sits on the container's optical centre, with even air on every side. Measure from the space that is left: below a window's title bar, beside a page's folded corner. Keep at least 5 px of air on the 48 grid, and let the detail fill about half the container. Never let it slide to an edge or touch the bottom.
+11. **Even air everywhere.** Gaps between parts of the same group are equal (bars, dots, pills), and the group is centred as a whole. If one side of a container has more air than the other, move the detail, not the container.
+12. **Exactly two colours.** Source files use `#C1C7CE` (light) and `#1A1B1C` (dark). The recolourer treats the lighter colour as the light layer.
 
 ## Spec (48 px grid)
 
@@ -84,5 +86,6 @@ How common objects split. Use these before inventing a new split.
 2. Find the seam and choose the dark part (rule 2). Add at most two more dark details.
 3. Add it to the right `icons/draw/*.icons.ts` file with a name, category, subcategory and 4 to 8 search tags.
 4. `node scripts/draw-icons.ts && npm run dev`, then check it on the Icons page next to its neighbours, in light and dark, at 24 px and 48 px.
+5. Check rules 10 and 11 at 150 px with the container's centre lines drawn: the inner detail must sit on them with even air.
 
 Every drawing in this set is original. We never trace or copy another icon set's artwork.

@@ -58,7 +58,7 @@ export const icons: Icon[] = [
     tags: ["bill", "document", "billing", "payment due"],
     category: "Money",
     sub: "Payments",
-    parts: [L("M12 4h17l12 12v24a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V9a5 5 0 0 1 5-5z"), D("M29 4l12 12h-8a4 4 0 0 1-4-4z"), D(pill(13, 25, 20)), D(pill(13, 33, 12))],
+    parts: [L("M12 4h17l12 12v24a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V9a5 5 0 0 1 5-5z"), D("M29 4l12 12h-8a4 4 0 0 1-4-4z"), D(pill(13, 19.5, 20)), D(pill(13, 27.5, 12))],
     badges: { check: { name: "Invoice paid", tags: ["paid"] }, clock: { name: "Invoice due", tags: ["overdue", "pending"] } },
   },
   {
@@ -165,7 +165,7 @@ export const icons: Icon[] = [
     tags: ["date", "schedule", "booking", "event", "appointment"],
     category: "Time & places",
     sub: "Time & dates",
-    parts: [L(rr(4, 8, 40, 36, 6)), D("M4 14a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v4H4z"), D(pill(12, 3, 5, 10)), D(pill(31, 3, 5, 10)), D(rr(11, 25, 8, 7, 2.5))],
+    parts: [L(rr(4, 8, 40, 36, 6)), D("M4 14a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v4H4z"), D(pill(12, 3, 5, 10)), D(pill(31, 3, 5, 10)), D(rr(18, 25, 12, 11, 3.5))],
     badges: { check: { name: "Booked", tags: ["confirmed", "appointment"] }, plus: { name: "Add event", tags: ["new booking"] }, clock: { name: "Reminder", tags: ["upcoming"] } },
   },
   {
@@ -262,7 +262,7 @@ export const icons: Icon[] = [
     tags: ["file", "page", "doc", "report", "policy"],
     category: "Files & content",
     sub: "Files & documents",
-    parts: [L("M12 4h17l12 12v24a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V9a5 5 0 0 1 5-5z"), D("M29 4l12 12h-8a4 4 0 0 1-4-4z"), D(pill(13, 25, 20)), D(pill(13, 33, 12))],
+    parts: [L("M12 4h17l12 12v24a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V9a5 5 0 0 1 5-5z"), D("M29 4l12 12h-8a4 4 0 0 1-4-4z"), D(pill(13, 19.5, 20)), D(pill(13, 27.5, 12))],
     badges: { search: { name: "Find document", tags: ["lookup", "file"] }, edit: { name: "Edit document", tags: ["write", "update"] }, settings: { name: "Document settings", tags: ["preferences"] } },
   },
   {
