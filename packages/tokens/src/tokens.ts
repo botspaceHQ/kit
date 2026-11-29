@@ -1,69 +1,87 @@
 // BotSpace brand tokens. The one source for values shared by the marketing site, the marketing kit,
 // creatives (OG images, Remotion videos) and, over time, the product kit.
 // scripts/build.ts writes dist/theme.css (Tailwind v4 @theme) and dist/index.js from this file.
-// Rules (Mayur, 28 Nov 2026):
-// - Ink #1A1B1C is the primary colour. There is no blue primary.
+// Colours are Material 3 (https://m3.material.io/styles/color/system/overview), generated from one seed
+// in src/seed.ts by scripts/scheme.ts. Never type a hex for a brand colour here: take it from the scheme.
+// Rules (Mayur, 28-29 Nov 2026):
+// - Ink is the primary colour: the dark scheme's surface, a blue-tinted black (#0F1417). The source colour
+//   #1A1B1C is the seed only; flip `inkFrom` in src/seed.ts to use it as the black instead.
+// - The M3 roles (m3Light, m3Dark) carry the docs' names, so `surface-container-high` means what M3 says.
+//   M3's own `primary` role is the seed blue; main buttons and brand marks still use ink.
 // - Sky is only for grid lines and the hero highlight.
 // - The six accents are grounds for sections, tiles and images. They are never mapped to agent
 //   roles or features. Use them freely for rhythm.
 // - Status colours are for status only (resolved, pending, failed, info).
-// - Take only role and container values from colors.bot.space. Its mid-ramp steps go neon.
+import { accentPalettes, m3Dark, m3Light, palettes } from "./scheme.ts"
+export { accentPalettes, m3Dark, m3Light, palettes } from "./scheme.ts"
+export type { M3Role } from "./scheme.ts"
+import { inkFrom, seed } from "./seed.ts"
+export { inkFrom, seed } from "./seed.ts"
 
-export const ink = "#1A1B1C"
+const n = palettes.neutral
+const nv = palettes["neutral-variant"]
+
+/** Primary black. The dark scheme's surface (#0F1417), or the seed itself if src/seed.ts says so. */
+export const ink = inkFrom === "seed" ? seed : m3Dark.surface
 export const white = "#FFFFFF"
 
-/** Brand sky. Grid lines on ink and the hero highlight. Nothing else. */
-export const sky = "#C5E7FF"
+/** Brand sky (primary tone 90). Grid lines on ink and the hero highlight. Nothing else. */
+export const sky = palettes.primary[90]
 
-/** Cool blue-grey neutral ramp (Material neutral). Replaces Tailwind's default slate. */
+/** Cool blue-grey neutral ramp from the neutral and neutral-variant palettes. Replaces Tailwind's default slate. */
 export const slate = {
-  50: "#F6FAFE",
-  100: "#F0F4F8",
-  200: "#E5E8ED",
-  300: "#DDE3EA",
-  400: "#C1C7CE",
-  500: "#8B9297",
-  600: "#5A6268",
-  700: "#41484D",
-  800: "#2B3136",
-  900: "#181C1F",
+  50: n[98],
+  100: n[96],
+  200: n[92],
+  300: nv[90],
+  400: nv[80],
+  500: nv[60],
+  600: nv[40],
+  700: nv[30],
+  800: nv[20],
+  900: n[10],
 } as const
 
+const accent = (name: keyof typeof accentPalettes) => {
+  const p = accentPalettes[name]
+  return { base: p[40], field: p[80], container: p[90] }
+}
+
 /**
- * The six accents, from colors.bot.space.
- * `base` is the light-scheme role colour (tone 40): grid tiles and marks.
- * `field` is the dark-scheme role colour (tone 80): plain tile grounds (Mayur, 5 Oct 2026).
- * `container` is the Container colour (tone 90): page sections and website tiles.
+ * The six accents, each a tonal palette from a hue in src/seed.ts.
+ * `base` is tone 40 (the light-scheme role colour): grid tiles and marks.
+ * `field` is tone 80 (the dark-scheme role colour): plain tile grounds (Mayur, 5 Oct 2026).
+ * `container` is tone 90 (the Container colour): page sections and website tiles.
  */
 export const accents = {
-  blue: { base: "#465D91", field: "#AFC6FF", container: "#D9E2FF" },
-  yellow: { base: "#616118", field: "#CBCB76", container: "#E8E78F" },
-  magenta: { base: "#804D7A", field: "#F1B3E6", container: "#FFD7F5" },
-  green: { base: "#1E6B4F", field: "#8CD5B4", container: "#A7F2CF" },
-  purple: { base: "#6A548D", field: "#D5BBFC", container: "#ECDCFF" },
-  rose: { base: "#8C4A5D", field: "#FFB1C5", container: "#FFD9E1" },
+  blue: accent("blue"),
+  yellow: accent("yellow"),
+  magenta: accent("magenta"),
+  green: accent("green"),
+  purple: accent("purple"),
+  rose: accent("rose"),
 } as const
 export type Accent = keyof typeof accents
 export const accentNames = Object.keys(accents) as Accent[]
 
-/** Status only. Same values as the product kit, so a "Resolved" chip looks the same everywhere. */
+/** Status only: tone 90 fill, tone 30 text. Same values as the product kit, so a "Resolved" chip looks the same everywhere. */
 export const status = {
-  success: { fill: "#C0EFB0", text: "#285020" },
-  warning: { fill: "#FFDCC7", text: "#6E390E" },
-  info: { fill: "#9EEFFF", text: "#004E59" },
-  danger: { fill: "#FFDAD6", text: "#93000A" },
+  success: { fill: accentPalettes.success[90], text: accentPalettes.success[30] },
+  warning: { fill: accentPalettes.warning[90], text: accentPalettes.warning[30] },
+  info: { fill: accentPalettes.info[90], text: accentPalettes.info[30] },
+  danger: { fill: m3Light["error-container"], text: m3Light["on-error-container"] },
 } as const
 export type Status = keyof typeof status
 
-/** Material surfaces used by product imagery and tile grounds. */
+/** Material surfaces used by product imagery and tile grounds. Shorthands for the M3 surface roles. */
 export const surface = {
-  base: "#F6FAFE", // chat area, panels
-  container: "#EBEEF3", // app page canvas, the `surface` tile ground
-  high: "#E5E8ED",
-  highest: "#DFE3E7",
-  dim: "#D7DADF",
-  outlineVariant: "#C1C7CE",
-  dark: "#181C1F", // the `dark` tile ground
+  base: m3Light.surface, // chat area, panels
+  container: m3Light["surface-container"], // app page canvas, the `surface` tile ground
+  high: m3Light["surface-container-high"],
+  highest: m3Light["surface-container-highest"],
+  dim: m3Light["surface-dim"],
+  outlineVariant: m3Light["outline-variant"],
+  dark: n[10], // the `dark` tile ground
 } as const
 
 /**
@@ -186,5 +204,5 @@ export const motion = {
   },
 } as const
 
-export const tokens = { ink, white, sky, slate, accents, surface, skins, frame, corner, paintings, status, chat, fonts, type, radius, grid, motion }
+export const tokens = { ink, white, sky, slate, accents, surface, m3Light, m3Dark, palettes, accentPalettes, skins, frame, corner, paintings, status, chat, fonts, type, radius, grid, motion }
 export default tokens

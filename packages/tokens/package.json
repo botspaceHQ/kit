@@ -1,7 +1,7 @@
 {
   "name": "@botspace/tokens",
   "version": "0.1.1",
-  "description": "BotSpace brand tokens: a Tailwind v4 theme (colours, type, radius, grid, motion) and the same values as a JS object for creatives.",
+  "description": "BotSpace brand tokens: a Tailwind v4 theme (Material 3 colours from one seed, type, radius, grid, motion) and the same values as a JS object for creatives.",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
@@ -33,11 +33,12 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json && node scripts/build.ts",
+    "build": "node scripts/scheme.ts && tsc -p tsconfig.json && node scripts/build.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "check": "node scripts/build.ts --check"
+    "check": "node scripts/scheme.ts --check && node scripts/build.ts --check"
   },
   "devDependencies": {
+    "@material/material-color-utilities": "0.3.0",
     "@types/node": "^24",
     "typescript": "~6.0.2"
   }
