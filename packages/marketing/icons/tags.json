@@ -1241,14 +1241,14 @@
   },
   "video": {
     "name": "Video",
-    "category": "Files & content",
-    "sub": "Media",
+    "category": "Product",
+    "sub": "Channels",
     "tags": [
+      "video call",
+      "video channel",
       "camera",
-      "film",
-      "record",
-      "call",
-      "meeting"
+      "face to face",
+      "live video"
     ]
   },
   "play": {
@@ -3454,6 +3454,18 @@
       "cod",
       "pay on delivery",
       "cash"
+    ]
+  },
+  "video-camera": {
+    "name": "Video",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "camera",
+      "film",
+      "record",
+      "call",
+      "meeting"
     ]
   }
 }

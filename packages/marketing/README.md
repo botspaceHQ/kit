@@ -68,7 +68,7 @@ import { DuoIcon } from "@botspace/marketing"
 <DuoIcon name="support" light="var(--icon-light)" dark="var(--icon-dark)" />
 ```
 
-Names: `whatsapp`, `instagram`, `messenger`, `website`, `email`, `voice`, `ai-agent`, `copilot`, `insights`, `sales`, `support`, `social`, `operations`, `helpdesk`, `campaigns`, `integrations`, `partners`, `refer`. The full set (and how to draw a new icon) is in `icons/README.md` in the repo; add `site: true` to a definition to ship it here.
+Names: `whatsapp`, `instagram`, `messenger`, `website`, `email`, `voice`, `video`, `ai-agent`, `copilot`, `insights`, `sales`, `support`, `social`, `operations`, `helpdesk`, `campaigns`, `integrations`, `partners`, `refer`. The full set (and how to draw a new icon) is in `icons/README.md` in the repo; add `site: true` to a definition to ship it here.
 
 ## Brand imagery (from the old brand.bot.space)
 
