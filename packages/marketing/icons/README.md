@@ -57,7 +57,7 @@ One chunky silhouette in the light colour, with the part that does the work in t
 
 Any icon can carry one extra sign in the bottom-right corner. Add it to a definition's `badges` field and `draw-icons` writes `<id>-<badge>.svg` with its own name and tags (for example `package-check` is "Shipped").
 
-- **Badges** say the object's state: `plus`, `minus`, `check`, `close`, `clock`, `lock`, `back`, `forward`, `heart`, `star`. A dark disc with a light glyph and a 3 px cut ring.
+- **Badges** say the object's state: `plus`, `minus`, `check`, `close`, `clock`, `lock`, `back`, `forward`, `heart`, `star`, `coin` (paid in cash, as in "Cash on delivery"). A dark disc with a light glyph and a 3 px cut ring.
 - **Modifiers** say the action done to it: `search`, `edit`, `settings`, `up`, `down`. A bare dark glyph with a 3 px cut that follows its outline, no disc.
 
 ## Patterns
