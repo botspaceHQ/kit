@@ -41,6 +41,10 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: npm ci
       - run: npm run build
+        env:
+          # Encrypts the icon catalogue behind the Icons page passcode. Without it the page ships
+          # without icons.
+          ICONS_PASSCODE: ${{ secrets.ICONS_PASSCODE }}
       - run: git diff --exit-code # generated files are committed and current
       - run: npm test
       - run: node scripts/consumer-test.ts
