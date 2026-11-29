@@ -32,7 +32,7 @@ Write the rate, say it's an average, and say how many brands or conversations it
 
 - Say "on average", never "up to".
 - If we can't state the base, we don't state the rate.
-- **The resolution rate is about 75% on average (Mayur, 29 Nov 2026), but its base isn't confirmed yet.** Until the number of brands and the period are added in Positioning, marketing doesn't carry it.
+- **Our approved rate:** the AI agent resolves around 75% of conversations on average, across BotSpace customers (Mayur, 29 Nov 2026). It's also our promise to each brand. Use the wording in Positioning exactly.
 - Numbers inside product scenes and sample chats are illustrative. Mark them as examples where they could pass for results.
 
 ## The AI agent works with the team

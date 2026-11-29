@@ -49,7 +49,7 @@ Every section on the site has the same five parts, in this order.
 ## Proof and numbers
 
 - Use only the approved claims in Positioning, exactly as written.
-- A rate always carries "on average" and its base: "The AI agent resolves 75% of conversations on average, across [N] brands, over the last 90 days." The base is still to be confirmed, so the 75% rate doesn't ship until it has one.
+- A rate always carries "on average" and its base. Our approved rate: "The AI agent resolves around 75% of conversations on average, across BotSpace customers." It is also our promise, so it can lead the hero proof and the numbers band: "We set the AI agent up to resolve around 75% of your conversations."
 - Quotes: name, job title, brand, and a number in the quote. "I have had over 2 million new views to my Instagram account in the last 30 days" (The Cozy Mom) is the standard.
 - Remove any number without a base, such as "5x more conversions" or "130% higher CTR".
 

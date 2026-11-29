@@ -106,10 +106,7 @@ Use these exactly. Anything else needs sign-off from Mayur.
 - 98% open rates (always say "on WhatsApp" next to it)
 - 24x7 support. Email our CEO anytime or send us a message on WhatsApp.
 - 14-day free trial
-
-Pending its base (number of brands and period) before it can ship:
-
-- The AI agent resolves about 75% of conversations on average
+- The AI agent resolves around 75% of conversations on average, across BotSpace customers. It's also what we promise each brand: "We set the AI agent up to resolve around 75% of your conversations." Always "around" and "on average", never "up to" or a bare "75%".
 
 ## Personality
 
