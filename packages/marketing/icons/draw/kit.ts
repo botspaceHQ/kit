@@ -74,7 +74,7 @@ export const star = (cx: number, cy: number, R: number, r: number, n = 5) =>
 
 /** Four-point sparkle with concave sides. */
 export const sparkle = (cx: number, cy: number, R: number) => {
-  const k = R * 0.16
+  const k = R * 0.24
   const p = (x: number, y: number) => `${f(x)} ${f(y)}`
   return `M${p(cx, cy - R)}C${p(cx + k, cy - k)} ${p(cx + k, cy - k)} ${p(cx + R, cy)}C${p(cx + k, cy + k)} ${p(cx + k, cy + k)} ${p(cx, cy + R)}C${p(cx - k, cy + k)} ${p(cx - k, cy + k)} ${p(cx - R, cy)}C${p(cx - k, cy - k)} ${p(cx - k, cy - k)} ${p(cx, cy - R)}z`
 }

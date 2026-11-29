@@ -34,7 +34,7 @@ export const icons: Icon[] = [
     sub: "Channels",
     site: true,
     accent: "magenta",
-    parts: [L(rr(4, 4, 40, 40, 12)), DS(ci(24, 24, 9), 6), D(dot(35, 13, 3.3))],
+    parts: [L(rr(4, 4, 40, 40, 12)), DS(ci(24, 24, 8.5), 5.5), D(dot(35.8, 12.2, 3))],
   },
   {
     id: "messenger",
@@ -90,7 +90,7 @@ export const icons: Icon[] = [
     sub: "Product",
     site: true,
     accent: "yellow",
-    parts: [L(sparkle(28, 27, 17)), D(sparkle(10.5, 10.5, 7.5)), D(sparkle(10, 38, 5.5))],
+    parts: [L(sparkle(28, 27, 16), 4), D(sparkle(10.5, 10.5, 7), 2.2), D(sparkle(10, 38, 5), 1.8)],
   },
   {
     id: "insights",
@@ -100,7 +100,7 @@ export const icons: Icon[] = [
     sub: "Product",
     site: true,
     accent: "purple",
-    parts: [L(rr(4, 10, 34, 34, 6)), D(rr(11, 28, 5.5, 9, 2.75)), D(rr(18.25, 22.5, 5.5, 14.5, 2.75)), D(rr(25.5, 17, 5.5, 20, 2.75)), D(sparkle(38, 10, 9))],
+    parts: [L(rr(4, 10, 34, 34, 6)), D(rr(11, 28, 5.5, 9, 2.75)), D(rr(18.25, 22.5, 5.5, 14.5, 2.75)), D(rr(25.5, 17, 5.5, 20, 2.75)), D(sparkle(38, 10, 8.5), 2.5)],
   },
   {
     id: "integrations",
@@ -155,13 +155,13 @@ export const icons: Icon[] = [
     site: true,
     accent: "purple",
     parts: [
-      L(pill(10.5, 9, 8, 21)),
-      L(pill(18, 4, 8, 24)),
-      L(pill(25.5, 5, 8, 23)),
-      L(pill(32.5, 10, 8, 19)),
+      L(pill(10, 9, 6.5, 21)),
+      L(pill(18.25, 4, 6.5, 24)),
+      L(pill(26.5, 5, 6.5, 23)),
+      L(pill(34.75, 10, 6.5, 19)),
       LS("M12 32 6 25.5", 6.5),
-      L("M10.5 22h30v8a14 14 0 0 1-14 14h-2a14 14 0 0 1-14-14z"),
-      D(heart(25.5, 32.8, 1)),
+      L("M10 24h31.25v6a14 14 0 0 1-14 14h-3.25a14 14 0 0 1-14-14z"),
+      D(heart(25.6, 30.6, 1)),
     ],
   },
   {
