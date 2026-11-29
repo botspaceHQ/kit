@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+### Patch Changes
+
+- [#14](https://github.com/botspaceHQ/kit/pull/14) [`7cee938`](https://github.com/botspaceHQ/kit/commit/7cee9387b949c51fa352c7331c4a816ef59c300c) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Glyphs: add the Meta brand mark (`brandGlyphs.meta`, Simple Icons, CC0) and a filled people icon (`productIcons.people`, Material Icons), for the homepage proof row ("Meta Business Partner", "2,000+ brands").
+
 ## 0.2.2
 
 ### Patch Changes
