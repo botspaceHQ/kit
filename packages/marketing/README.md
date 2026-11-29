@@ -49,7 +49,7 @@ Animated (`"use client"`):
 
 | Part | What | Drive it from Remotion |
 | --- | --- | --- |
-| `ChatDemo` | A chat that plays out: the customer writes, the AI agent types and answers. Starts in view, loops. | `step` = lines shown |
+| `ChatDemo` | A chat that plays out: the customer writes, the AI Agent types and answers. Starts in view, loops. | `step` = lines shown |
 | `StepList` | Steps that tick off one by one. | `done` = steps ticked |
 | `Counter` | Counts up in view; `tick` keeps it rising like a live counter. | `value` |
 | `Reveal` | Fades content in once on scroll. | — |
@@ -99,7 +99,7 @@ Files land in `exports/`. Needs Playwright's Chromium and ffmpeg on the machine.
 
 - Text never sits on the grid, anywhere. `MediaFrame` takes images and product UI only; `AccentTile` puts copy on flat colour under it; `Hero` keeps its copy on flat ink above the grid floor.
 - Accents are for rhythm, never mapped to agent roles or features.
-- One AI agent, unnamed. Default chat header subtitle is "AI agent".
+- One AI Agent, unnamed. Default chat header subtitle is "AI Agent".
 - Class names are static maps, so Tailwind finds every class through `@source`.
 
 ## Creatives as code

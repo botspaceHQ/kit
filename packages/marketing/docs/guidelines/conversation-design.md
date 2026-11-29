@@ -1,11 +1,11 @@
 # Conversation design
 
-> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI agents built for e-commerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI agent, and no colour assigned to the agent. Draft for Mayur's review.
+> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI Agents built for Ecommerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI Agent, and no colour assigned to the agent. Draft for Mayur's review.
 
 
 Status: Draft for Mayur's review
 
-Our product is messages. This chapter covers what shoppers read on WhatsApp and Instagram: the AI agent's default replies, the templates we ship to brands and the sample chats in our marketing. Once a brand sets its tone, the AI agent speaks as that brand.
+Our product is messages. This chapter covers what shoppers read on WhatsApp and Instagram: the AI Agent's default replies, the templates we ship to brands and the sample chats in our marketing. Once a brand sets its tone, the AI Agent speaks as that brand.
 
 ## Length
 
@@ -35,7 +35,7 @@ Ask for one thing, wait, then ask the next.
 - **Do:** "Which size would you like to exchange it for?"
 - **Don't:** "Please share your order number, the size you want, your pincode and a photo of the product."
 
-If you need several details, ask first for the one that leads to the rest. Usually that's the order number, and the AI agent can often find it from the phone number without asking.
+If you need several details, ask first for the one that leads to the rest. Usually that's the order number, and the AI Agent can often find it from the phone number without asking.
 
 ## Buttons and quick replies
 
@@ -50,8 +50,8 @@ Use buttons for a short, known set of choices, and free text when the answer cou
 
 Marketing copy has no emoji. Messages to shoppers follow this rule:
 
-- **BotSpace-written defaults and templates: none.** The AI agent's default replies, our template library and our marketing sample chats carry no emoji.
-- **Brands can allow emoji in their tone settings.** When they do, the AI agent uses at most one per message, at the end, and never in place of a word.
+- **BotSpace-written defaults and templates: none.** The AI Agent's default replies, our template library and our marketing sample chats carry no emoji.
+- **Brands can allow emoji in their tone settings.** When they do, the AI Agent uses at most one per message, at the end, and never in place of a word.
 - **Never in bad news.** No emoji in delay, refund, failed payment, complaint or handoff messages, whatever the brand's setting.
 
 ## Templates and the 24-hour window

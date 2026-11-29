@@ -1,6 +1,6 @@
 # Partner and platform marks
 
-> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI agents built for e-commerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI agent, and no colour assigned to the agent. Draft for Mayur's review.
+> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI Agents built for Ecommerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI Agent, and no colour assigned to the agent. Draft for Mayur's review.
 
 
 Status: Draft for Mayur's review
@@ -47,7 +47,7 @@ Rules:
 - Never imply a partner recommends, certifies or chose BotSpace unless we hold that status today and have written wording we're allowed to use.
 - Partner programmes and badges (for example Meta Business Partner or Built for Shopify) are claimed only if we've earned them, only in the exact wording the partner allows, and only while we still hold them. Check with Mayur before any page uses one.
 - "Built for Shopify" is a specific status Shopify awards to apps. Don't use the phrase as a description ("built for Shopify brands") in a way that could be read as the badge. Our boilerplate says "built for Shopify" in lowercase as a plain description; review that line if we don't hold the badge.
-- Don't put a partner name in our own product or feature names. "AI agent for WhatsApp" describes where it works and is fine. "WhatsAgent" or "InstaInbox" is not allowed.
+- Don't put a partner name in our own product or feature names. "AI Agent for WhatsApp" describes where it works and is fine. "WhatsAgent" or "InstaInbox" is not allowed.
 
 ## Logos and icons
 

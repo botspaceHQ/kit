@@ -180,7 +180,7 @@ export function InboxEvent({ children }: { children: ReactNode }) {
 export function InboxComposer({ draft }: { draft?: ReactNode }) {
   return (
     <div className="m-3 mt-auto flex items-center gap-2 rounded-[12px] bg-white px-4 py-3" style={{ border: `1px solid ${APP.line}` }}>
-      <span className={cx("flex-1 text-[15px]", !draft && "text-slate-500")}>{draft ?? "Reply…"}</span>
+      <span className={cx("flex-1 text-[15px]", !draft && "text-slate-600")}>{draft ?? "Reply…"}</span>
       <span className="flex size-8 items-center justify-center rounded-full bg-ink">
         <Glyph d={productIcons.send} size={15} color="#FFFFFF" />
       </span>

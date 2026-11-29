@@ -28,7 +28,8 @@ export type TimelineProps = {
   seconds?: number
   /** Controlled time, 0 to 1 (Studio scrubber, Remotion, export). Stops the clock. */
   t?: number
-  /** inview: play when visible, loop with a hold. once: play once when visible. still: show the last frame. */
+  /** inview: play when visible, loop with a hold. once: play once when visible. still: show the last frame.
+   *  Beats fade in, so a page audit taken mid-play reads low contrast: use still above the fold. */
   play?: "inview" | "once" | "still"
   /** Seconds to hold the last frame before looping. */
   hold?: number

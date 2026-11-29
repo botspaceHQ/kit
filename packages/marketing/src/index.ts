@@ -25,7 +25,7 @@ export { accentBg, toneBg, type Tone } from "./lib/tones.ts"
 export type { Accent, Status } from "@botspace/tokens"
 
 // Brand v2 product imagery: tiles, frames, channel skins, the simplified inbox, the timeline.
-export { Tile, Frame, groundSpec, placeStars, type Ground, type Rect, type TileProps } from "./components/tile.tsx"
+export { Tile, Frame, groundSpec, placeStars, type Ground, type Rect, type TileProps, type PaintingSrc } from "./components/tile.tsx"
 export { Phone, SkinHeader, SkinBody, SkinBubble, QuickReplies, SkinCard, EmailMessage, SkinComposer } from "./components/skins.tsx"
 export { InboxWindow, InboxConversation, InboxListRow, InboxBubble, InboxEvent, InboxComposer, Avatar, type InboxRow } from "./components/inbox.tsx"
 export { Timeline, Beat, Count, Typed, useT, useBeat, type TimelineProps } from "./components/timeline.tsx"

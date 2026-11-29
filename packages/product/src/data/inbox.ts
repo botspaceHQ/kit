@@ -64,7 +64,7 @@ export type Conversation = {
   }
 }
 
-export const teammates = ["Riya Sharma", "Arjun Mehta", "Kabir Rao", "AI agent"]
+export const teammates = ["Riya Sharma", "Arjun Mehta", "Kabir Rao", "AI Agent"]
 
 export const conversations: Conversation[] = [
   {
@@ -109,7 +109,7 @@ export const conversations: Conversation[] = [
         id: "m2",
         text: "Hi Ananya, I can see order #NN-20481. It is packed and will ship today. How can I help?",
         time: "10:02 am",
-        author: "AI agent",
+        author: "AI Agent",
         status: "read",
       },
       {
@@ -121,7 +121,7 @@ export const conversations: Conversation[] = [
       {
         kind: "event",
         id: "e1",
-        text: "AI agent handed over to Riya Sharma · reason: address change needs a person",
+        text: "AI Agent handed over to Riya Sharma · reason: address change needs a person",
       },
       {
         kind: "order",
@@ -195,7 +195,7 @@ export const conversations: Conversation[] = [
     preview: "Is the rose toner good for oily skin?",
     time: "21m",
     unread: 0,
-    assignee: "AI agent",
+    assignee: "AI Agent",
     botHandled: true,
     labels: [{ text: "Product question", tone: "violet" }],
     messages: [],
@@ -204,7 +204,7 @@ export const conversations: Conversation[] = [
       tags: ["Lead"],
       orders: 0,
       spent: "₹0",
-      summary: "Asking about the rose toner for oily skin. AI agent is answering.",
+      summary: "Asking about the rose toner for oily skin. AI Agent is answering.",
       attributes: [],
     },
   },
@@ -232,10 +232,10 @@ export const conversations: Conversation[] = [
     phone: "+91 98300 6•••4",
     channel: "whatsapp",
     status: "open",
-    preview: "Abandoned cart · AI agent sent a 10% code",
+    preview: "Abandoned cart · AI Agent sent a 10% code",
     time: "2h",
     unread: 0,
-    assignee: "AI agent",
+    assignee: "AI Agent",
     botHandled: true,
     labels: [{ text: "Cart recovery", tone: "success" }],
     messages: [],

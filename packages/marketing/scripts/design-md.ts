@@ -4,7 +4,7 @@
 // (served at kit.bot.space/brand/). Run after vite build: node scripts/design-md.ts
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
-import { accents, chat, grid, ink, motion, radius, sky, skins, slate, status, surface, type, white } from "@botspace/tokens"
+import { accents, chat, seed, grid, ink, motion, radius, sky, skins, slate, status, surface, type, white } from "@botspace/tokens"
 
 const root = fileURLToPath(new URL("../", import.meta.url))
 const read = (p: string) => readFileSync(root + p, "utf8")
@@ -18,24 +18,25 @@ const exportsList = [...read("src/index.ts").matchAll(/export \{([^}]+)\}/g)]
   .map((s) => s.trim().replace(/^type\s+/, ""))
   .filter((s) => /^[A-Z]/.test(s) && !/Props$/.test(s))
 
-const CHAPTERS = ["foundation-and-voice", "naming", "writing-about-ai", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
+const CHAPTERS = ["foundation-and-voice", "naming", "writing-about-ai", "website-copy", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
 const demote = (md: string) => md.replace(/^(#+) /gm, "#$1 ")
 
 const md = `# BotSpace design
 
 Generated from @botspace/tokens ${tokensVersion} and @botspace/marketing ${pkg.version}. Do not edit: change the kit (github.com/botspaceHQ/kit) and this file, kit.bot.space and every site that installs the packages update with it.
 
-BotSpace builds AI agents for e-commerce. Live today: sales and support. Coming next: socials and operations. Self-serve first, billed per outcome (a resolution or a moderation).
+BotSpace builds AI Agents for Ecommerce. Live today: sales and support. Coming next: socials and operations. Self-serve first, billed per outcome (a resolution or a moderation).
 
 ## Rules that always apply
 
-- Black (ink ${ink}) is the primary colour. There is no blue primary.
+- Colours are Material 3 (m3.material.io/styles/color/system/overview), generated from one seed (${seed}, Tonal Spot). The M3 roles are tokens under their M3 names (bg-surface-container-high, text-on-surface, border-outline-variant); .scheme-dark switches them to the dark scheme.
+- Black (ink ${ink}, the dark scheme's surface) is the primary colour for text, main buttons and the hero. M3's own primary role is the seed blue; do not use it for main buttons.
 - Sky ${sky} is only for grid lines on ink and the hero highlight.
-- The six accents (blue, yellow, magenta, green, purple, rose) are grounds for sections, tiles and images. They are never assigned to the AI agent, a role or a feature.
+- The six accents (blue, yellow, magenta, green, purple, rose) are grounds for sections, tiles and images. They are never assigned to the AI Agent, a role or a feature.
 - Status colours are for status only, inside product UI.
 - Two typefaces: Styrene A for display, Inter for everything else. The dashboard is Inter only. No mono.
 - The grid is part of the brand: 50px cells. Text never sits on the grid, the hero included: the grid holds images and product UI only, and copy sits on flat colour.
-- One AI agent, with no name. Write "the AI agent". Never "chatbot".
+- One AI Agent, with no name. Write "the AI Agent". Never "chatbot".
 - Under prefers-reduced-motion, everything shows its final frame.
 - Use the components and tokens below; do not hand-pick colours or redraw the logo.
 

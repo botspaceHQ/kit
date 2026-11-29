@@ -6,7 +6,7 @@ Copied as written from the brand v2 system (botspaceHQ/brand, `v2/README.md` ste
 
 **No top bar** on product windows (Mayur, 5 Oct; Intercom-clean). Fidelity = **simplified** (Mayur, 5 Oct: mirror was too much data): the real layout and look with fewer details. List rows = avatar + channel badge, name, last message (no times, chips or unread counts). Conversation header = avatar, name, Close. Plain composer ("Reply…" + send). Text one step larger (15px). AI replies have **no sender label**; the sparkle avatar marks the AI Agent (the "AI Agent" label remains for chips, events and assignment). **Conversation only** (chat without app chrome) is a second format, mainly for the website.
 
-Product mockups use the app's near-black primary #1A1B1C (marketing blue stays out of the UI). **Both zoom levels** (overview + detail). Customer avatars = **first-letter initials on an extended colour** (white On text), no emoji. [28 Nov 2026: no colour is reserved for the AI agent or any role, so Purple is an ordinary avatar colour now.]
+Product mockups use the app's near-black primary #0F1417 (marketing blue stays out of the UI). **Both zoom levels** (overview + detail). Customer avatars = **first-letter initials on an extended colour** (white On text), no emoji. [28 Nov 2026: no colour is reserved for the AI Agent or any role, so Purple is an ordinary avatar colour now.]
 
 ## Trimming rules
 
@@ -37,7 +37,7 @@ Product mockups use the app's near-black primary #1A1B1C (marketing blue stays o
 ## Gaps in the real app that marketing never copies
 
 - Live typos ("Unassgined", "performace", "Closed  by").
-- Other names for the AI: the old agent name, "Automated", "AI chatbot", "Pax", "Briana". The brand rule is "AI agent".
+- Other names for the AI: the old agent name, "Automated", "AI chatbot", "Pax", "Briana". The brand rule is "AI Agent".
 - Off-palette colours (MUI default blue tokens, #ECECEC Copilot bubble, #6D82D9 funnels).
 - The four different chat looks: mirror the inbox look only.
 - The old agent face logo, the em dash in the Test panel copy, half-themed dark mode.

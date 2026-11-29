@@ -75,10 +75,10 @@ const sections: { title: string; tone: TileTone; tiles: Tile[] }[] = [
     title: "Inbox and AI",
     tone: tone.inbox,
     tiles: [
-      { icon: TagsIcon, title: "Labels", body: "Labels the team and the AI agent use to sort chats." },
+      { icon: TagsIcon, title: "Labels", body: "Labels the team and the AI Agent use to sort chats." },
       { icon: ZapIcon, title: "Saved replies", body: "Replies the team sends with the / key." },
       { icon: InboxIcon, title: "Assignment and SLA", body: "Who gets new chats and how fast they must reply." },
-      { icon: BotIcon, title: "AI agent", body: "Tone, knowledge sources and when it hands over." },
+      { icon: BotIcon, title: "AI Agent", body: "Tone, knowledge sources and when it hands over." },
     ],
   },
   {
@@ -191,7 +191,7 @@ export function SettingsPage() {
             <SubNavItem label="Labels" indent />
             <SubNavItem label="Saved replies" indent />
             <SubNavItem label="Assignment and SLA" indent />
-            <SubNavItem label="AI agent" indent />
+            <SubNavItem label="AI Agent" indent />
           </SubNavGroup>
           <SubNavGroup label="Billing" collapsible>
             <SubNavItem label="Wallet" indent />

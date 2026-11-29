@@ -21,12 +21,12 @@ Each package's README covers its own use, change and release steps.
 
 ## Brand rules the kits enforce
 
-- Ink `#1A1B1C` is the primary colour. Sky `#C5E7FF` is for grid lines and the hero highlight only.
+- Colours are Material 3, generated from one seed (`#1A1B1C`, Tonal Spot) in `packages/tokens/src/seed.ts`. Ink `#0F1417` (the dark scheme's surface) is the primary colour. Sky `#C5E7FF` is for grid lines and the hero highlight only.
 - The six accents (blue, yellow, magenta, green, purple, rose) are grounds for sections, tiles and images. They are never mapped to agent roles or features.
 - Status colours are for status only.
 - The grid appears in the hero and behind images only. Text in cards and text sections sits on flat colour.
 - Fonts: Styrene for display, Inter for everything else. The dashboard is Inter only. No mono face.
-- There is one AI agent, and it has no name.
+- There is one AI Agent, and it has no name.
 - Every animation shows the product or an outcome, and prefers-reduced-motion shows the final frame.
 
 ## Change something
