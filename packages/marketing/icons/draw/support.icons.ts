@@ -56,6 +56,7 @@ export const icons: Icon[] = [
     tags: ["mail", "envelope", "newsletter", "message"],
     category: "Communication",
     sub: "Email",
+    site: true,
     parts: [L(rr(3, 8, 42, 32, 6)), D("M4 11.7A6 6 0 0 1 9 8h30a6 6 0 0 1 5 3.7L27.2 24.6a5.3 5.3 0 0 1-6.4 0z")],
     badges: { search: { name: "Search email", tags: ["find"] }, edit: { name: "Write email", tags: ["compose", "draft"] }, up: { name: "Outgoing email", tags: ["outbox", "sent"] }, down: { name: "Incoming email", tags: ["received"] }, check: { name: "Email sent", tags: ["delivered"] }, clock: { name: "Scheduled email", tags: ["later", "campaign"] }, plus: { name: "New email", tags: ["compose"] } },
   },
@@ -131,7 +132,7 @@ export const icons: Icon[] = [
   },
   {
     id: "robot",
-    name: "AI agent",
+    name: "Robot",
     tags: ["robot", "bot", "ai agent", "automation", "assistant", "chatbot"],
     category: "Support & AI",
     sub: "AI & automation",

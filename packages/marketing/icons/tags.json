@@ -484,6 +484,711 @@
       "logistics"
     ]
   },
+  "arrow-right": {
+    "name": "Arrow right",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "right",
+      "next",
+      "forward"
+    ]
+  },
+  "arrow-down": {
+    "name": "Arrow down",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "down"
+    ]
+  },
+  "arrow-left": {
+    "name": "Arrow left",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "left",
+      "back",
+      "previous"
+    ]
+  },
+  "arrow-up": {
+    "name": "Arrow up",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "direction",
+      "up"
+    ]
+  },
+  "arrow-circle-right": {
+    "name": "Right circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "right"
+    ]
+  },
+  "arrow-circle-down": {
+    "name": "Down circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "down"
+    ]
+  },
+  "arrow-circle-left": {
+    "name": "Left circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "left"
+    ]
+  },
+  "arrow-circle-up": {
+    "name": "Up circle",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "arrow",
+      "button",
+      "direction",
+      "up"
+    ]
+  },
+  "chevron-circle-right": {
+    "name": "Chevron right",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "right"
+    ]
+  },
+  "chevron-circle-down": {
+    "name": "Chevron down",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "down",
+      "expand",
+      "dropdown"
+    ]
+  },
+  "chevron-circle-left": {
+    "name": "Chevron left",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "left"
+    ]
+  },
+  "chevron-circle-up": {
+    "name": "Chevron up",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "chevron",
+      "caret",
+      "direction",
+      "up",
+      "collapse"
+    ]
+  },
+  "refresh": {
+    "name": "Refresh",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "sync",
+      "reload",
+      "update",
+      "loop",
+      "retry"
+    ]
+  },
+  "undo": {
+    "name": "Undo",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "back",
+      "revert",
+      "return",
+      "reply"
+    ]
+  },
+  "redo": {
+    "name": "Redo",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "forward",
+      "repeat",
+      "again"
+    ]
+  },
+  "sort": {
+    "name": "Sort",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "order",
+      "arrange",
+      "ascending",
+      "descending"
+    ]
+  },
+  "expand": {
+    "name": "Full screen",
+    "category": "Interface",
+    "sub": "Arrows & navigation",
+    "tags": [
+      "expand",
+      "maximise",
+      "enlarge",
+      "fullscreen"
+    ]
+  },
+  "plus-circle": {
+    "name": "Add",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "plus",
+      "new",
+      "create",
+      "add"
+    ]
+  },
+  "minus-circle": {
+    "name": "Remove",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "minus",
+      "subtract",
+      "remove"
+    ]
+  },
+  "close": {
+    "name": "Close",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "x",
+      "cancel",
+      "dismiss",
+      "exit"
+    ]
+  },
+  "edit": {
+    "name": "Edit",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "pencil",
+      "write",
+      "change",
+      "compose"
+    ]
+  },
+  "trash": {
+    "name": "Delete",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "trash",
+      "bin",
+      "remove",
+      "discard"
+    ]
+  },
+  "copy": {
+    "name": "Copy",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "duplicate",
+      "clone",
+      "paste"
+    ]
+  },
+  "link": {
+    "name": "Link",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "url",
+      "chain",
+      "hyperlink",
+      "connect"
+    ]
+  },
+  "share": {
+    "name": "Share",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "social",
+      "send",
+      "network",
+      "forward"
+    ]
+  },
+  "upload": {
+    "name": "Upload",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "import",
+      "send",
+      "attach",
+      "up"
+    ]
+  },
+  "download": {
+    "name": "Download",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "export",
+      "save",
+      "get",
+      "down"
+    ]
+  },
+  "external-link": {
+    "name": "Open link",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "external",
+      "new tab",
+      "open",
+      "launch"
+    ]
+  },
+  "login": {
+    "name": "Log in",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "sign in",
+      "enter",
+      "account"
+    ]
+  },
+  "logout": {
+    "name": "Log out",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "sign out",
+      "exit",
+      "leave"
+    ]
+  },
+  "eye": {
+    "name": "View",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "eye",
+      "show",
+      "preview",
+      "visible",
+      "watch"
+    ]
+  },
+  "power": {
+    "name": "Power",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "on",
+      "off",
+      "shut down",
+      "turn off"
+    ]
+  },
+  "menu": {
+    "name": "Menu",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "hamburger",
+      "navigation",
+      "list",
+      "sidebar"
+    ]
+  },
+  "more": {
+    "name": "More",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "dots",
+      "options",
+      "overflow",
+      "ellipsis"
+    ]
+  },
+  "more-vertical": {
+    "name": "More vertical",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "dots",
+      "options",
+      "kebab",
+      "overflow"
+    ]
+  },
+  "apps": {
+    "name": "Apps",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "grid",
+      "tiles",
+      "integrations",
+      "launcher"
+    ]
+  },
+  "list": {
+    "name": "List",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "rows",
+      "items",
+      "bullets",
+      "menu"
+    ]
+  },
+  "sliders": {
+    "name": "Adjust",
+    "category": "Interface",
+    "sub": "Settings & tools",
+    "tags": [
+      "sliders",
+      "controls",
+      "settings",
+      "tune",
+      "options"
+    ]
+  },
+  "toggle": {
+    "name": "Toggle",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "switch",
+      "on",
+      "enable",
+      "setting"
+    ]
+  },
+  "checkbox": {
+    "name": "Checkbox",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "tick",
+      "select",
+      "task",
+      "done"
+    ]
+  },
+  "radio": {
+    "name": "Radio button",
+    "category": "Interface",
+    "sub": "Menus & layout",
+    "tags": [
+      "option",
+      "select",
+      "choice"
+    ]
+  },
+  "layers": {
+    "name": "Layers",
+    "category": "Files & content",
+    "sub": "Text & editing",
+    "tags": [
+      "stack",
+      "levels",
+      "depth",
+      "design"
+    ]
+  },
+  "code": {
+    "name": "Code",
+    "category": "Devices & tech",
+    "sub": "Code",
+    "tags": [
+      "developer",
+      "html",
+      "embed",
+      "api",
+      "script"
+    ]
+  },
+  "terminal": {
+    "name": "Terminal",
+    "category": "Devices & tech",
+    "sub": "Code",
+    "tags": [
+      "console",
+      "command line",
+      "shell",
+      "developer"
+    ]
+  },
+  "automation": {
+    "name": "Automation",
+    "category": "Support & AI",
+    "sub": "Automation",
+    "tags": [
+      "lightning",
+      "bolt",
+      "flash",
+      "workflow",
+      "instant",
+      "trigger"
+    ]
+  },
+  "folder": {
+    "name": "Folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category"
+    ]
+  },
+  "folder-plus": {
+    "name": "New folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "create"
+    ]
+  },
+  "folder-lock": {
+    "name": "Private folder",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "locked",
+      "secure"
+    ]
+  },
+  "folder-check": {
+    "name": "Folder synced",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "directory",
+      "files",
+      "collection",
+      "category",
+      "saved"
+    ]
+  },
+  "image": {
+    "name": "Image",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media"
+    ]
+  },
+  "image-plus": {
+    "name": "Add image",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media",
+      "upload"
+    ]
+  },
+  "image-check": {
+    "name": "Image approved",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery",
+      "media",
+      "approved"
+    ]
+  },
+  "camera": {
+    "name": "Camera",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "photo",
+      "picture",
+      "capture",
+      "snap"
+    ]
+  },
+  "video": {
+    "name": "Video",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "camera",
+      "film",
+      "record",
+      "call",
+      "meeting"
+    ]
+  },
+  "play": {
+    "name": "Play",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "start",
+      "video",
+      "media",
+      "watch"
+    ]
+  },
+  "pause": {
+    "name": "Pause",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "stop",
+      "hold",
+      "media"
+    ]
+  },
+  "microphone": {
+    "name": "Microphone",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "mic",
+      "voice",
+      "record",
+      "audio",
+      "speak"
+    ]
+  },
+  "volume": {
+    "name": "Volume",
+    "category": "Files & content",
+    "sub": "Media",
+    "tags": [
+      "sound",
+      "speaker",
+      "audio",
+      "loud"
+    ]
+  },
+  "bookmark": {
+    "name": "Bookmark",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later"
+    ]
+  },
+  "bookmark-plus": {
+    "name": "Add bookmark",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later",
+      "save"
+    ]
+  },
+  "bookmark-check": {
+    "name": "Saved",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "save",
+      "saved",
+      "favourite",
+      "read later",
+      "bookmarked"
+    ]
+  },
+  "star": {
+    "name": "Star",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "favourite",
+      "rating",
+      "featured",
+      "review"
+    ]
+  },
+  "flag": {
+    "name": "Flag",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "report",
+      "mark",
+      "milestone",
+      "goal"
+    ]
+  },
   "credit-card": {
     "name": "Credit card",
     "category": "Money",
@@ -1335,6 +2040,208 @@
       "product"
     ]
   },
+  "whatsapp": {
+    "name": "WhatsApp",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "chat",
+      "messaging",
+      "phone",
+      "wa"
+    ]
+  },
+  "instagram": {
+    "name": "Instagram",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "social",
+      "dm",
+      "ig",
+      "camera"
+    ]
+  },
+  "messenger": {
+    "name": "Messenger",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "facebook",
+      "chat",
+      "dm"
+    ]
+  },
+  "website": {
+    "name": "Website",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "website",
+      "widget",
+      "chat",
+      "web"
+    ]
+  },
+  "voice": {
+    "name": "Voice",
+    "category": "Product",
+    "sub": "Channels",
+    "tags": [
+      "channel",
+      "call",
+      "phone",
+      "ivr"
+    ]
+  },
+  "ai-agent": {
+    "name": "AI agent",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "agent",
+      "assistant",
+      "bot",
+      "automation",
+      "face"
+    ]
+  },
+  "copilot": {
+    "name": "Copilot",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "assist",
+      "suggest",
+      "ai",
+      "team",
+      "efficiency"
+    ]
+  },
+  "insights": {
+    "name": "AI insights",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "analytics",
+      "reports",
+      "ai",
+      "dashboard",
+      "metrics"
+    ]
+  },
+  "integrations": {
+    "name": "Integrations",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "apps",
+      "connect",
+      "plugin",
+      "puzzle",
+      "shopify"
+    ]
+  },
+  "helpdesk": {
+    "name": "Helpdesk",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "inbox",
+      "tickets",
+      "team",
+      "support",
+      "shared inbox"
+    ]
+  },
+  "campaigns": {
+    "name": "Campaigns",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "marketing",
+      "broadcast",
+      "megaphone",
+      "announce",
+      "ads"
+    ]
+  },
+  "sales": {
+    "name": "Sales",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "growth",
+      "revenue",
+      "conversion",
+      "chart",
+      "buyers"
+    ]
+  },
+  "support": {
+    "name": "Support",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "help",
+      "care",
+      "hand",
+      "heart",
+      "customer service"
+    ]
+  },
+  "social": {
+    "name": "Social",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "comments",
+      "replies",
+      "moderation",
+      "posts",
+      "ads",
+      "community"
+    ]
+  },
+  "operations": {
+    "name": "Operations",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "orders",
+      "fulfilment",
+      "workflow",
+      "process",
+      "ops"
+    ]
+  },
+  "partners": {
+    "name": "Partners",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "agencies",
+      "partnership",
+      "handshake",
+      "resellers"
+    ]
+  },
+  "refer": {
+    "name": "Refer and earn",
+    "category": "Product",
+    "sub": "Product",
+    "tags": [
+      "affiliate",
+      "referral",
+      "commission",
+      "gift",
+      "reward"
+    ]
+  },
   "chat": {
     "name": "Chat",
     "category": "Communication",
@@ -1735,7 +2642,7 @@
     ]
   },
   "robot": {
-    "name": "AI agent",
+    "name": "Robot",
     "category": "Support & AI",
     "sub": "AI & automation",
     "tags": [

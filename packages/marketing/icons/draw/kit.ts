@@ -37,6 +37,8 @@ export type Icon = {
   sub?: string
   parts: Part[]
   transform?: string
+  /** Also ship it in the @botspace/marketing package as a DuoIcon (website and dashboard menus). */
+  site?: boolean
   /** Variants: each badge makes a copy `<id>-<badge>` with the badge in the corner. */
   badges?: Partial<Record<Badge, { name: string; tags?: string[] }>>
 }
