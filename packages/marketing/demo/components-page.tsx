@@ -274,7 +274,7 @@ export function ComponentsPage() {
             ))}
           </div>
           <div className="flex flex-wrap items-center gap-3">
-            <span className="rounded-card bg-ink px-4 py-3 text-sm font-semibold text-white">Ink #1A1B1C</span>
+            <span className="rounded-card bg-ink px-4 py-3 text-sm font-semibold text-white">Ink #0F1417</span>
             <span className="rounded-card bg-ink px-4 py-3 text-sm font-semibold text-sky">Sky #C5E7FF</span>
             {(Object.keys(status) as (keyof typeof status)[]).map((s) => (
               <StatusChip key={s} status={s}>

@@ -1,6 +1,6 @@
 import type { Painting } from "@botspace/tokens"
 import { Beat, Timeline } from "../components/timeline.tsx"
-import { Frame, Tile, type Ground } from "../components/tile.tsx"
+import { Frame, Tile, type Ground, type PaintingSrc } from "../components/tile.tsx"
 import { Phone, QuickReplies, SkinBody, SkinBubble, SkinCard, SkinComposer, SkinHeader } from "../components/skins.tsx"
 import { InboxBubble, InboxEvent, InboxWindow } from "../components/inbox.tsx"
 import { Glyph, brandGlyphs } from "../lib/glyphs.tsx"
@@ -17,7 +17,7 @@ export type SceneProps = {
   play?: "inview" | "once" | "still"
   ground?: Ground
   /** For the ghibli ground. */
-  paintingSrc?: string
+  paintingSrc?: PaintingSrc
   painting?: Painting
   /** "square" 540 x 540, "portrait" 540 x 675 (LinkedIn). */
   format?: "square" | "portrait"

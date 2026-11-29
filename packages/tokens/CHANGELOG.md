@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+### Minor Changes
+
+- [#12](https://github.com/botspaceHQ/kit/pull/12) [`be0fee3`](https://github.com/botspaceHQ/kit/commit/be0fee3af454446befb60040c556ecb62ad51c03) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Colours are now Material 3, generated at build time from one source colour (#1A1B1C, Tonal Spot, standard contrast) with Google's material-color-utilities. Every M3 role is a token under its M3 name (bg-surface-container-high, text-on-surface, border-outline-variant), `.scheme-dark` switches them to the dark scheme, and the JS module exports `m3Light`, `m3Dark`, `palettes` and `accentPalettes`. Ink moves from #1A1B1C to #0F1417 (the dark scheme's surface), including the dashboard's primary and the ink logos. Accents and status colours are unchanged; Blue, Green and Info are harmonized toward the source as on colors.bot.space.
+
+## 0.1.1
+
+### Patch Changes
+
+- [#8](https://github.com/botspaceHQ/kit/pull/8) [`c06c143`](https://github.com/botspaceHQ/kit/commit/c06c143d18b6829ff3a016b5312392fa2fd4d844) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Fixes from building bot.space. Channel skin links and subtitles now pass WCAG AA on the surface they sit on (WhatsApp link #117DAC, Instagram link #0160A0 and subtitle #61676D, Instagram dark link #33ACFD), and the check tests every skin. The InboxComposer placeholder uses slate-600. `Counter` renders `to` on the server and when it is already on screen at load, so crawlers read the real number; only a counter below the fold counts up. `Tile` and the scenes take `paintingSrc` as a URL or an image import object ({ src }), and a painting name with no file no longer renders `url("flower-shop")`.
+
 ## 0.1.0 (28 Nov 2026)
 
 The first release.
@@ -10,4 +22,3 @@ The first release.
 - JS exports for creatives: `skins`, `surface`, `frame`, `corner`, `paintings`. The grid cell is 50 px.
 - `src/product.ts`: the dashboard kit's colour tokens, light and dark. The build writes `packages/product/src/styles/botspace-tokens.css` from it and fails if brand and product disagree on a shared value (primary, status, sidebar).
 - `@botspace/tokens/tokens.json`: every value as W3C design tokens (DTCG 2025.10), for Figma (Tokens Studio) and other tools.
-

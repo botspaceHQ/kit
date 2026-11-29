@@ -1,6 +1,6 @@
 {
   "name": "@botspace/marketing",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "BotSpace marketing kit: hero, grid, accent tiles, marquees, pricing and animated product demos for bot.space and creatives.",
   "license": "UNLICENSED",
   "repository": {
@@ -45,7 +45,7 @@
     "export": "node scripts/export.ts"
   },
   "dependencies": {
-    "@botspace/tokens": "0.1.0"
+    "@botspace/tokens": "0.2.0"
   },
   "peerDependencies": {
     "motion": ">=12",

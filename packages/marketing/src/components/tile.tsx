@@ -85,12 +85,15 @@ function solidsOf(children: ReactNode): Rect[] {
   return out
 }
 
+/** A painting file: a URL, or an image import object such as Next's StaticImageData ({ src, width, height }). */
+export type PaintingSrc = string | { src: string }
+
 export type TileProps = {
   ground: Ground
-  /** Painting for the ghibli ground: a library name with `paintingSrc`, or any image URL. */
+  /** Painting for the ghibli ground: a library name (sets the focus; pair it with `paintingSrc`), or any image URL. */
   painting?: Painting | (string & {})
-  /** URL of the painting file (import it from @botspace/marketing/paintings/<name>.webp). */
-  paintingSrc?: string
+  /** The painting file: a URL, or the import of @botspace/marketing/paintings/<name>.webp (a string or a { src } object). */
+  paintingSrc?: PaintingSrc
   /** CSS background-position for the painting. */
   focus?: string
   /** Design size. 540 x 540 square; 540 x 675 for LinkedIn portrait. */
@@ -137,8 +140,9 @@ export function Tile({
     ["--bs-frame" as string]: g.frame,
   }
   if (ground === "ghibli") {
-    const src = paintingSrc ?? painting
-    inner.backgroundImage = `url("${src}")`
+    // A library name alone is not a URL: without a file the ground shows its flat colour.
+    const src = typeof paintingSrc === "object" ? paintingSrc.src : (paintingSrc ?? (/[/.:]/.test(painting) ? painting : undefined))
+    if (src) inner.backgroundImage = `url("${src}")`
     inner.backgroundSize = "cover"
     inner.backgroundPosition = focus ?? (paintings as Record<string, string>)[painting] ?? "50% 50%"
   } else if (g.grid) {
