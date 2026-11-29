@@ -2,6 +2,12 @@
 
 BotSpace brand tokens. `src/tokens.ts` is the one source; the build writes a Tailwind v4 theme and a JS module from it.
 
+## Colour: Material 3 from one seed
+
+The colours follow the [Material 3 colour system](https://m3.material.io/styles/color/system/overview). `src/seed.ts` holds the only inputs: the seed (`#1A1B1C`, which Tonal Spot reads as a hue of 236°), the scheme variant (Tonal Spot), the contrast level and the accent hues. `scripts/scheme.ts` runs Google's `@material/material-color-utilities` on them and writes `src/scheme.ts`: every M3 role for the light and dark schemes, the tonal palettes, and one palette per accent. Ink, sky, slate, the accents, status and the surfaces are all read from that file, so nothing is a hand-typed hex.
+
+To change the palette, edit `src/seed.ts` and run `npm run build -w @botspace/tokens`. CI fails if `src/scheme.ts` is not current.
+
 ## Use in a Tailwind v4 app (bot.space)
 
 ```css
@@ -15,7 +21,8 @@ Fonts are the app's job. Load Styrene and Inter (in Next.js, `next/font/local` a
 
 | Utility | Token | Use |
 | --- | --- | --- |
-| `bg-ink`, `text-ink` | `--color-ink` #1A1B1C | Primary. Text, main buttons, the hero. |
+| `bg-ink`, `text-ink` | `--color-ink` #0F1417 | Primary. Text, main buttons, the hero. The dark scheme's surface. |
+| `bg-surface-container-high`, `text-on-surface`, `border-outline-variant`, … | `--color-<m3 role>` | Every Material 3 role under its M3 name (light scheme). Add `.scheme-dark` to any element to switch the roles under it to the dark scheme. M3 `primary` is the seed blue; main buttons use ink. |
 | `text-sky`, `outline-sky` | `--color-sky` #C5E7FF | Grid lines on ink and the hero highlight only. |
 | `bg-slate-50` … `bg-slate-900` | `--color-slate-*` | The neutral ramp. Replaces Tailwind's default slate. |
 | `bg-blue-container`, `bg-yellow-container`, `bg-magenta-container`, `bg-green-container`, `bg-purple-container`, `bg-rose-container` | `--color-*-container` | Accent grounds for sections, tiles, images. Text on them is ink. |
@@ -36,7 +43,7 @@ The theme is `@theme static`, so every colour variable is in the CSS even when n
 
 ## Use in JS (Remotion, OG images, satori)
 
-Besides the theme values, the JS module exports `skins` (WhatsApp, Instagram, Instagram dark, web chat and email colours), `surface`, `frame`, `corner` and `paintings` for creatives.
+Besides the theme values, the JS module exports `m3Light`, `m3Dark`, `palettes` and `accentPalettes` (the generated Material 3 colours), and `skins` (WhatsApp, Instagram, Instagram dark, web chat and email colours), `surface`, `frame`, `corner` and `paintings` for creatives.
 
 
 ```ts

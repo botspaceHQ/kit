@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react"
-import { accents, accentNames, paintings, skins, status, surface, type Painting } from "@botspace/tokens"
+import { accents, accentNames, ink, sky, paintings, skins, status, surface, type Painting } from "@botspace/tokens"
 import {
   Beat,
   Container,
@@ -118,8 +118,8 @@ export function GuidelinesPage() {
 
       <Block title="Colour" note="Black is primary. Sky is for grid lines and the hero highlight only. The six accents are grounds for sections, tiles and images, and are never mapped to the agent, a role or a feature. Status colours are for status only, inside product UI.">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          <Swatch name="Ink · primary" hex="#1A1B1C" dark />
-          <Swatch name="Sky · grid and highlight" hex="#C5E7FF" />
+          <Swatch name="Ink · primary" hex={ink} dark />
+          <Swatch name="Sky · grid and highlight" hex={sky} />
           <Swatch name="Dark ground" hex={surface.dark} dark />
           <Swatch name="Surface container" hex={surface.container} />
         </div>

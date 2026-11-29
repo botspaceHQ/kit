@@ -4,7 +4,7 @@
 // Each group is a block in the CSS; each entry is [name, value, usage note]. The note is shown on
 // kit.bot.space and in the design-system export, so keep it short and true.
 
-export const productHeader = "/* ============================================================================\n   BotSpace Kit: colour tokens.\n   GENERATED from packages/tokens/src/product.ts (npm run build -w @botspace/tokens). Edit that file, not this one.\n   Values are the Material 3 scheme from libs/ui-utils/colors.ts, set on the stock shadcn role names.\n   Neutrals keep the cool blue-grey tint. Primary stays near-black.\n   One token on each line. The comment after a token is its usage note: the reference site and\n   the design-system export read it, so keep it short and true.\n   ============================================================================ */"
+export const productHeader = "/* ============================================================================\n   BotSpace Kit: colour tokens.\n   GENERATED from packages/tokens/src/product.ts (npm run build -w @botspace/tokens). Edit that file, not this one.\n   Values are the Material 3 scheme from libs/ui-utils/colors.ts, set on the stock shadcn role names.\n   Neutrals keep the cool blue-grey tint. Primary is ink, the blue-tinted black (#0f1417).\n   One token on each line. The comment after a token is its usage note: the reference site and\n   the design-system export read it, so keep it short and true.\n   ============================================================================ */"
 
 export type ProductToken = readonly [name: string, value: string, note?: string]
 
@@ -19,7 +19,7 @@ export const productLight: readonly (readonly ProductToken[])[] = [
     ["card-foreground", "#181c1f", "Text on card."],
     ["popover", "#ffffff", "Menus, tooltips, dialogs."],
     ["popover-foreground", "#181c1f", "Text on popover."],
-    ["primary", "#1a1b1c", "Main button, unread count, selected-row marker."],
+    ["primary", "#0f1417", "Main button, unread count, selected-row marker."],
     ["primary-foreground", "#ffffff", "Text and icons on primary."],
     ["secondary", "#d1e5f4", "Tonal button, bulk-selection bar."],
     ["secondary-foreground", "#0a1e28", "Text on secondary."],
@@ -35,7 +35,7 @@ export const productLight: readonly (readonly ProductToken[])[] = [
   [
     ["sidebar", "#f6fafe", "Icon rail and section navigation pane."],
     ["sidebar-foreground", "#181c1f", "Text in the rail and section navigation."],
-    ["sidebar-primary", "#1a1b1c", "Active mark in the rail."],
+    ["sidebar-primary", "#0f1417", "Active mark in the rail."],
     ["sidebar-primary-foreground", "#ffffff", "Text on sidebar-primary."],
     ["sidebar-accent", "#e5e8ed", "Hover and active item in the rail and section navigation."],
     ["sidebar-accent-foreground", "#181c1f", "Text on sidebar-accent."],
