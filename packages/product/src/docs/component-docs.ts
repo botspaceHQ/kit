@@ -263,7 +263,7 @@ export const componentDocs: ComponentDoc[] = [
     group: "Inbox",
     item: "inbox",
     file: "src/components/kit/inbox-panes.tsx",
-    summary: "One chat message: incoming on the left, outgoing, AI agent and internal notes on the right.",
+    summary: "One chat message: incoming on the left, outgoing, AI Agent and internal notes on the right.",
     use: "Use it in the thread pane. Use ThreadDivider for day labels and system events.",
     code: `<ThreadDivider>Today</ThreadDivider>
 <MessageBubble kind="in" time="10:42 am">Is the oil back in stock?</MessageBubble>
@@ -435,8 +435,8 @@ export const componentDocs: ComponentDoc[] = [
     item: "charts",
     file: "src/components/kit/charts.tsx",
     summary: "A thin ring for one percentage, with the number in the middle.",
-    use: "Use it for one share that matters, for example the share of chats the AI agent closed.",
-    code: `<Ring value={64} label="Closed by the AI agent" />`,
+    use: "Use it for one share that matters, for example the share of chats the AI Agent closed.",
+    code: `<Ring value={64} label="Closed by the AI Agent" />`,
     props: [
       { name: "value", type: "number", description: "0 to 100." },
       { name: "label", type: "string", description: "What the share is. Also the aria-label." },
@@ -453,7 +453,7 @@ export const componentDocs: ComponentDoc[] = [
     item: "charts",
     file: "src/components/kit/charts.tsx",
     summary: "A flow (Sankey) chart: columns left to right, bands sized by value.",
-    use: "Use it to show where conversations go: AI agent, handed to a person, resolved, dropped.",
+    use: "Use it to show where conversations go: AI Agent, handed to a person, resolved, dropped.",
     code: `<FlowChart nodes={nodes} links={links} ariaLabel="Where conversations went this week" />`,
     props: [
       { name: "nodes", type: "{ id, label, value, col, color }[]", description: "Boxes. col is the column, from 0." },

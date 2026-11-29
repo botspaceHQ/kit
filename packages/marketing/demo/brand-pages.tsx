@@ -87,13 +87,13 @@ export function GuidelinesPage() {
   return (
     <Page
       eyebrow="Brand guidelines"
-      title="The AI agent built for e-commerce"
-      lead="BotSpace makes one AI agent for e-commerce brands. It sells and supports today; socials and operations come next. Brands set it up themselves and pay per outcome: a resolution or a moderation."
+      title="The AI Agent built for Ecommerce"
+      lead="BotSpace makes one AI Agent for Ecommerce brands. It sells and supports today; socials and operations come next. Brands set it up themselves and pay per outcome: a resolution or a moderation."
     >
       <Block title="How we talk about the product">
         <Rules
           items={[
-            "One AI agent, singular, with no name. Write “the AI agent”.",
+            "One AI Agent, singular, with no name. Write “the AI Agent”.",
             "Live today: sales and support. Coming soon: socials and operations. Never show what is coming as live.",
             "Pricing is per outcome. An outcome is a resolution or a moderation. Revenue influenced can be shown, not charged.",
             "A product, self-serve first. Not an agency and not a “builder”. Our team can run it for a brand, but that is not the lead.",
@@ -153,7 +153,7 @@ export function GuidelinesPage() {
           </div>
           <div className="flex flex-col gap-3 rounded-tile bg-slate-100 p-8">
             <span className="text-xs font-semibold tracking-wide text-slate-600 uppercase">Inter · text and UI</span>
-            <span className="text-lead">The AI agent checks the order, follows your policy and closes the chat. Order #58213 · ₹2,340</span>
+            <span className="text-lead">The AI Agent checks the order, follows your policy and closes the chat. Order #58213 · ₹2,340</span>
           </div>
         </div>
       </Block>

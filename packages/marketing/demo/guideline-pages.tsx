@@ -174,7 +174,7 @@ export function WritingPage() {
         title="Words are part of the brand"
         lead={
           <>
-            Voice, naming, how we write about the AI agent, conversation design and the word list. Every chapter is plain markdown in @botspace/marketing/docs, and all of it is in one file for AI tools at{" "}
+            Voice, naming, how we write about the AI Agent, conversation design and the word list. Every chapter is plain markdown in @botspace/marketing/docs, and all of it is in one file for AI tools at{" "}
             <a className="underline underline-offset-4" href="design.md">
               design.md
             </a>

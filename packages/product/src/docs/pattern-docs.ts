@@ -55,7 +55,7 @@ export const patternDocs: PatternDoc[] = [
     example: "reports",
     summary: "A page of numbers: stat cards first, then Panels with charts in a two-column grid, then tables.",
     anatomy: [
-      ["Header and filter row", "Title, the date range and Export. Tabs for report areas (Overview, Team, AI agent, Attribution)."],
+      ["Header and filter row", "Title, the date range and Export. Tabs for report areas (Overview, Team, AI Agent, Attribution)."],
       ["Stat cards", "The headline numbers with the change against the last period."],
       ["Chart panels", "Panel with a title that names the number, a Legend, then the chart."],
       ["Tables", "DataTable or a stock Table in a Panel for the rows behind the charts."],

@@ -26,7 +26,7 @@ Each package's README covers its own use, change and release steps.
 - Status colours are for status only.
 - The grid appears in the hero and behind images only. Text in cards and text sections sits on flat colour.
 - Fonts: Styrene for display, Inter for everything else. The dashboard is Inter only. No mono face.
-- There is one AI agent, and it has no name.
+- There is one AI Agent, and it has no name.
 - Every animation shows the product or an outcome, and prefers-reduced-motion shows the final frame.
 
 ## Change something

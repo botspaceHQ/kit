@@ -51,7 +51,7 @@ export const productLight: readonly (readonly ProductToken[])[] = [
     ["info-foreground", "#004e59", "Text on info."],
     ["danger", "#ffdad6", "Tonal fill: failed, overdue, blocked."],
     ["danger-foreground", "#93000a", "Text on danger."],
-    ["violet", "#e7deff", "Tonal fill: AI agent, plan and workspace marks."],
+    ["violet", "#e7deff", "Tonal fill: AI Agent, plan and workspace marks."],
     ["violet-foreground", "#3d335c", "Text on violet."],
   ],
   [

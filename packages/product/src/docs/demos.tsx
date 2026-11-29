@@ -147,7 +147,7 @@ function SubNavDemo() {
         </SubNavGroup>
         <SubNavGroup label="Teammates" collapsible>
           <SubNavItem icon={UserRoundIcon} label="Arjun Mehta" count={2} active={view === "arjun"} onClick={() => setView("arjun")} />
-          <SubNavItem icon={BotIcon} label="AI agent" count={7} active={view === "ai"} onClick={() => setView("ai")} />
+          <SubNavItem icon={BotIcon} label="AI Agent" count={7} active={view === "ai"} onClick={() => setView("ai")} />
         </SubNavGroup>
       </SubNav>
     </div>
@@ -298,7 +298,7 @@ function MessageBubbleDemo() {
       <MessageBubble kind="bot" time="10:42 am">Yes. The 30 ml bottle is back. It ships in 2 days.</MessageBubble>
       <ThreadDivider event>
         <UserRoundPlusIcon className="size-3.5" />
-        AI agent assigned this to Riya Sharma
+        AI Agent assigned this to Riya Sharma
       </ThreadDivider>
       <MessageBubble kind="note" author="Riya Sharma" time="10:44 am">Offer free shipping. She is a repeat buyer.</MessageBubble>
       <MessageBubble kind="out" time="10:45 am" status="read">Done. Shipping is free on this order.</MessageBubble>
@@ -377,7 +377,7 @@ function StatusBadgeDemo() {
       <StatusBadge tone="warning">Unpaid COD</StatusBadge>
       <StatusBadge tone="info">In transit</StatusBadge>
       <StatusBadge tone="danger">Failed</StatusBadge>
-      <StatusBadge tone="violet">AI agent</StatusBadge>
+      <StatusBadge tone="violet">AI Agent</StatusBadge>
       <StatusBadge tone="secondary">VIP</StatusBadge>
       <StatusBadge tone="neutral">Refunded</StatusBadge>
       <StatusBadge tone="outline">Draft</StatusBadge>
@@ -387,7 +387,7 @@ function StatusBadgeDemo() {
 
 function TimeChartDemo() {
   const series = [
-    { key: "ai", label: "Resolved by AI agent", values: aiResolved, color: "var(--chart-1)" },
+    { key: "ai", label: "Resolved by AI Agent", values: aiResolved, color: "var(--chart-1)" },
     { key: "team", label: "Handed to team", values: handedOver, color: "var(--chart-3)" },
   ]
   return (
@@ -405,7 +405,7 @@ function HeatmapDemo() {
 function RingDemo() {
   return (
     <div className="flex flex-wrap gap-8">
-      <Ring value={64} label="Closed by the AI agent" />
+      <Ring value={64} label="Closed by the AI Agent" />
       <Ring value={93} label="First reply inside SLA" color="var(--chart-1)" />
     </div>
   )
@@ -548,11 +548,11 @@ function TabsDemo() {
       <TabsList>
         <TabsTrigger value="overview">Overview</TabsTrigger>
         <TabsTrigger value="team">Team</TabsTrigger>
-        <TabsTrigger value="ai">AI agent</TabsTrigger>
+        <TabsTrigger value="ai">AI Agent</TabsTrigger>
       </TabsList>
       <TabsContent value="overview" className="pt-3 text-sm text-muted-foreground">1,317 conversations in the last 30 days.</TabsContent>
       <TabsContent value="team" className="pt-3 text-sm text-muted-foreground">4 teammates replied to 630 chats.</TabsContent>
-      <TabsContent value="ai" className="pt-3 text-sm text-muted-foreground">The AI agent closed 780 chats on its own.</TabsContent>
+      <TabsContent value="ai" className="pt-3 text-sm text-muted-foreground">The AI Agent closed 780 chats on its own.</TabsContent>
     </Tabs>
   )
 }

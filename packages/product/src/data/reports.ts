@@ -1,6 +1,6 @@
 import type { FlowLink, FlowNode } from "@/components/kit/charts"
 
-// Demo data only, shaped like the product's metrics (conversations, first response, AI agent, attribution).
+// Demo data only, shaped like the product's metrics (conversations, first response, AI Agent, attribution).
 
 export const days30 = Array.from({ length: 30 }, (_, i) =>
   new Date(2026, 8, 21 + i).toLocaleDateString("en-IN", { day: "numeric", month: "short" })
@@ -60,9 +60,9 @@ export type TeamRow = (typeof team)[number]
 export const attributionRows = [
   { source: "Abandoned cart · 3 steps", type: "Workflow", orders: 412, revenue: 742300 },
   { source: "Diwali glow sale · VIP preview", type: "Broadcast", orders: 236, revenue: 412800 },
-  { source: "AI agent product answers", type: "AI agent", orders: 301, revenue: 455900 },
+  { source: "AI Agent product answers", type: "AI Agent", orders: 301, revenue: 455900 },
   { source: "Kumkumadi oil restock", type: "Broadcast", orders: 171, revenue: 268350 },
-  { source: "AI agent upsell after purchase", type: "AI agent", orders: 142, revenue: 229500 },
+  { source: "AI Agent upsell after purchase", type: "AI Agent", orders: 142, revenue: 229500 },
   { source: "New arrivals · rose range", type: "Broadcast", orders: 119, revenue: 186900 },
   { source: "Abandoned cart · last call", type: "Broadcast", orders: 98, revenue: 154200 },
   { source: "Welcome and menu", type: "Workflow", orders: 61, revenue: 96400 },
@@ -71,10 +71,10 @@ export const attributionRows = [
 
 export const flowNodes: FlowNode[] = [
   { id: "all", label: "Conversations", value: 1317, col: 0, color: "var(--chart-1)" },
-  { id: "ai", label: "AI agent involved", value: 912, col: 1, color: "var(--chart-4)" },
+  { id: "ai", label: "AI Agent involved", value: 912, col: 1, color: "var(--chart-4)" },
   { id: "team", label: "Teammate replied", value: 270, col: 1, color: "var(--chart-3)" },
   { id: "noreply", label: "No reply needed", value: 135, col: 1, color: "var(--muted-foreground)" },
-  { id: "aiResolved", label: "Resolved by AI agent", value: 780, col: 2, color: "var(--chart-2)" },
+  { id: "aiResolved", label: "Resolved by AI Agent", value: 780, col: 2, color: "var(--chart-2)" },
   { id: "escalated", label: "Handed to team", value: 132, col: 2, color: "var(--destructive)" },
   { id: "teamClosed", label: "Closed by teammate", value: 252, col: 2, color: "var(--chart-2)" },
   { id: "pending", label: "Pending", value: 18, col: 2, color: "var(--muted-foreground)" },

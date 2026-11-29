@@ -1,6 +1,6 @@
 # Grammar and word list
 
-> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI agents built for e-commerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI agent, and no colour assigned to the agent. Draft for Mayur's review.
+> Moved from brand.bot.space on 28 Nov 2026 and updated to Mayur's 28 Nov decisions: AI Agents built for Ecommerce (live today: sales and support), billed per outcome (a resolution or a moderation; revenue is tracked as an outcome but not charged yet), one unnamed AI Agent, and no colour assigned to the agent. Draft for Mayur's review.
 
 
 Status: Draft for Mayur's review
@@ -70,7 +70,7 @@ Feature names follow the Naming chapter.
 ## Punctuation
 
 - **No em dashes or en dashes, anywhere.** Use a full stop, comma, colon or brackets. Ranges use "to".
-- Hyphens are fine inside compound words: click-to-WhatsApp, comment-to-DM, e-commerce, one-time.
+- Hyphens are fine inside compound words: click-to-WhatsApp, comment-to-DM, one-time. "Ecommerce" has no hyphen.
 - No serial comma, unless the sentence is unclear without it: "WhatsApp, Instagram and email".
 - One exclamation mark per page at most. Usually none.
 - The middle dot (·) is a separator in billing lines and UI metadata only, never in prose.
@@ -93,16 +93,16 @@ D2C, COD, DM, AI and UPI need no expansion. RTO, AOV and NDR are spelled out on 
 | Term | Write it as | Notes |
 |---|---|---|
 | 24x7 | 24x7 | Not 24/7 or 24 x 7. |
-| AI agent | AI agent | "AI Agent" only as a nav label. Pronoun "it". |
+| AI Agent | AI Agent | Capital A, capital I, capital A, everywhere, in headlines and running text. Plural "AI Agents". Never "AI agent". Pronoun "it". |
 | AI Copilot | AI Copilot | Product name, always capitalised. |
-| attributed sale | attributed sale | Revenue the AI agent brought in. Shown as proof, not billed. |
-| moderation | moderation | A comment the AI agent moderated. Our second billing unit. |
+| attributed sale | attributed sale | Revenue the AI Agent brought in. Shown as proof, not billed. |
+| moderation | moderation | A comment the AI Agent moderated. Our second billing unit. |
 | AOV | AOV | Average order value. Spell out first. |
 | broadcast | broadcast, Broadcasts | Capital for the module. |
 | BotSpace | BotSpace | Never Botspace or Bot Space. |
 | cart | cart | Not basket. |
 | catalogue | catalogue | Except WhatsApp Catalog, Meta's product. |
-| chatbot | avoid | Say AI agent. |
+| chatbot | avoid | Say AI Agent. |
 | check out, checkout | check out (verb), checkout (noun) | |
 | click-to-WhatsApp ads | click-to-WhatsApp ads | Lowercase c in running text. |
 | COD | COD | Cash on delivery. No expansion needed. |
@@ -110,7 +110,7 @@ D2C, COD, DM, AI and UPI need no expansion. RTO, AOV and NDR are spelled out on 
 | customer, shopper | customer, shopper | Never "end user". |
 | D2C | D2C | Not DTC or DtoC. |
 | DM, DMs | DM, DMs | No apostrophe in the plural. |
-| e-commerce | e-commerce | Hyphenated, lowercase. Not ecommerce or eCommerce. |
+| Ecommerce | Ecommerce | One word, capital E, no hyphen, everywhere, mid-sentence too. Not e-commerce, ecommerce or eCommerce. Change display text only: never rename a URL or slug that contains "e-commerce" (SEO). |
 | email | email | No hyphen. |
 | hand off, handoff | hand off (verb), handoff (noun) | |
 | Instagram | Instagram | Never Insta or IG. |

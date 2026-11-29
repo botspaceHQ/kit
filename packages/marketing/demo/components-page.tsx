@@ -68,10 +68,10 @@ export function ComponentsPage() {
         eyebrow="Marketing kit preview"
         title={
           <>
-            AI agents built for <Highlight>e-commerce</Highlight>
+            AI Agents built for <Highlight>Ecommerce</Highlight>
           </>
         }
-        lead="One AI agent that sells and supports your customers on WhatsApp, Instagram and your store. Set it up yourself, and pay per resolution."
+        lead="One AI Agent that sells and supports your customers on WhatsApp, Instagram and your store. Set it up yourself, and pay per resolution."
         actions={
           <>
             <CycleButton href="#pricing">Start free</CycleButton>
@@ -82,7 +82,7 @@ export function ComponentsPage() {
         }
       >
         <div className="relative mx-auto flex w-fit justify-center">
-          <PhoneFrame title="Linen & Co." subtitle="AI agent · online">
+          <PhoneFrame title="Linen & Co." subtitle="AI Agent · online">
             <ChatDemo lines={chat} />
           </PhoneFrame>
           <Float at="top-left" delay={0.4}>
@@ -125,7 +125,7 @@ export function ComponentsPage() {
                 }
                 mediaAspect="square"
               >
-                The AI agent checks the order, follows your policy and closes the ticket. You pay only when it is resolved.
+                The AI Agent checks the order, follows your policy and closes the ticket. You pay only when it is resolved.
               </AccentTile>
             </Reveal>
             <Reveal delay={0.1}>
@@ -181,7 +181,7 @@ export function ComponentsPage() {
               { title: "Connect Shopify", detail: "Orders, products and customers sync" },
               { title: "Add WhatsApp and Instagram" },
               { title: "Set your return and refund policy" },
-              { title: "Switch the AI agent on" },
+              { title: "Switch the AI Agent on" },
             ]}
           />
         </Container>
@@ -197,7 +197,7 @@ export function ComponentsPage() {
           <div className="relative grid min-h-[460px] place-items-center overflow-hidden">
             <FlatGrid radial />
             <div className="relative">
-              <PhoneFrame title="Linen & Co." subtitle="AI agent · online">
+              <PhoneFrame title="Linen & Co." subtitle="AI Agent · online">
                 <ChatDemo lines={chat} />
               </PhoneFrame>
             </div>
@@ -215,7 +215,7 @@ export function ComponentsPage() {
               key={a}
               accent={i % 2 ? a : undefined}
               rating={5}
-              quote="Sample review text. A customer says what the AI agent changed for their team, in one or two sentences."
+              quote="Sample review text. A customer says what the AI Agent changed for their team, in one or two sentences."
               name="Customer name"
               role="Role, Brand name"
             />
@@ -235,7 +235,7 @@ export function ComponentsPage() {
             <PricingCard
               name="Self-serve"
               unit="per resolution"
-              description="Set up the AI agent yourself and pay as it resolves."
+              description="Set up the AI Agent yourself and pay as it resolves."
               features={["Sales and support", "WhatsApp, Instagram, web chat", "Shopify"]}
               cta={{ label: "Start free", href: "#" }}
             />
@@ -292,7 +292,7 @@ export function ComponentsPage() {
           </MediaFrame>
         </div>
         <Container className="flex flex-col items-center gap-6 pt-12 text-center">
-          <Display size="xl">Put your AI agent to work</Display>
+          <Display size="xl">Put your AI Agent to work</Display>
           <Button href="#" size="lg">
             Start free
           </Button>
