@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+### Patch Changes
+
+- [#17](https://github.com/botspaceHQ/kit/pull/17) [`f6c81d6`](https://github.com/botspaceHQ/kit/commit/f6c81d61ee5c6bc70aa7efe2ebd38836fbf1d0d9) Thanks [@onemoremayur](https://github.com/onemoremayur)! - `DuoIcon` `mode="dark"`: brighter layers for dark grounds (body tone 60, detail tone 95) so every part of an icon reads on dark menus. The light mode is unchanged.
+
 ## 0.3.0
 
 ### Minor Changes
