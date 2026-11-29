@@ -39,6 +39,8 @@ export type Icon = {
   transform?: string
   /** Also ship it in the @botspace/marketing package as a DuoIcon (website and dashboard menus). */
   site?: boolean
+  /** Default accent for a site icon: decoration only, it never stands for an agent or role. */
+  accent?: "ink" | "blue" | "yellow" | "magenta" | "green" | "purple" | "rose"
   /** Variants: each badge makes a copy `<id>-<badge>` with the badge in the corner. */
   badges?: Partial<Record<Badge, { name: string; tags?: string[] }>>
 }

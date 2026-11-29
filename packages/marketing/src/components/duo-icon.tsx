@@ -3,7 +3,8 @@ import { duoColors, type DuoAccent, type Mode } from "../lib/duo-roles.ts"
 
 export type DuoIconProps = {
   name: DuoIconName
-  /** Brand accent: the light layer takes its container role, the dark layer its on-container role. */
+  /** Brand accent: the light layer takes its container role, the dark layer its on-container role.
+   * Defaults to the icon's own accent (WhatsApp green, Sales green, Support purple...). */
   accent?: DuoAccent
   /** Colour scheme of the ground the icon sits on. */
   mode?: Mode
@@ -17,10 +18,10 @@ export type DuoIconProps = {
 }
 
 /** BotSpace solid duotone icon (product and channel set). Server-component safe. */
-export function DuoIcon({ name, accent = "ink", mode = "light", size = 24, light, dark, title, className }: DuoIconProps) {
-  const c = duoColors(accent, mode)
+export function DuoIcon({ name, accent, mode = "light", size = 24, light, dark, title, className }: DuoIconProps) {
+  const icon = duoIcons[name] as { a?: DuoAccent; t?: string; p: readonly DuoPart[] }
+  const c = duoColors(accent ?? icon.a ?? "ink", mode)
   const col = { l: light ?? c.light, d: dark ?? c.dark }
-  const icon = duoIcons[name] as { t?: string; p: readonly DuoPart[] }
   const paths = icon.p.map(([layer, d, w, round], i) =>
     w ? (
       <path key={i} d={d} stroke={col[layer]} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />

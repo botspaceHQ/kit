@@ -2,7 +2,7 @@
 
 Our own solid duotone icon set. Every icon is two flat colours: a **light layer** (the body) and a **dark layer** (the accent). The Icons page on kit.bot.space (Marketing tab, behind a passcode) recolours them with any brand accent: the light layer takes the accent's Material **container** role and the dark layer its **on-container** role, in the light or dark scheme.
 
-Icons are never mapped to agents, roles or features by colour. Any accent can colour any icon.
+Any accent can colour any icon. The product and channel icons (`site: true`) each carry a default accent, chosen by Mayur on 29 Nov 2026 for variety in menus, as on the old site. The colour is decoration: it never stands for an agent or a role, and pages must not use it to code meaning.
 
 ## Files
 
