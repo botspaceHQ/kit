@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2
+
+### Patch Changes
+
+- [#19](https://github.com/botspaceHQ/kit/pull/19) [`b4902a5`](https://github.com/botspaceHQ/kit/commit/b4902a58d89002684b8605109d4783a84606ffa4) Thanks [@onemoremayur](https://github.com/onemoremayur)! - `DuoIcon`: add the `video` channel icon (a camera in a circle, like `voice`), default accent blue.
+
 ## 0.3.1
 
 ### Patch Changes
