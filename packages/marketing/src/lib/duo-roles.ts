@@ -1,6 +1,7 @@
-// Material colour roles for the BotSpace accents, read from the tonal palettes in
-// @botspace/tokens. Light: container = tone 90, onContainer = tone 10. Dark: container = tone 30,
-// onContainer = tone 90.
+// Icon layer colours for the BotSpace accents, read from the tonal palettes in @botspace/tokens.
+// Light ground: the body takes the container role (tone 90) and the detail its on-container (tone 10).
+// Dark ground: the body takes tone 60 and the detail tone 95, so the detail layer is the brightest and
+// parts that sit straight on the ground (an arrow, a handle) never sink into it (Mayur, 30 Nov).
 // Accents are grounds and icon colours only. A colour never stands for an agent or a role.
 
 import { accentPalettes, palettes } from "@botspace/tokens"
@@ -9,7 +10,7 @@ export type Roles = { container: string; onContainer: string }
 export type Swatch = { id: string; label: string; base: string; light: Roles; dark: Roles }
 
 type Tones = Record<number, string>
-const roles = (p: Tones) => ({ light: { container: p[90], onContainer: p[10] }, dark: { container: p[30], onContainer: p[90] } })
+const roles = (p: Tones) => ({ light: { container: p[90], onContainer: p[10] }, dark: { container: p[60], onContainer: p[95] } })
 const nv = palettes["neutral-variant"] as Tones
 const accent = (id: keyof typeof accentPalettes, label: string): Swatch => {
   const p = accentPalettes[id] as Tones
@@ -18,7 +19,7 @@ const accent = (id: keyof typeof accentPalettes, label: string): Swatch => {
 
 /** Ink is the neutral pair (the source colours of the icon files); the rest are the brand accents. */
 export const swatches: Swatch[] = [
-  { id: "ink", label: "Ink", base: "#1A1B1C", light: { container: nv[80], onContainer: "#1A1B1C" }, dark: { container: nv[30], onContainer: nv[95] } },
+  { id: "ink", label: "Ink", base: "#1A1B1C", light: { container: nv[80], onContainer: "#1A1B1C" }, dark: { container: nv[60], onContainer: nv[95] } },
   accent("blue", "Blue"),
   accent("yellow", "Yellow"),
   accent("magenta", "Magenta"),

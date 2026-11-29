@@ -53,6 +53,7 @@ export const icons: Icon[] = [
     tags: ["shop", "storefront", "retail", "boutique", "merchant", "d2c"],
     category: "Commerce",
     sub: "Shopping",
+    badges: { search: { name: "Find a store", tags: ["store locator", "near me"] }, clock: { name: "Store hours", tags: ["opening hours", "timings"] }, check: { name: "Store open", tags: ["open now"] } },
     parts: [
       L(rr(6, 17, 36, 27, 4)),
       D("M8.3 4h31.4c1 0 2 .6 2.4 1.6L45 12v4a6 6 0 0 1-10.5 4 6 6 0 0 1-10.5 0 6 6 0 0 1-10.5 0A6 6 0 0 1 3 16v-4l2.9-6.4C6.3 4.6 7.3 4 8.3 4z"),
@@ -170,6 +171,7 @@ export const icons: Icon[] = [
       check: { name: "Shipped", tags: ["delivered", "fulfilled", "order shipped"] },
       clock: { name: "Pending shipment", tags: ["processing", "awaiting"] },
       back: { name: "Return", tags: ["rto", "refund", "returned"] },
+      coin: { name: "Cash on delivery", tags: ["cod", "pay on delivery", "cash"] },
       close: { name: "Cancelled order", tags: ["cancel", "failed"] },
     },
   },
@@ -180,6 +182,7 @@ export const icons: Icon[] = [
     category: "Commerce",
     sub: "Products & catalogue",
     parts: [L("M6 17h36v21a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6z"), D(rr(3, 6, 42, 13, 5)), D(pill(18, 25, 12))],
+    badges: { down: { name: "Archive", tags: ["archived", "store away"] } },
   },
   {
     id: "delivery-truck",
@@ -194,7 +197,7 @@ export const icons: Icon[] = [
       D(ci(12, 37, 5.5)),
       D(ci(37, 37, 5.5)),
     ],
-    badges: { clock: { name: "Out for delivery", tags: ["eta", "in transit"] }, check: { name: "Delivered", tags: ["done"] } },
+    badges: { clock: { name: "Out for delivery", tags: ["eta", "in transit"] }, check: { name: "Delivered", tags: ["done"] }, back: { name: "Return to origin", tags: ["rto", "returned", "undelivered"] } },
   },
   {
     id: "location-pin",

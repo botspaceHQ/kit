@@ -26,7 +26,7 @@ export type Part =
   | { layer: "l" | "d"; d: string; w?: undefined; round?: number }
   | { layer: "l" | "d"; d: string; w: number }
 export type Badge =
-  | "plus" | "minus" | "check" | "close" | "clock" | "lock" | "back" | "forward" | "heart" | "star"
+  | "plus" | "minus" | "check" | "close" | "clock" | "lock" | "back" | "forward" | "heart" | "star" | "coin"
   // Modifiers: a bare dark glyph in the corner, cut out of the body without a disc.
   | "search" | "edit" | "settings" | "up" | "down"
 export type Icon = {
@@ -106,6 +106,7 @@ export const badgeGlyph: Record<Exclude<Badge, Modifier>, Part[]> = {
   forward: [LS(`M${B.cx - 4} ${B.cy}h7.5M${B.cx + 0.5} ${B.cy - 3.5}l3.5 3.5-3.5 3.5`, 3)],
   heart: [L(`M${B.cx} ${B.cy + 4.6}s-5-3.2-5-6.6a2.8 2.8 0 0 1 5-1.7 2.8 2.8 0 0 1 5 1.7c0 3.4-5 6.6-5 6.6z`)],
   star: [L(star(B.cx, B.cy, 5.2, 2.4), 1.2)],
+  coin: [LS(ci(B.cx, B.cy, 3.4), 2.8)],
 }
 
 /** Modifiers sit in the same corner as badges but have no disc: the glyph itself is dark and a

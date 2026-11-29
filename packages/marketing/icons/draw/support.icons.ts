@@ -75,6 +75,7 @@ export const icons: Icon[] = [
     tags: ["call", "voice", "telephone", "support line"],
     category: "Communication",
     sub: "Calls & voice",
+    badges: { forward: { name: "Transfer call", tags: ["forward", "handoff"] }, close: { name: "Missed call", tags: ["unanswered"] }, clock: { name: "Call back later", tags: ["callback", "scheduled"] } },
     parts: [
       L("M9.8 4.5h5.3c1.3 0 2.4.8 2.8 2l2.6 7.6c.4 1.2 0 2.5-.9 3.3l-3.1 2.7a26 26 0 0 0 9.4 9.4l2.7-3.1c.8-.9 2.1-1.3 3.3-.9l7.6 2.6c1.2.4 2 1.5 2 2.8v5.3c0 3.2-2.6 5.8-5.8 5.4C19.1 39.8 8.2 28.9 6.4 10.3 6 7.1 8.6 4.5 9.8 4.5z"),
       DS("M29 5a14 14 0 0 1 14 14", 5),
@@ -129,7 +130,7 @@ export const icons: Icon[] = [
       L("M4 15a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v4.5a4.5 4.5 0 0 0 0 9V33a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-4.5a4.5 4.5 0 0 0 0-9z"),
       D(star(24, 24, 8.5, 4, 5), 2.5),
     ],
-    badges: { check: { name: "Ticket resolved", tags: ["resolved", "closed"] }, clock: { name: "Ticket pending", tags: ["sla", "waiting"] }, close: { name: "Ticket closed", tags: ["cancelled"] } },
+    badges: { check: { name: "Ticket resolved", tags: ["resolved", "closed"] }, clock: { name: "Ticket pending", tags: ["sla", "waiting"] }, close: { name: "Ticket closed", tags: ["cancelled"] }, plus: { name: "New ticket", tags: ["create", "raise"] }, forward: { name: "Assign ticket", tags: ["assign", "transfer", "handoff"] }, up: { name: "Escalate ticket", tags: ["escalation", "priority"] }, search: { name: "Search tickets", tags: ["find"] } },
   },
   {
     id: "robot",

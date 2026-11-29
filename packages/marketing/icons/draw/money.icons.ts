@@ -154,6 +154,7 @@ export const icons: Icon[] = [
     tags: ["heart", "love", "favourite", "like", "save"],
     category: "Files & content",
     sub: "Bookmarks & saved",
+    badges: { plus: { name: "Add to wishlist", tags: ["save", "favourite"] }, check: { name: "Saved", tags: ["wishlisted"] } },
     parts: [
       L("M24 42.5C21.6 41 4 30.2 4 17.4 4 11.7 8.5 7 14 7c4.2 0 7.6 2.4 10 6 2.4-3.6 5.8-6 10-6 5.5 0 10 4.7 10 10.4 0 12.8-17.6 23.6-20 25.1z"),
       D("M24 13c2.4-3.6 5.8-6 10-6 5.5 0 10 4.7 10 10.4 0 12.8-17.6 23.6-20 25.1z"),
@@ -183,6 +184,7 @@ export const icons: Icon[] = [
     category: "Time & places",
     sub: "Time & dates",
     parts: [D(pill(18, 2, 12, 5)), DS("M37.5 12.5l3-3", 4.5), L(ci(24, 27, 18)), DS("M24 27v-8", G)],
+    badges: { check: { name: "SLA met", tags: ["on time", "sla"] }, close: { name: "SLA breached", tags: ["late", "overdue", "sla"] } },
   },
   {
     id: "settings",

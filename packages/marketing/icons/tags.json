@@ -2954,5 +2954,506 @@
       "faq",
       "training"
     ]
+  },
+  "storage-box-down": {
+    "name": "Archive",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "archive",
+      "inventory",
+      "stock",
+      "box",
+      "archived",
+      "store away"
+    ]
+  },
+  "note-lock": {
+    "name": "Private note",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "sticky note",
+      "memo",
+      "internal note",
+      "comment",
+      "internal note",
+      "team only"
+    ]
+  },
+  "note-plus": {
+    "name": "Add note",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "sticky note",
+      "memo",
+      "internal note",
+      "comment",
+      "new"
+    ]
+  },
+  "hashtag": {
+    "name": "Tag",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "hashtag",
+      "label",
+      "topic",
+      "category",
+      "conversation tag"
+    ]
+  },
+  "mention": {
+    "name": "Mention",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "at",
+      "@",
+      "tag a teammate",
+      "notify",
+      "internal note"
+    ]
+  },
+  "priority": {
+    "name": "Priority",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "urgent",
+      "high priority",
+      "escalate",
+      "importance",
+      "sla"
+    ]
+  },
+  "hourglass": {
+    "name": "Waiting",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "hourglass",
+      "sla",
+      "pending",
+      "wait time",
+      "timer",
+      "loading"
+    ]
+  },
+  "snooze": {
+    "name": "Snooze",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "later",
+      "remind me",
+      "pause",
+      "sleep",
+      "follow up"
+    ]
+  },
+  "routing": {
+    "name": "Routing",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "route",
+      "assign",
+      "split",
+      "rules",
+      "distribute",
+      "round robin"
+    ]
+  },
+  "chat-widget": {
+    "name": "Chat widget",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "live chat",
+      "launcher",
+      "website",
+      "bubble",
+      "messenger"
+    ]
+  },
+  "feedback": {
+    "name": "Feedback",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "rating",
+      "csat",
+      "review",
+      "survey",
+      "star"
+    ]
+  },
+  "faq": {
+    "name": "FAQ",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "question",
+      "help",
+      "ask",
+      "knowledge",
+      "answers"
+    ]
+  },
+  "block": {
+    "name": "Block",
+    "category": "Interface",
+    "sub": "Status & feedback",
+    "tags": [
+      "ban",
+      "spam",
+      "blocked",
+      "stop",
+      "not allowed"
+    ]
+  },
+  "board": {
+    "name": "Board",
+    "category": "Interface",
+    "sub": "Layout",
+    "tags": [
+      "kanban",
+      "pipeline",
+      "stages",
+      "columns",
+      "ticket view"
+    ]
+  },
+  "shared-inbox": {
+    "name": "Shared inbox",
+    "category": "Support & AI",
+    "sub": "Helpdesk",
+    "tags": [
+      "team inbox",
+      "queue",
+      "helpdesk",
+      "conversations",
+      "unassigned"
+    ]
+  },
+  "stopwatch-check": {
+    "name": "SLA met",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "stopwatch",
+      "timer",
+      "sla",
+      "speed",
+      "first response",
+      "on time",
+      "sla"
+    ]
+  },
+  "stopwatch-close": {
+    "name": "SLA breached",
+    "category": "Time & places",
+    "sub": "Time & dates",
+    "tags": [
+      "stopwatch",
+      "timer",
+      "sla",
+      "speed",
+      "first response",
+      "late",
+      "overdue",
+      "sla"
+    ]
+  },
+  "phone-forward": {
+    "name": "Transfer call",
+    "category": "Communication",
+    "sub": "Calls & voice",
+    "tags": [
+      "call",
+      "voice",
+      "telephone",
+      "support line",
+      "forward",
+      "handoff"
+    ]
+  },
+  "phone-close": {
+    "name": "Missed call",
+    "category": "Communication",
+    "sub": "Calls & voice",
+    "tags": [
+      "call",
+      "voice",
+      "telephone",
+      "support line",
+      "unanswered"
+    ]
+  },
+  "phone-clock": {
+    "name": "Call back later",
+    "category": "Communication",
+    "sub": "Calls & voice",
+    "tags": [
+      "call",
+      "voice",
+      "telephone",
+      "support line",
+      "callback",
+      "scheduled"
+    ]
+  },
+  "ticket-plus": {
+    "name": "New ticket",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "create",
+      "raise"
+    ]
+  },
+  "ticket-forward": {
+    "name": "Assign ticket",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "assign",
+      "transfer",
+      "handoff"
+    ]
+  },
+  "ticket-up": {
+    "name": "Escalate ticket",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "escalation",
+      "priority"
+    ]
+  },
+  "ticket-search": {
+    "name": "Search tickets",
+    "category": "Support & AI",
+    "sub": "Customer support",
+    "tags": [
+      "ticket",
+      "issue",
+      "case",
+      "helpdesk",
+      "request",
+      "find"
+    ]
+  },
+  "store-search": {
+    "name": "Find a store",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "store locator",
+      "near me"
+    ]
+  },
+  "store-clock": {
+    "name": "Store hours",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "opening hours",
+      "timings"
+    ]
+  },
+  "store-check": {
+    "name": "Store open",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "shop",
+      "storefront",
+      "retail",
+      "boutique",
+      "merchant",
+      "d2c",
+      "open now"
+    ]
+  },
+  "delivery-truck-back": {
+    "name": "Return to origin",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "shipping",
+      "delivery",
+      "courier",
+      "logistics",
+      "van",
+      "rto",
+      "returned",
+      "undelivered"
+    ]
+  },
+  "heart-plus": {
+    "name": "Add to wishlist",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "heart",
+      "love",
+      "favourite",
+      "like",
+      "save",
+      "save",
+      "favourite"
+    ]
+  },
+  "heart-check": {
+    "name": "Saved",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "heart",
+      "love",
+      "favourite",
+      "like",
+      "save",
+      "wishlisted"
+    ]
+  },
+  "cod": {
+    "name": "Cash on delivery",
+    "category": "Commerce",
+    "sub": "Orders & shipping",
+    "tags": [
+      "cod",
+      "pay on delivery",
+      "cash",
+      "order",
+      "payment"
+    ]
+  },
+  "exchange": {
+    "name": "Exchange",
+    "category": "Commerce",
+    "sub": "Orders & shipping",
+    "tags": [
+      "swap",
+      "replace",
+      "size exchange",
+      "returns",
+      "switch"
+    ]
+  },
+  "size-guide": {
+    "name": "Size guide",
+    "category": "Commerce",
+    "sub": "Products & catalogue",
+    "tags": [
+      "ruler",
+      "measure",
+      "fit",
+      "size chart",
+      "dimensions"
+    ]
+  },
+  "gift-card": {
+    "name": "Gift card",
+    "category": "Commerce",
+    "sub": "Offers & pricing",
+    "tags": [
+      "voucher",
+      "store credit",
+      "gift",
+      "card"
+    ]
+  },
+  "flash-sale": {
+    "name": "Flash sale",
+    "category": "Commerce",
+    "sub": "Offers & pricing",
+    "tags": [
+      "lightning",
+      "deal",
+      "limited time",
+      "fast",
+      "sale"
+    ]
+  },
+  "sneaker": {
+    "name": "Sneaker",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "shoe",
+      "footwear",
+      "product",
+      "fashion"
+    ]
+  },
+  "watch": {
+    "name": "Watch",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "wristwatch",
+      "accessory",
+      "product",
+      "time"
+    ]
+  },
+  "serum": {
+    "name": "Skincare",
+    "category": "Commerce",
+    "sub": "Product types",
+    "tags": [
+      "serum",
+      "beauty",
+      "dropper bottle",
+      "cosmetics",
+      "product"
+    ]
+  },
+  "package-coin": {
+    "name": "Cash on delivery",
+    "category": "Commerce",
+    "sub": "Shipping & delivery",
+    "tags": [
+      "box",
+      "parcel",
+      "product",
+      "shipment",
+      "order",
+      "cod",
+      "pay on delivery",
+      "cash"
+    ]
   }
 }
