@@ -52,7 +52,7 @@ const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).fl
 for (const f of ["src", "demo", "docs", "scripts", "README.md", "CHANGELOG.md"].flatMap((p) => (p.includes(".") ? [root + p] : walk(root + p)))) {
   if (!/\.(tsx?|md|css)$/.test(f)) continue
   const t = readFileSync(f, "utf8")
-  if (retiredName.test(t)) errors.push(`${f}: the AI agent has no name (found the retired agent name)`)
+  if (retiredName.test(t)) errors.push(`${f}: the AI Agent has no name (found the retired agent name)`)
   if (!f.endsWith("scripts/check.ts") && /Roboto/.test(t)) errors.push(`${f}: fonts are Styrene and Inter only (found "Roboto")`)
 }
 

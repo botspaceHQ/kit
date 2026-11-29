@@ -7,7 +7,7 @@ import { Glyph, productIcons } from "../lib/glyphs.tsx"
  * Channel skins for customer-side phones (brand v2, measured from bot.space and the deck, 5 Oct 2026).
  * Our own themes: WhatsApp on a plain beige wallpaper with light-green customer bubbles, Instagram
  * light (and a proposed dark), web chat, email. No status bar, timestamps, ticks, tails or doodles.
- * The phone is the customer's: customer messages are on the right, the brand's (and the AI agent's)
+ * The phone is the customer's: customer messages are on the right, the brand's (and the AI Agent's)
  * on the left.
  */
 

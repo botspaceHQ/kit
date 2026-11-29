@@ -7,7 +7,7 @@ import { cx } from "../lib/cx.ts"
 export type Step = { title: ReactNode; detail?: ReactNode }
 
 /**
- * Steps that tick off one by one, such as what the AI agent does with a return.
+ * Steps that tick off one by one, such as what the AI Agent does with a return.
  * Starts in view and loops. Under reduced motion every step shows as done.
  * For Remotion or a still, pass `done` (steps ticked).
  */

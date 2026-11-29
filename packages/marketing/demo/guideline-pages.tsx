@@ -13,7 +13,7 @@ import wordWhite from "../assets/logo/botspace-wordmark-white.svg?raw"
 
 const chapters = import.meta.glob("../docs/guidelines/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>
 const fidelity = (import.meta.glob("../docs/fidelity.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>)["../docs/fidelity.md"]
-const ORDER = ["foundation-and-voice", "naming", "writing-about-ai", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
+const ORDER = ["foundation-and-voice", "naming", "writing-about-ai", "website-copy", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
 const docs = [
   ...ORDER.map((id) => ({ id, md: chapters[`../docs/guidelines/${id}.md`] })),
   { id: "fidelity", md: fidelity },
@@ -174,7 +174,7 @@ export function WritingPage() {
         title="Words are part of the brand"
         lead={
           <>
-            Voice, naming, how we write about the AI agent, conversation design and the word list. Every chapter is plain markdown in @botspace/marketing/docs, and all of it is in one file for AI tools at{" "}
+            Voice, naming, how we write about the AI Agent, conversation design and the word list. Every chapter is plain markdown in @botspace/marketing/docs, and all of it is in one file for AI tools at{" "}
             <a className="underline underline-offset-4" href="design.md">
               design.md
             </a>

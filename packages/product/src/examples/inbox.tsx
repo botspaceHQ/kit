@@ -115,7 +115,7 @@ function viewLabel(v: View) {
 function InboxViews({ items, view, onView }: { items: Conversation[]; view: View; onView: (v: View) => void }) {
   const open = items.filter((c) => c.status === "open")
   const n = (f: (c: Conversation) => boolean) => open.filter(f).length
-  const people = ["Riya Sharma", "Arjun Mehta", "Kabir Rao", "AI agent"]
+  const people = ["Riya Sharma", "Arjun Mehta", "Kabir Rao", "AI Agent"]
   return (
     <SubNav
       title="Inbox"
@@ -143,7 +143,7 @@ function InboxViews({ items, view, onView }: { items: Conversation[]; view: View
             active={view === `member:${p}`}
             onClick={() => onView(`member:${p}`)}
             badge={undefined}
-            icon={p === "AI agent" ? BotIcon : CircleUserRoundIcon}
+            icon={p === "AI Agent" ? BotIcon : CircleUserRoundIcon}
           />
         ))}
       </SubNavGroup>
@@ -588,7 +588,7 @@ function Thread({
               <DropdownMenuLabel>Assign to</DropdownMenuLabel>
               {teammates.map((t) => (
                 <DropdownMenuItem key={t} onClick={() => onAssign(t)}>
-                  {t === "AI agent" ? <BotIcon /> : <UserRoundPlusIcon />}
+                  {t === "AI Agent" ? <BotIcon /> : <UserRoundPlusIcon />}
                   {t}
                   {c.assignee === t && <CheckIcon className="ml-auto" />}
                 </DropdownMenuItem>

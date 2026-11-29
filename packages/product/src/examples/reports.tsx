@@ -62,7 +62,7 @@ function Delta({ value, good = "up" }: { value: number; good?: "up" | "down" }) 
 
 function OverviewTab() {
   const series: Series[] = [
-    { key: "ai", label: "AI agent alone", values: aiResolved, color: "var(--chart-4)" },
+    { key: "ai", label: "AI Agent alone", values: aiResolved, color: "var(--chart-4)" },
     { key: "team", label: "Handed to team", values: handedOver, color: "var(--chart-1)" },
   ]
   const total = aiResolved.reduce((a, b) => a + b, 0) + handedOver.reduce((a, b) => a + b, 0)
@@ -80,7 +80,7 @@ function OverviewTab() {
       </Panel>
 
       <Panel title="New conversations by day"
-        description="Stacked: conversations the AI agent closed alone, and the ones it handed to the team."
+        description="Stacked: conversations the AI Agent closed alone, and the ones it handed to the team."
         action={<Legend items={series.map((s) => ({ label: s.label, color: s.color }))} />}
       >
         <TimeChart series={series} labels={days30} stacked ariaLabel="New conversations per day" />
@@ -178,7 +178,7 @@ function TeamTab() {
         <StatTile label="Replies by team member" value="3,912" hint={<><Delta value={8} /> vs previous 30 days</>} icon={MessagesSquareIcon} />
         <StatTile label="Resolved by team member" value="595" hint="46% of handed-over chats" icon={HandshakeIcon} tone="success" />
         <StatTile label="SLA hit rate" value="92%" hint="Target 90% · 48 missed" icon={ShieldCheckIcon} tone="info" />
-        <StatTile label="Team member CX score" value="84%" hint="AI agent CX score 89%" icon={SmileIcon} tone="violet" />
+        <StatTile label="Team member CX score" value="84%" hint="AI Agent CX score 89%" icon={SmileIcon} tone="violet" />
       </div>
       <DataTable
         columns={teamColumns}
@@ -198,19 +198,19 @@ function AiTab() {
   return (
     <div className="flex flex-col gap-4 md:gap-6">
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <StatTile label="Conversations handled" value={num(handled)} hint="Every chat starts with the AI agent" icon={BotIcon} tone="violet" />
+        <StatTile label="Conversations handled" value={num(handled)} hint="Every chat starts with the AI Agent" icon={BotIcon} tone="violet" />
         <StatTile label="Resolved by AI" value={num(resolved)} hint={<><Delta value={9} /> vs previous 30 days</>} icon={HandshakeIcon} tone="success" />
         <StatTile label="Deflection rate" value="78%" hint="Did not need a person at any point" icon={PercentIcon} tone="info" />
         <StatTile label="Hours saved" value="152 h" hint="At 10 min per chat · ₹45,600 cost saved" icon={ClockIcon} />
       </div>
       <div className="grid gap-4 lg:grid-cols-3">
-        <Panel title="Resolution rate" description="Share of AI agent chats closed without the team.">
+        <Panel title="Resolution rate" description="Share of AI Agent chats closed without the team.">
           <div className="flex flex-col">
-            <Ring value={Math.round((resolved / handled) * 100)} label="Closed by the AI agent alone" color="var(--chart-4)" />
-            <Ring value={89} label="AI agent CX score" color="var(--chart-2)" />
+            <Ring value={Math.round((resolved / handled) * 100)} label="Closed by the AI Agent alone" color="var(--chart-4)" />
+            <Ring value={89} label="AI Agent CX score" color="var(--chart-2)" />
           </div>
         </Panel>
-        <Panel title="From chat to order" description="AI agent product recommendations, last 30 days.">
+        <Panel title="From chat to order" description="AI Agent product recommendations, last 30 days.">
           <BarList
             items={[
               { label: "Recommendations made", value: 2140, color: "var(--chart-4)" },
@@ -220,7 +220,7 @@ function AiTab() {
             ]}
           />
         </Panel>
-        <Panel title="Why it handed over" description="Top reasons the AI agent routed a chat to the team.">
+        <Panel title="Why it handed over" description="Top reasons the AI Agent routed a chat to the team.">
           <BarList items={handoverReasons} format={(n) => String(n)} />
         </Panel>
       </div>
@@ -277,7 +277,7 @@ function AttributionTab() {
           format={lakh}
           items={[
             { label: "Workflows", value: by("Workflow"), color: "var(--chart-2)" },
-            { label: "AI agent", value: by("AI agent"), color: "var(--chart-4)" },
+            { label: "AI Agent", value: by("AI Agent"), color: "var(--chart-4)" },
             { label: "Broadcasts", value: by("Broadcast"), color: "var(--chart-1)" },
           ]}
         />
@@ -297,7 +297,7 @@ function AttributionTab() {
 const reportTitle: Record<string, string> = {
   overview: "Overview",
   team: "Teammate performance",
-  ai: "AI agent overview",
+  ai: "AI Agent overview",
   attribution: "Attribution",
 }
 
@@ -334,7 +334,7 @@ export function ReportsPage() {
             <SubNavItem label="Customer satisfaction" indent />
             <SubNavItem label="Tickets" indent />
           </SubNavGroup>
-          <SubNavGroup label="AI agent" collapsible>
+          <SubNavGroup label="AI Agent" collapsible>
             <SubNavItem label="Overview" indent active={tab === "ai"} onClick={go("ai")} />
             <SubNavItem label="Online store" indent />
             <SubNavItem label="Recommendations" indent />
@@ -373,7 +373,7 @@ export function ReportsPage() {
               options={[
                 { value: "overview", label: "Overview" },
                 { value: "team", label: "Team" },
-                { value: "ai", label: "AI agent" },
+                { value: "ai", label: "AI Agent" },
                 { value: "attribution", label: "Attribution" },
               ]}
             />

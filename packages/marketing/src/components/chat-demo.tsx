@@ -15,7 +15,7 @@ export type ChatLine = {
 }
 
 /**
- * A conversation that plays out: the customer writes, the AI agent types and answers.
+ * A conversation that plays out: the customer writes, the AI Agent types and answers.
  * It starts when it scrolls into view and loops. Under reduced motion every line shows at once.
  * For Remotion or a still, pass `step` (lines shown) and drive it from the frame.
  */

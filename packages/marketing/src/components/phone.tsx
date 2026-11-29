@@ -4,7 +4,7 @@ import { cx } from "../lib/cx.ts"
 /** A phone with a chat screen, for product imagery. Put ChatBubbles or a ChatDemo inside. */
 export function PhoneFrame({
   title = "Your store",
-  subtitle = "AI agent",
+  subtitle = "AI Agent",
   avatar,
   children,
   className,
@@ -66,7 +66,7 @@ export function ChatBubble({
 /** Three dots while the agent writes. */
 export function TypingDots({ className }: { className?: string }) {
   return (
-    <div className={cx("flex w-fit gap-1 rounded-2xl rounded-br-md bg-chat-out px-3 py-2.5", className)} aria-label="AI agent is typing">
+    <div className={cx("flex w-fit gap-1 rounded-2xl rounded-br-md bg-chat-out px-3 py-2.5", className)} aria-label="AI Agent is typing">
       {[0, 1, 2].map((i) => (
         <span key={i} className="size-1.5 rounded-full bg-ink/60 motion-safe:animate-typing" style={{ animationDelay: `${i * 0.15}s` }} />
       ))}

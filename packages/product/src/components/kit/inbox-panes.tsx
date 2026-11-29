@@ -172,7 +172,7 @@ export function MessageBubble({
         {kind === "bot" && (
           <div className="mb-0.5 flex items-center gap-1 text-[11px] font-medium opacity-75">
             <SparklesIcon className="size-3" />
-            {author ?? "AI agent"}
+            {author ?? "AI Agent"}
           </div>
         )}
         <p className="text-sm leading-relaxed">{children}</p>
