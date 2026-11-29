@@ -180,6 +180,7 @@ export const icons: Icon[] = [
     category: "Commerce",
     sub: "Products & catalogue",
     parts: [L("M6 17h36v21a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6z"), D(rr(3, 6, 42, 13, 5)), D(pill(18, 25, 12))],
+    badges: { down: { name: "Archive", tags: ["archived", "store away"] } },
   },
   {
     id: "delivery-truck",

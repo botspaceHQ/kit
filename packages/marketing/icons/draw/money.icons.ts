@@ -183,6 +183,7 @@ export const icons: Icon[] = [
     category: "Time & places",
     sub: "Time & dates",
     parts: [D(pill(18, 2, 12, 5)), DS("M37.5 12.5l3-3", 4.5), L(ci(24, 27, 18)), DS("M24 27v-8", G)],
+    badges: { check: { name: "SLA met", tags: ["on time", "sla"] }, close: { name: "SLA breached", tags: ["late", "overdue", "sla"] } },
   },
   {
     id: "settings",
