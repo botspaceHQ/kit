@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0
+
+### Minor Changes
+
+- [#10](https://github.com/botspaceHQ/kit/pull/10) [`6a25b4a`](https://github.com/botspaceHQ/kit/commit/6a25b4a5264c1be0a29940c6c64610c8f1bc3968) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Add `DuoIcon`: BotSpace's own solid duotone icons for products and channels (whatsapp, instagram, messenger, website, email, voice, ai-agent, copilot, insights, sales, support, social, operations, helpdesk, campaigns, integrations, partners, refer). Each icon has a default accent (override with `accent`: ink, blue, yellow, magenta, green, purple, rose) and takes a `mode`; the light layer takes the accent's container role and the dark layer its on-container role.
+
+### Patch Changes
+
+- [#9](https://github.com/botspaceHQ/kit/pull/9) [`cbc695c`](https://github.com/botspaceHQ/kit/commit/cbc695ccea62d417398d956ba3b8c221f369b099) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Write "AI Agent" (capital A on Agent) and "Ecommerce" (capital E, no hyphen) everywhere: guidelines, UI copy, examples and docs.
+
+- [#9](https://github.com/botspaceHQ/kit/pull/9) [`3c8af28`](https://github.com/botspaceHQ/kit/commit/3c8af28557873d6b821a77afc0e225870921ebab) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Writing: add the Website copy chapter (section blueprint, buttons, proof and pricing rules, before and after examples). Name the channel "Website" with "live chat" for the widget, add the 14-day trial and the approved 75% average resolution rate, and fix lines that billed sales or said "pay per resolution".
+- Updated dependencies [[`cbc695c`](https://github.com/botspaceHQ/kit/commit/cbc695ccea62d417398d956ba3b8c221f369b099)]:
+  - @botspace/tokens@0.2.1
+
 ## 0.2.3
 
 ### Patch Changes

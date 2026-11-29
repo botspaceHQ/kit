@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+### Patch Changes
+
+- [#9](https://github.com/botspaceHQ/kit/pull/9) [`cbc695c`](https://github.com/botspaceHQ/kit/commit/cbc695ccea62d417398d956ba3b8c221f369b099) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Write "AI Agent" (capital A on Agent) and "Ecommerce" (capital E, no hyphen) everywhere: guidelines, UI copy, examples and docs.
+
 ## 0.2.0
 
 ### Minor Changes
