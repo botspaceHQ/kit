@@ -37,14 +37,18 @@ Every section on the site has the same five parts, in this order.
 2. **Headline.** The outcome in one sentence. 4 to 10 words, sentence case, no full stop. Feature cards start with a verb ("Answer…", "Send…", "Reply…"). Section heads are statements ("One AI agent for sales and support"). The test: it should be true of BotSpace and false of a generic AI tool.
 3. **Body.** The mechanism, in 1 to 3 sentences of about 15 to 25 words each. The AI agent is the subject. Name the channel, the system it touched, and what happens when it can't help.
 4. **Proof.** An approved claim, or a quote with a figure. If we don't have one, leave the slot out. Never invent one.
-5. **Buttons.** The standard pair (below).
+5. **Buttons.** "Install on Shopify" and "Book a demo" (below).
 
 ## Buttons
 
-- **Primary:** "Connect your store". Same label as the nav.
-- **Secondary:** "Book a demo". A feature page may swap it for a page-specific action, such as "See pricing".
-- **Under the hero:** one short line that removes the risk of clicking: "Free for 14 days." or an approved claim. Only facts we can stand behind.
+Decided by Mayur on 29 Nov 2026.
+
+- **Hero and section CTAs:** primary "Install on Shopify", which links to the Shopify App Store listing. Secondary "Book a demo".
+- **Top-right nav and mobile menu:** "Start free trial". It goes to sign-up.
+- A feature page may swap the secondary button for an action specific to that page, such as "See pricing".
+- **Under the hero:** one short line that removes the risk of clicking, such as the 75% average or "14-day free trial". Only use facts we can stand behind.
 - We offer a 14-day free trial, not a free plan. Never write "Start for free", "free forever" or "free plan".
+- "Connect your store" is retired as a button label.
 
 ## Proof and numbers
 

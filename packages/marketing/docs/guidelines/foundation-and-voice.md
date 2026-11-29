@@ -214,7 +214,7 @@ These come from Mayur and they aren't optional. The test for all of them: nothin
 
 **Buttons and CTAs**
 
-- [ ] Write the label a person would say out loud: "Connect your store", "Book a demo", "Talk to us on WhatsApp", "See pricing". The standard pair on the website is "Connect your store" and "Book a demo" (see Website copy).
+- [ ] Write the label a person would say out loud: "Install on Shopify", "Start free trial", "Book a demo", "Talk to us on WhatsApp", "See pricing". On the website the pair is "Install on Shopify" and "Book a demo", and the nav button is "Start free trial" (see Website copy).
 - [ ] Verb first. Two to four words.
 - [ ] Never "Get started" with an emoji, "Learn more" on its own, "Submit" or "Click here".
 - [ ] We offer a 14-day free trial, not a free plan. Never "Start for free" or "free forever".
