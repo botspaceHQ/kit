@@ -123,7 +123,7 @@ export const icons: Icon[] = [
     category: "People",
     sub: "Users & profiles",
     parts: [L(ci(24, 14, 10)), D(person)],
-    badges: { search: { name: "Find customer", tags: ["lookup", "contact"] }, edit: { name: "Edit profile", tags: ["update", "account"] }, settings: { name: "Account settings", tags: ["preferences", "profile"] }, plus: { name: "Add user", tags: ["invite", "new contact"] }, check: { name: "Verified user", tags: ["verified", "approved"] }, minus: { name: "Remove user", tags: ["delete"] }, heart: { name: "Loyal customer", tags: ["vip", "favourite", "repeat"] } },
+    badges: { forward: { name: "Hand off to human", tags: ["handoff", "escalate", "transfer", "agent"] }, search: { name: "Find customer", tags: ["lookup", "contact"] }, edit: { name: "Edit profile", tags: ["update", "account"] }, settings: { name: "Account settings", tags: ["preferences", "profile"] }, plus: { name: "Add user", tags: ["invite", "new contact"] }, check: { name: "Verified user", tags: ["verified", "approved"] }, minus: { name: "Remove user", tags: ["delete"] }, heart: { name: "Loyal customer", tags: ["vip", "favourite", "repeat"] } },
   },
   {
     id: "users",

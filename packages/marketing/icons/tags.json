@@ -484,6 +484,169 @@
       "logistics"
     ]
   },
+  "catalog": {
+    "name": "Catalogue",
+    "category": "Commerce",
+    "sub": "Shopping",
+    "tags": [
+      "products",
+      "book",
+      "collection",
+      "menu",
+      "brochure"
+    ]
+  },
+  "template": {
+    "name": "Template",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "layout",
+      "message template",
+      "draft",
+      "format"
+    ]
+  },
+  "note": {
+    "name": "Note",
+    "category": "Files & content",
+    "sub": "Files & documents",
+    "tags": [
+      "sticky note",
+      "memo",
+      "internal note",
+      "comment"
+    ]
+  },
+  "quick-reply": {
+    "name": "Quick reply",
+    "category": "Communication",
+    "sub": "Chat",
+    "tags": [
+      "canned response",
+      "saved reply",
+      "shortcut",
+      "macro"
+    ]
+  },
+  "flow": {
+    "name": "Flow",
+    "category": "Support & AI",
+    "sub": "Automation",
+    "tags": [
+      "workflow",
+      "automation",
+      "journey",
+      "builder",
+      "steps"
+    ]
+  },
+  "attachment": {
+    "name": "Attachment",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "paperclip",
+      "attach",
+      "file",
+      "upload"
+    ]
+  },
+  "pin": {
+    "name": "Pin",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "pushpin",
+      "pinned",
+      "stick",
+      "keep"
+    ]
+  },
+  "cursor": {
+    "name": "Click",
+    "category": "Interface",
+    "sub": "Actions",
+    "tags": [
+      "cursor",
+      "pointer",
+      "click",
+      "ads",
+      "tap",
+      "select"
+    ]
+  },
+  "target": {
+    "name": "Target",
+    "category": "Money",
+    "sub": "Analytics",
+    "tags": [
+      "goal",
+      "aim",
+      "audience",
+      "focus",
+      "objective"
+    ]
+  },
+  "trophy": {
+    "name": "Trophy",
+    "category": "Files & content",
+    "sub": "Bookmarks & saved",
+    "tags": [
+      "award",
+      "win",
+      "achievement",
+      "best",
+      "prize"
+    ]
+  },
+  "crown": {
+    "name": "VIP",
+    "category": "People",
+    "sub": "Customers",
+    "tags": [
+      "crown",
+      "premium",
+      "loyalty",
+      "top customer",
+      "king"
+    ]
+  },
+  "rocket": {
+    "name": "Launch",
+    "category": "Money",
+    "sub": "Analytics",
+    "tags": [
+      "rocket",
+      "start",
+      "boost",
+      "go live",
+      "fast"
+    ]
+  },
+  "lightbulb": {
+    "name": "Idea",
+    "category": "Support & AI",
+    "sub": "AI",
+    "tags": [
+      "lightbulb",
+      "tip",
+      "insight",
+      "suggestion"
+    ]
+  },
+  "globe": {
+    "name": "Globe",
+    "category": "World",
+    "sub": "Places",
+    "tags": [
+      "world",
+      "international",
+      "language",
+      "web",
+      "countries"
+    ]
+  },
   "arrow-right": {
     "name": "Arrow right",
     "category": "Interface",
@@ -1461,6 +1624,22 @@
       "account",
       "customer",
       "contact"
+    ]
+  },
+  "user-forward": {
+    "name": "Hand off to human",
+    "category": "People",
+    "sub": "Users & profiles",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "customer",
+      "contact",
+      "handoff",
+      "escalate",
+      "transfer",
+      "agent"
     ]
   },
   "user-search": {
