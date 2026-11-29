@@ -13,7 +13,7 @@ import wordWhite from "../assets/logo/botspace-wordmark-white.svg?raw"
 
 const chapters = import.meta.glob("../docs/guidelines/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>
 const fidelity = (import.meta.glob("../docs/fidelity.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>)["../docs/fidelity.md"]
-const ORDER = ["foundation-and-voice", "naming", "writing-about-ai", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
+const ORDER = ["foundation-and-voice", "naming", "writing-about-ai", "website-copy", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
 const docs = [
   ...ORDER.map((id) => ({ id, md: chapters[`../docs/guidelines/${id}.md`] })),
   { id: "fidelity", md: fidelity },

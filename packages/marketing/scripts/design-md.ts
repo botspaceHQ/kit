@@ -18,7 +18,7 @@ const exportsList = [...read("src/index.ts").matchAll(/export \{([^}]+)\}/g)]
   .map((s) => s.trim().replace(/^type\s+/, ""))
   .filter((s) => /^[A-Z]/.test(s) && !/Props$/.test(s))
 
-const CHAPTERS = ["foundation-and-voice", "naming", "writing-about-ai", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
+const CHAPTERS = ["foundation-and-voice", "naming", "writing-about-ai", "website-copy", "ai-agent", "conversation-design", "mechanics", "partner-marks"]
 const demote = (md: string) => md.replace(/^(#+) /gm, "#$1 ")
 
 const md = `# BotSpace design

@@ -64,7 +64,9 @@ A **resolution** is a conversation the AI agent closed without a person needing 
 - Don't use "deflection", "containment", "automation rate" or "handled" as synonyms in customer copy.
 - A conversation the AI agent handed off and your team then solved is not a resolution. Call it "solved by your team" or "passed to your team".
 - Don't use "resolve" loosely for anything else ("resolve your growth challenges"). Pick another verb.
-- **Attributed sale** is our second unit, used the same careful way: an order we attribute to the AI agent, as defined on the pricing page.
+- **Moderation** is our second billing unit: a comment the AI agent moderated.
+- **Attributed sale** is an order we attribute to the AI agent. We show it as proof and don't bill it.
+- A handoff is free. A chat the AI agent passed to your team is never billed.
 
 The exact billing rule lives on the pricing page. If they disagree, the pricing page wins and this chapter gets fixed.
 

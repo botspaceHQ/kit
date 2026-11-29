@@ -133,7 +133,9 @@ D2C, COD, DM, AI and UPI need no expansion. RTO, AOV and NDR are spelled out on 
 | sign up, sign-up | sign up (verb), sign-up (noun) | |
 | template | template, message template | Meta's term is message template. |
 | UPI | UPI | |
-| web chat | web chat | Two words. |
+| website (channel) | Website | The channel name for everything on the brand's own site: live chat, search and more. Lowercase in running text ("on your website"). |
+| live chat | live chat | The chat widget on a brand's website. Replaces "web chat". |
+| web chat | avoid | Say "website" for the channel, "live chat" for the widget. |
 | website | website | One word. |
 | WhatsApp | WhatsApp | Capital W and A. Never a verb. |
 | WhatsApp Business Platform | WhatsApp Business Platform | Meta's name for the API product. |

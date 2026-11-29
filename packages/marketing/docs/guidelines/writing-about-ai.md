@@ -32,7 +32,7 @@ Write the rate, say it's an average, and say how many brands or conversations it
 
 - Say "on average", never "up to".
 - If we can't state the base, we don't state the rate.
-- **We have no approved resolution rate today.** Only the four claims in Positioning are approved. Until Mayur signs off an AI agent number with its base, marketing doesn't carry one.
+- **The resolution rate is about 75% on average (Mayur, 29 Nov 2026), but its base isn't confirmed yet.** Until the number of brands and the period are added in Positioning, marketing doesn't carry it.
 - Numbers inside product scenes and sample chats are illustrative. Mark them as examples where they could pass for results.
 
 ## The AI agent works with the team

@@ -57,15 +57,15 @@ Every template, broadcast and AI agent reply is checked on a real phone before i
 
 **25 words**
 
-BotSpace builds AI agents for e-commerce, trusted by 5000+ brands in 40+ countries. The AI agent sells and supports on WhatsApp, Instagram and web chat.
+BotSpace builds AI agents for e-commerce, trusted by 5000+ brands in 40+ countries. The AI agent sells and supports on WhatsApp, Instagram and your website.
 
 **50 words**
 
-BotSpace builds AI agents for e-commerce brands on Shopify. The BotSpace AI agent sells and supports on WhatsApp, Instagram and web chat: it answers product questions, tracks orders, processes refunds and hands off to a person with full context. Brands set it up themselves and pay per resolution. Over 5000 brands in 40+ countries use BotSpace.
+BotSpace builds AI agents for e-commerce brands on Shopify. The BotSpace AI agent sells and supports on WhatsApp, Instagram and your website: it answers product questions, tracks orders, processes refunds and hands off to a person with full context. Brands set it up themselves and pay per outcome: a resolution or a moderation. Over 5000 brands in 40+ countries use BotSpace.
 
 **100 words**
 
-BotSpace builds AI agents for e-commerce brands on Shopify. The BotSpace AI agent handles sales and support today on WhatsApp, Instagram, web chat and email, with socials and operations coming next. It learns the brand's policies and tone, recommends products, checks orders, updates shipping, processes refunds and hands off to a person with context when it should. Brands set it up themselves in minutes, or the BotSpace team runs it for them. It is billed per outcome, a resolution or a moderation, not per seat. Over 5000 brands in 40+ countries run 200 million conversations a year on BotSpace.
+BotSpace builds AI agents for e-commerce brands on Shopify. The BotSpace AI agent handles sales and support today on WhatsApp, Instagram, your website and email, with socials and operations coming next. It learns the brand's policies and tone, recommends products, checks orders, updates shipping, processes refunds and hands off to a person with context when it should. Brands set it up themselves, or the BotSpace team runs it for them. It is billed per outcome, a resolution or a moderation, not per seat. Over 5000 brands in 40+ countries run 200 million conversations a year on BotSpace.
 
 ## Positioning
 
@@ -85,7 +85,7 @@ Compared with WhatsApp tools (Wati, Interakt, Zoko, Gallabox, AiSensy), we sell 
 
 *Every conversation, from every channel your customers use, in one place.*
 
-- WhatsApp, Instagram (DMs, comments, mentions, reels, live), web chat, voice and email handled by the same AI agent, with your team in one place when a person is needed.
+- WhatsApp, Instagram (DMs, comments, mentions, reels, live), website (live chat, search and more), voice and email handled by the same AI agent, with your team in one place when a person is needed.
 - Comment-to-DM on Instagram and click-to-WhatsApp ads start conversations where shoppers already are.
 - 200 million conversations run through BotSpace every year, for brands in 40+ countries.
 
@@ -105,6 +105,11 @@ Use these exactly. Anything else needs sign-off from Mayur.
 - 200m conversations powered every year
 - 98% open rates (always say "on WhatsApp" next to it)
 - 24x7 support. Email our CEO anytime or send us a message on WhatsApp.
+- 14-day free trial
+
+Pending its base (number of brands and period) before it can ship:
+
+- The AI agent resolves about 75% of conversations on average
 
 ## Personality
 
@@ -148,7 +153,7 @@ Brands buy fewer tickets and more orders. Start there, then name the feature tha
 Say what the plan includes, what it doesn't, and what happens when you hit the edge. Trust is cheaper than a support ticket.
 
 - **Before:** Enjoy unlimited possibilities with our flexible pricing.
-- **After:** Each plan has a hard limit. AI is the only thing that's metered, and you're billed only when the AI agent resolves a chat or makes a sale.
+- **After:** Each plan has a hard limit. AI is the only thing that's metered, and you're billed only when the AI agent resolves a conversation or moderates a comment. A handoff to your team is free.
 
 ## Tone
 
@@ -212,9 +217,10 @@ These come from Mayur and they aren't optional. The test for all of them: nothin
 
 **Buttons and CTAs**
 
-- [ ] Write the label a person would say out loud: "Book a demo", "Install on Shopify", "Talk to us on WhatsApp", "See pricing", "Try the AI agent on your store".
+- [ ] Write the label a person would say out loud: "Connect your store", "Book a demo", "Talk to us on WhatsApp", "See pricing". The standard pair on the website is "Connect your store" and "Book a demo" (see Website copy).
 - [ ] Verb first. Two to four words.
 - [ ] Never "Get started" with an emoji, "Learn more" on its own, "Submit" or "Click here".
+- [ ] We offer a 14-day free trial, not a free plan. Never "Start for free" or "free forever".
 
 **Before you ship, read it on a phone.** If it scrolls, cut it.
 
