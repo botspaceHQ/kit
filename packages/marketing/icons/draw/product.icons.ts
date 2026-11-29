@@ -70,6 +70,16 @@ export const icons: Icon[] = [
     accent: "rose",
     parts: [L(ci(24, 24, 21)), D(handset)],
   },
+  {
+    id: "video",
+    name: "Video",
+    tags: ["video call", "video channel", "camera", "face to face", "live video"],
+    category: P,
+    sub: "Channels",
+    site: true,
+    accent: "blue",
+    parts: [L(ci(24, 24, 21)), D(rr(10, 16.5, 19, 15, 4.5)), D("M27.5 21.8l7.8-4.9a1.5 1.5 0 0 1 2.3 1.3v11.6a1.5 1.5 0 0 1-2.3 1.3l-7.8-4.9z", 1.5)],
+  },
 
   // Product
   {

@@ -356,7 +356,7 @@ export const icons: Icon[] = [
     parts: [L(rr(15, 6, 18, 9, 3)), L(rr(3, 11, 42, 32, 6)), D(ci(24, 27, 10)), L(dot(24, 27, 4))],
   },
   {
-    id: "video",
+    id: "video-camera",
     name: "Video",
     tags: ["camera", "film", "record", "call", "meeting"],
     category: F,
