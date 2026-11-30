@@ -1,6 +1,6 @@
 {
   "name": "@botspace/tokens",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "BotSpace brand tokens: a Tailwind v4 theme (Material 3 colours from one seed, type, radius, grid, motion) and the same values as a JS object for creatives.",
   "license": "UNLICENSED",
   "repository": {
