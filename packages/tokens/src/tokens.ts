@@ -44,13 +44,15 @@ export const slate = {
 
 const accent = (name: keyof typeof accentPalettes) => {
   const p = accentPalettes[name]
-  return { base: p[40], field: p[80], container: p[90] }
+  return { base: p[40], field: p[80], onField: p[20], container: p[90] }
 }
 
 /**
  * The six accents, each a tonal palette from a hue in src/seed.ts.
  * `base` is tone 40 (the light-scheme role colour): grid tiles and marks.
- * `field` is tone 80 (the dark-scheme role colour): plain tile grounds (Mayur, 5 Oct 2026).
+ * `field` is tone 80 (the dark-scheme role colour): plain tile grounds (Mayur, 5 Oct 2026), and the body of every icon.
+ * `onField` is tone 20 (the dark-scheme On colour, e.g. On Blue): the detail on `field`. Icons use field + onField on
+ * every surface, light or dark (Mayur, 30 Nov 2026).
  * `container` is tone 90 (the Container colour): page sections and website tiles.
  */
 export const accents = {
