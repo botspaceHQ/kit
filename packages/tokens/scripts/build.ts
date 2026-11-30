@@ -22,7 +22,8 @@ add("color-sky", sky, "Grid lines on ink and the hero highlight only.")
 for (const [step, v] of Object.entries(slate)) add(`color-slate-${step}`, v)
 for (const [name, a] of Object.entries(accents)) {
   add(`color-${name}`, a.base, `Accent role colour. Marks and illustration, not body text.`)
-  add(`color-${name}-field`, a.field, `Plain tile ground (dark-scheme role colour).`)
+  add(`color-${name}-field`, a.field, `Plain tile ground and icon body (dark-scheme role colour).`)
+  add(`color-on-${name}-field`, a.onField, `Detail on field, e.g. an icon's inner part (dark-scheme On colour).`)
   add(`color-${name}-container`, a.container, `Accent ground for sections, tiles, images.`)
 }
 for (const [name, s] of Object.entries(status)) {
@@ -138,7 +139,8 @@ const dtcg: Node = {
     slate: group(slate, (x) => color(x)),
     accent: group(accents, (a) => ({
       base: color(a.base, "Marks and illustration. Not body text."),
-      field: color(a.field, "Plain tile ground."),
+      field: color(a.field, "Plain tile ground and icon body."),
+      onField: color(a.onField, "Detail on field (dark-scheme On colour)."),
       container: color(a.container, "Ground for sections, tiles, images. Never mapped to a role."),
     })),
     status: group(status, (x) => ({ fill: color(x.fill, "Status only."), text: color(x.text) })),

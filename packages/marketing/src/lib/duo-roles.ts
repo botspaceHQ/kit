@@ -1,20 +1,20 @@
-// Icon layer colours for the BotSpace accents, read from the tonal palettes in @botspace/tokens.
-// Light ground: the body takes the container role (tone 90) and the detail its on-container (tone 10).
-// Dark ground: the body takes tone 60 and the detail tone 95, so the detail layer is the brightest and
-// parts that sit straight on the ground (an arrow, a handle) never sink into it (Mayur, 30 Nov).
+// Icon layer colours for the BotSpace accents, from the accent role tokens in @botspace/tokens.
+// One pair on every surface, light or dark (Mayur, 30 Nov 2026): the body is the accent's dark-scheme colour
+// (`field`, e.g. Blue) and the detail its dark-scheme On colour (`onField`, e.g. On Blue). Role colours only,
+// never tonal steps. `mode` is kept for the ground the icon sits on, and for ink.
 // Accents are grounds and icon colours only. A colour never stands for an agent or a role.
 
-import { accentPalettes, palettes } from "@botspace/tokens"
+import { accents, palettes } from "@botspace/tokens"
 
 export type Roles = { container: string; onContainer: string }
 export type Swatch = { id: string; label: string; base: string; light: Roles; dark: Roles }
 
 type Tones = Record<number, string>
-const roles = (p: Tones) => ({ light: { container: p[90], onContainer: p[10] }, dark: { container: p[60], onContainer: p[95] } })
 const nv = palettes["neutral-variant"] as Tones
-const accent = (id: keyof typeof accentPalettes, label: string): Swatch => {
-  const p = accentPalettes[id] as Tones
-  return { id, label, base: p[40], ...roles(p) }
+const accent = (id: keyof typeof accents, label: string): Swatch => {
+  const a = accents[id]
+  const pair = { container: a.field, onContainer: a.onField }
+  return { id, label, base: a.base, light: pair, dark: pair }
 }
 
 /** Ink is the neutral pair (the source colours of the icon files); the rest are the brand accents. */

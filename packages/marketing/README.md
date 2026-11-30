@@ -58,7 +58,7 @@ Under prefers-reduced-motion every part shows its final frame.
 
 ## Icons
 
-`DuoIcon` draws BotSpace's own solid duotone icons for products and channels. On a light ground the light layer takes the accent's Material container role and the dark layer its on-container role. On a dark ground pass `mode="dark"`: the body takes tone 60 and the detail tone 95, so every part reads on dark menus. Each icon has a default accent (WhatsApp green, Instagram magenta, Sales green, Support purple, and so on); pass `accent` only to override it.
+`DuoIcon` draws BotSpace's own solid duotone icons for products and channels. Every icon uses one colour pair on every surface, light or dark: the body takes the accent's dark-scheme colour (`field`, e.g. Blue) and the detail its dark-scheme On colour (`onField`, e.g. On Blue). Role colours only, never tonal steps. Each icon has a default accent (WhatsApp green, Instagram magenta, Sales green, Support purple, and so on); pass `accent` only to override it.
 
 ```tsx
 import { DuoIcon } from "@botspace/marketing"
