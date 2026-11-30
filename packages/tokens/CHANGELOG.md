@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+### Minor Changes
+
+- [#21](https://github.com/botspaceHQ/kit/pull/21) [`31fc2d4`](https://github.com/botspaceHQ/kit/commit/31fc2d40ef57162dbc906f1c566ef15fd9c8c11c) Thanks [@onemoremayur](https://github.com/onemoremayur)! - Tokens: each accent gains `onField`, its dark-scheme On colour (e.g. On Blue), as `accents.<name>.onField`, `--color-on-<name>-field` and `color.accent.<name>.onField`. DuoIcon: every icon now uses one pair on every surface, the accent's `field` body with an `onField` detail (Mayur, 30 Nov 2026).
+
 ## 0.2.1
 
 ### Patch Changes
